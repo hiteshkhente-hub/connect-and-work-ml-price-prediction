@@ -1,0 +1,2501 @@
+booking_id,service_type,distance_km,workers_available,work_duration_hours,complexity,urgency,demand_level,material_cost_inr,actual_price_inr
+10001,Painter,2.94,9,3.7,Low,Urgent,Medium,86.58,1144.08
+10002,Mechanic,2.77,14,1.95,Low,Normal,Low,244.06,1170.31
+10003,AC Technician,6.71,5,1.54,Medium,Normal,High,217.81,1359.57
+10004,Carpenter,6.96,10,2.65,High,Normal,High,70.65,1370.6
+10005,Electrician,2.62,13,3.16,Medium,Urgent,Low,6.78,1153.41
+10006,AC Technician,2.89,4,0.94,Medium,Normal,Medium,23.2,1007.81
+10007,Painter,5.7,5,1.49,Medium,Urgent,Medium,150.41,909.89
+10008,Painter,2.13,1,0.51,Low,Normal,High,14.88,447.47
+10009,Electrician,2.87,6,3.15,Medium,Urgent,Medium,50.57,1245.23
+10010,Mechanic,4.11,1,5.64,High,Urgent,Medium,98.34,2197.14
+10011,Plumber,7.9,12,1.65,Medium,Urgent,Low,304.77,1184.68
+10012,AC Technician,2.5,2,0.5,Low,Normal,High,39.45,907.94
+10013,Carpenter,1.02,11,2.29,Low,Urgent,Low,36.84,955.77
+10014,Painter,0.97,9,0.9,Low,Normal,High,66.52,540.63
+10015,Mechanic,1.56,15,1.04,Low,Normal,Low,99.58,745.7
+10016,Plumber,1.5,6,2.31,Low,Urgent,Medium,60.08,928.03
+10017,Mechanic,3.45,6,1.84,Medium,Urgent,Medium,200.19,1261.87
+10018,Electrician,1.64,4,1.16,Low,Normal,Low,31.53,652.79
+10019,Painter,2.33,9,1.05,Medium,Emergency,Low,79.06,881.51
+10020,Carpenter,2.21,4,1.7,Medium,Normal,Low,109.42,870.01
+10021,Painter,2.81,2,1.22,High,Urgent,Medium,46.98,1081.31
+10022,Plumber,10.0,15,0.79,High,Urgent,Medium,162.34,1154.68
+10023,AC Technician,6.21,11,1.28,Medium,Urgent,Low,81.37,1201.21
+10024,AC Technician,3.9,2,1.94,Low,Urgent,Medium,154.29,1366.06
+10025,Painter,2.77,10,1.4,Medium,Emergency,Low,85.12,939.66
+10026,Electrician,2.82,5,0.65,Low,Normal,Medium,102.15,608.27
+10027,Mechanic,4.88,3,2.9,Low,Normal,High,37.25,1252.61
+10028,Electrician,5.87,8,0.5,Low,Normal,High,37.31,645.64
+10029,Electrician,2.01,12,1.19,High,Urgent,High,238.51,1267.56
+10030,Carpenter,3.96,1,1.07,Low,Normal,Medium,132.36,896.74
+10031,Painter,0.89,6,1.72,Medium,Urgent,Low,25.2,791.96
+10032,AC Technician,4.49,14,2.22,Medium,Normal,High,84.0,1324.93
+10033,Plumber,6.68,6,3.15,Medium,Urgent,Low,6.53,1112.95
+10034,Plumber,3.15,2,1.01,Low,Normal,Low,39.49,550.16
+10035,Mechanic,14.27,7,2.26,High,Urgent,Medium,183.28,1640.98
+10036,Electrician,2.05,11,1.77,Medium,Emergency,Medium,61.86,1085.34
+10037,Electrician,4.51,15,0.54,Medium,Normal,Medium,78.88,700.95
+10038,Mechanic,3.76,10,5.1,Medium,Urgent,High,3.43,1976.96
+10039,Plumber,3.59,1,0.64,High,Normal,Medium,47.36,924.74
+10040,Carpenter,3.55,13,2.03,Medium,Urgent,Low,98.32,1107.12
+10041,Mechanic,4.17,12,2.0,Medium,Urgent,Medium,111.64,1231.24
+10042,Painter,7.1,10,1.86,Medium,Normal,High,183.53,1013.84
+10043,Carpenter,10.4,14,1.15,Low,Normal,Low,56.81,819.79
+10044,Plumber,3.85,12,2.62,Low,Normal,High,59.4,801.98
+10045,Painter,6.94,4,0.6,Low,Normal,Medium,18.5,510.28
+10046,Painter,2.33,7,1.51,Low,Urgent,High,57.14,726.51
+10047,Plumber,6.7,8,1.11,Low,Normal,High,19.85,673.55
+10048,Plumber,2.23,8,1.03,High,Emergency,Medium,11.05,1043.83
+10049,Carpenter,8.46,10,2.05,Medium,Emergency,Medium,23.68,1274.76
+10050,Electrician,18.95,11,3.06,High,Urgent,Medium,316.93,1914.64
+10051,Electrician,3.53,2,1.27,Medium,Normal,High,53.49,891.64
+10052,Electrician,0.8,9,2.54,Medium,Normal,High,87.35,1062.52
+10053,Painter,2.6,1,1.62,Low,Urgent,Medium,41.95,820.14
+10054,Carpenter,9.36,8,0.9,Medium,Urgent,Low,11.7,898.8
+10055,Carpenter,5.74,7,1.34,Low,Emergency,High,178.77,1350.07
+10056,Painter,4.61,4,1.3,Medium,Normal,High,7.99,840.21
+10057,Mechanic,7.97,15,1.02,High,Normal,Medium,40.25,1055.42
+10058,Mechanic,5.47,4,2.05,High,Emergency,High,66.38,1707.86
+10059,Electrician,9.27,1,1.81,Low,Urgent,Medium,88.28,1120.62
+10060,Electrician,7.48,6,0.58,Medium,Normal,Medium,33.9,674.26
+10061,Carpenter,11.54,12,0.56,Low,Urgent,Medium,11.16,793.49
+10062,Mechanic,4.99,1,2.04,Low,Normal,Low,31.47,887.49
+10063,Mechanic,7.4,8,0.95,Low,Normal,Medium,33.16,826.71
+10064,Painter,3.09,7,1.89,Low,Normal,Medium,32.36,604.25
+10065,Carpenter,2.5,13,2.55,Medium,Normal,Low,184.95,1081.32
+10066,Mechanic,13.18,1,0.71,Medium,Normal,Low,20.83,1061.82
+10067,Mechanic,4.51,1,0.65,Low,Normal,Medium,94.73,763.87
+10068,Plumber,6.89,9,4.43,High,Normal,High,82.13,1600.12
+10069,Electrician,4.22,3,1.95,Medium,Normal,High,183.18,1234.86
+10070,Mechanic,2.53,11,1.21,Medium,Normal,Low,61.37,879.06
+10071,Electrician,3.89,5,0.88,Medium,Normal,High,154.64,852.58
+10072,Plumber,10.85,9,1.14,Medium,Urgent,Low,59.01,976.09
+10073,AC Technician,5.75,1,0.75,Medium,Normal,Low,108.24,1010.0
+10074,Plumber,1.12,11,2.71,Medium,Normal,Medium,15.6,865.59
+10075,Electrician,3.3,8,0.97,High,Normal,Medium,5.01,850.63
+10076,Plumber,13.92,1,3.09,Medium,Urgent,High,102.26,1501.7
+10077,Plumber,3.31,4,1.22,Medium,Urgent,Low,107.9,812.08
+10078,Carpenter,1.06,1,0.82,Low,Emergency,Low,112.79,942.75
+10079,Mechanic,15.07,1,1.2,High,Emergency,Medium,41.47,1572.63
+10080,Painter,6.3,11,0.5,Medium,Normal,Low,310.98,867.79
+10081,Carpenter,3.67,7,1.46,Low,Urgent,Low,44.26,812.48
+10082,Plumber,2.95,13,1.41,High,Normal,Low,106.79,1034.36
+10083,Painter,8.41,4,2.62,Medium,Urgent,Medium,127.06,1177.84
+10084,Electrician,2.61,11,0.5,Low,Emergency,Medium,391.01,1060.34
+10085,Electrician,8.82,10,3.22,Low,Urgent,Low,51.06,1063.61
+10086,Electrician,5.7,10,2.61,Medium,Normal,Medium,36.48,1193.65
+10087,Carpenter,4.6,13,3.41,High,Normal,Medium,15.67,1377.81
+10088,Mechanic,4.28,11,1.52,Medium,Normal,Medium,331.08,1245.39
+10089,Electrician,3.4,12,2.94,Low,Normal,Medium,106.85,1138.71
+10090,Mechanic,8.19,12,0.63,Medium,Urgent,Medium,110.28,1136.69
+10091,Electrician,2.07,7,2.44,Medium,Urgent,High,1582.41,2627.76
+10092,Carpenter,1.2,11,0.97,Low,Normal,Low,97.03,544.75
+10093,Mechanic,6.0,13,0.56,High,Urgent,High,19.06,1162.66
+10094,Plumber,6.08,12,0.78,Low,Normal,Low,57.63,452.99
+10095,Plumber,5.45,10,1.57,High,Normal,Medium,26.45,962.67
+10096,Carpenter,5.17,2,0.94,Medium,Normal,Medium,47.19,920.65
+10097,Plumber,3.06,7,1.98,Low,Normal,Low,46.87,572.25
+10098,Electrician,6.8,1,0.51,Medium,Urgent,Low,38.98,870.03
+10099,Electrician,3.73,2,0.5,Medium,Urgent,Low,17.4,860.57
+10100,AC Technician,2.72,6,3.67,Medium,Urgent,Low,344.64,1964.53
+10101,AC Technician,3.08,7,2.75,Medium,Normal,Medium,94.52,1407.72
+10102,Carpenter,16.52,8,0.82,Low,Urgent,Low,55.95,818.2
+10103,Plumber,1.11,14,1.57,Low,Normal,High,149.55,865.29
+10104,AC Technician,5.53,12,2.95,Medium,Normal,High,112.29,1516.21
+10105,Painter,1.15,7,2.03,Low,Normal,Low,92.36,643.44
+10106,Carpenter,3.57,6,1.72,Low,Urgent,Low,139.07,918.11
+10107,Mechanic,2.82,11,3.09,Medium,Urgent,Medium,80.15,1557.59
+10108,Plumber,0.86,5,1.0,Low,Normal,High,137.03,711.19
+10109,Electrician,5.1,14,1.6,Medium,Urgent,Medium,148.88,1060.93
+10110,AC Technician,2.93,12,1.55,High,Normal,Low,82.49,1149.79
+10111,Mechanic,0.85,11,1.32,High,Normal,High,56.24,1211.96
+10112,Electrician,7.06,4,1.23,Low,Urgent,Medium,323.89,1126.58
+10113,Plumber,10.84,10,1.64,Medium,Urgent,Medium,43.47,956.6
+10114,Mechanic,11.28,13,1.6,High,Urgent,High,103.68,1508.76
+10115,Electrician,5.0,2,0.82,Medium,Urgent,High,106.05,1123.56
+10116,AC Technician,3.99,3,2.58,Medium,Normal,Medium,38.11,1301.48
+10117,Painter,10.04,8,0.86,Medium,Emergency,Medium,31.25,891.29
+10118,Carpenter,12.95,6,1.37,Medium,Emergency,Medium,49.21,1266.67
+10119,Mechanic,8.72,11,1.31,Low,Normal,Low,42.85,827.33
+10120,Carpenter,1.96,7,1.96,Medium,Normal,Medium,16.31,934.05
+10121,Mechanic,4.46,15,0.5,Low,Normal,Low,36.54,570.62
+10122,Carpenter,5.29,5,2.72,High,Urgent,Medium,91.49,1467.88
+10123,Electrician,1.05,6,1.03,Medium,Emergency,Medium,248.62,1173.88
+10124,Plumber,5.41,1,3.34,Low,Urgent,High,122.05,1437.36
+10125,Electrician,19.82,4,1.17,Medium,Normal,High,5.21,1168.17
+10126,Mechanic,6.12,4,1.52,Medium,Normal,Low,133.13,1178.17
+10127,Plumber,11.14,12,5.14,Low,Normal,Low,40.12,1232.61
+10128,Electrician,4.4,6,1.32,High,Normal,Medium,110.29,990.35
+10129,Electrician,3.66,4,3.38,Medium,Normal,Low,69.12,1228.21
+10130,Mechanic,5.08,5,1.61,Medium,Normal,Low,57.82,1122.63
+10131,Electrician,2.14,9,2.03,High,Normal,Medium,63.29,1179.23
+10132,AC Technician,1.93,12,1.64,Medium,Normal,Medium,68.55,1105.02
+10133,Mechanic,9.6,15,2.65,Medium,Urgent,Low,268.92,1658.63
+10134,Plumber,10.36,1,1.03,Low,Normal,Medium,68.74,842.03
+10135,Carpenter,1.89,13,0.85,Low,Normal,High,207.58,843.22
+10136,Electrician,7.74,6,1.06,Medium,Normal,Medium,179.45,956.11
+10137,AC Technician,3.62,13,1.67,Medium,Emergency,Low,136.6,1399.46
+10138,Mechanic,4.93,1,1.37,Medium,Urgent,Medium,11.74,1115.93
+10139,Painter,5.37,10,2.44,Medium,Normal,High,214.14,1081.33
+10140,Electrician,7.89,14,3.52,Medium,Urgent,Low,44.35,1267.81
+10141,Mechanic,4.09,1,0.86,High,Urgent,Medium,143.41,1250.92
+10142,Mechanic,10.65,12,0.99,High,Urgent,Medium,26.51,1267.7
+10143,AC Technician,4.82,2,0.64,Medium,Normal,Medium,21.43,954.87
+10144,Mechanic,6.05,15,5.52,High,Normal,Low,505.93,2539.56
+10145,Mechanic,2.12,12,1.89,High,Normal,High,26.92,1379.35
+10146,Plumber,18.25,14,2.11,Low,Normal,Medium,220.55,1214.73
+10147,Plumber,5.41,14,0.68,Medium,Normal,Low,78.92,730.66
+10148,Mechanic,6.45,5,1.57,Low,Normal,Low,46.06,862.55
+10149,Mechanic,1.21,7,2.15,Medium,Normal,Medium,67.03,1028.89
+10150,Electrician,2.13,11,1.34,Medium,Normal,Low,19.09,755.61
+10151,Painter,9.41,3,3.06,Medium,Normal,Medium,69.15,1179.13
+10152,AC Technician,4.74,5,6.58,Medium,Normal,High,23.74,2510.44
+10153,Electrician,0.97,2,0.87,Medium,Normal,Low,47.21,753.91
+10154,Mechanic,8.15,14,0.83,Medium,Normal,High,176.85,988.76
+10155,Electrician,2.61,4,0.91,High,Urgent,High,90.4,1204.5
+10156,Carpenter,10.66,7,4.25,High,Normal,Low,15.92,1538.76
+10157,Plumber,3.62,7,2.99,Medium,Normal,Medium,164.27,1209.73
+10158,Carpenter,4.47,6,1.44,Low,Normal,High,69.61,924.92
+10159,Carpenter,9.01,12,1.6,Low,Normal,High,40.76,953.03
+10160,Painter,2.02,14,0.95,Low,Normal,Medium,147.92,566.03
+10161,Electrician,1.89,9,2.72,Medium,Normal,High,59.31,1053.48
+10162,AC Technician,3.35,13,1.24,Low,Normal,Medium,21.85,896.06
+10163,Plumber,7.0,2,1.33,High,Emergency,Low,444.88,1609.17
+10164,Electrician,1.48,15,2.29,Medium,Normal,Low,68.9,1002.7
+10165,Mechanic,1.16,2,1.4,Medium,Normal,Medium,64.63,943.07
+10166,Plumber,6.98,1,1.36,Low,Normal,Medium,46.75,813.92
+10167,Painter,2.5,1,1.58,Medium,Urgent,Medium,228.14,1140.11
+10168,Painter,2.91,4,2.57,Medium,Normal,Low,41.48,828.58
+10169,Plumber,1.01,13,4.35,Medium,Urgent,High,14.95,1299.96
+10170,AC Technician,2.37,5,2.25,Low,Normal,Medium,35.56,1014.72
+10171,Plumber,3.84,12,2.58,High,Normal,Medium,264.22,1311.24
+10172,Mechanic,7.54,7,1.39,Low,Normal,Low,161.12,924.08
+10173,Plumber,2.21,2,1.01,Low,Urgent,Low,54.32,794.12
+10174,AC Technician,12.72,8,2.35,High,Emergency,Low,276.79,1952.98
+10175,Electrician,2.36,4,1.74,Low,Urgent,Medium,148.11,1033.78
+10176,Electrician,2.36,5,0.65,Low,Normal,Low,53.7,449.74
+10177,Mechanic,11.67,8,1.28,Medium,Urgent,High,59.39,1300.59
+10178,AC Technician,4.49,12,1.49,Medium,Normal,Low,97.45,927.46
+10179,AC Technician,2.59,9,1.14,Low,Normal,Low,30.51,911.56
+10180,Painter,3.45,4,3.93,Low,Urgent,High,70.42,1199.75
+10181,AC Technician,10.22,11,2.11,Low,Emergency,Medium,95.44,1308.28
+10182,AC Technician,11.09,11,3.67,Medium,Normal,Medium,12.98,1617.39
+10183,Mechanic,2.14,4,1.85,Low,Normal,Low,58.01,868.05
+10184,Plumber,3.74,13,1.65,Medium,Normal,Medium,51.78,760.51
+10185,Painter,4.12,13,0.88,High,Normal,Medium,195.99,948.17
+10186,Carpenter,1.9,10,1.58,Low,Normal,High,11.08,718.21
+10187,Plumber,3.71,5,1.58,Medium,Urgent,Medium,47.87,899.54
+10188,Electrician,3.87,6,0.67,Low,Normal,High,43.3,567.77
+10189,Painter,8.77,7,1.12,Low,Urgent,Medium,183.11,931.11
+10190,Plumber,9.2,3,1.28,Low,Normal,Medium,67.12,838.79
+10191,AC Technician,3.04,5,2.03,Medium,Normal,Medium,422.46,1595.67
+10192,Plumber,3.31,3,2.09,Medium,Normal,Medium,135.94,995.53
+10193,Electrician,6.22,3,1.09,Medium,Normal,Medium,46.52,766.59
+10194,Painter,2.53,12,2.1,Medium,Normal,Medium,89.09,838.13
+10195,Electrician,5.89,2,1.4,High,Normal,Low,49.2,1083.61
+10196,Electrician,3.62,8,0.5,Medium,Emergency,Medium,165.57,1006.99
+10197,Carpenter,1.92,7,1.16,Low,Normal,Low,18.5,583.32
+10198,AC Technician,1.94,1,3.06,High,Normal,Medium,30.76,1707.39
+10199,Electrician,10.93,13,0.55,Medium,Urgent,Low,110.57,819.07
+10200,Plumber,3.45,15,1.68,Medium,Normal,Low,238.83,1008.48
+10201,Painter,12.57,10,4.19,Medium,Urgent,Low,7.75,1231.83
+10202,AC Technician,2.66,11,0.98,Medium,Emergency,Low,277.13,1463.48
+10203,Mechanic,4.76,4,1.57,Low,Urgent,Low,60.94,1050.31
+10204,Electrician,21.6,13,0.7,Low,Normal,Low,10.66,852.17
+10205,Electrician,1.8,12,4.3,Medium,Urgent,Medium,3.48,1464.07
+10206,Plumber,0.98,7,1.49,Medium,Normal,Medium,15.19,717.08
+10207,Electrician,9.74,11,1.61,Medium,Normal,High,68.74,992.9
+10208,Carpenter,2.13,15,3.63,Medium,Emergency,High,65.63,1491.95
+10209,Electrician,3.8,10,2.36,High,Normal,Low,132.05,1229.7
+10210,Mechanic,2.53,3,0.91,High,Urgent,Medium,40.47,1195.39
+10211,Carpenter,4.68,5,1.05,Medium,Normal,Medium,23.15,768.88
+10212,Mechanic,1.95,3,2.13,Low,Normal,Medium,46.38,1086.43
+10213,Electrician,3.39,5,1.07,Medium,Normal,Medium,72.5,825.08
+10214,Painter,5.33,14,0.5,Medium,Urgent,Medium,88.3,822.46
+10215,Carpenter,1.87,3,1.52,Medium,Normal,Medium,31.84,793.01
+10216,Painter,2.33,14,0.63,Low,Urgent,Medium,172.68,773.47
+10217,Electrician,3.0,5,4.27,Medium,Normal,Medium,37.66,1390.82
+10218,Electrician,1.38,8,1.75,Medium,Urgent,Low,29.38,966.54
+10219,AC Technician,2.85,8,0.89,Medium,Normal,High,40.76,1052.79
+10220,Plumber,4.2,2,1.02,High,Urgent,High,205.38,1336.86
+10221,Plumber,2.89,3,0.5,Medium,Normal,Low,61.39,591.1
+10222,Mechanic,3.17,5,0.79,Medium,Normal,High,35.0,1059.08
+10223,Carpenter,3.8,1,2.95,Medium,Urgent,High,176.99,1507.8
+10224,AC Technician,2.41,12,6.26,Medium,Normal,Medium,597.5,2797.29
+10225,Plumber,6.34,9,2.46,Low,Normal,Low,86.46,799.03
+10226,AC Technician,10.85,13,1.48,Medium,Urgent,High,240.77,1441.85
+10227,Electrician,2.76,13,1.2,Medium,Urgent,Medium,197.57,957.43
+10228,Mechanic,5.47,6,0.87,Medium,Urgent,Low,38.26,957.62
+10229,Carpenter,3.25,13,5.62,Low,Urgent,Medium,72.0,1613.47
+10230,Electrician,5.02,1,1.4,High,Emergency,Medium,19.44,1363.32
+10231,Electrician,11.91,7,5.82,Medium,Normal,Low,57.11,1750.94
+10232,Plumber,5.56,10,3.72,Medium,Normal,High,37.48,1250.95
+10233,AC Technician,1.08,7,0.53,Medium,Urgent,Low,46.86,813.79
+10234,Carpenter,5.35,12,1.04,Medium,Urgent,Medium,33.12,938.45
+10235,AC Technician,9.37,13,1.04,Medium,Normal,Medium,52.61,1059.41
+10236,Painter,3.29,7,1.49,Medium,Normal,Low,119.37,691.62
+10237,Mechanic,7.9,5,1.51,Medium,Normal,Medium,62.21,1145.72
+10238,Painter,2.35,9,10.05,High,Urgent,Medium,10.87,2170.93
+10239,Electrician,1.32,14,0.8,Medium,Normal,Medium,33.24,621.39
+10240,Electrician,4.27,15,1.81,Medium,Urgent,Medium,15.34,974.36
+10241,Painter,1.09,13,2.3,Medium,Urgent,High,89.48,1133.62
+10242,Painter,3.25,4,1.57,Medium,Normal,High,115.97,1011.03
+10243,Plumber,9.74,4,1.68,Medium,Normal,Low,90.61,928.0
+10244,Mechanic,0.98,9,0.82,Medium,Normal,Medium,31.9,794.74
+10245,Carpenter,1.54,7,1.68,Low,Normal,Medium,89.73,678.74
+10246,AC Technician,1.83,10,2.15,Low,Normal,High,43.81,1272.19
+10247,Carpenter,3.69,14,1.92,Low,Normal,High,22.46,922.88
+10248,Plumber,2.96,9,2.23,High,Urgent,Medium,147.22,1329.34
+10249,Plumber,10.56,6,3.77,Medium,Normal,High,158.86,1277.04
+10250,Mechanic,7.67,14,2.8,Medium,Normal,Medium,181.07,1472.11
+10251,Carpenter,5.51,7,1.64,Medium,Normal,Low,38.15,820.83
+10252,AC Technician,4.28,10,0.76,Medium,Urgent,Medium,228.0,1249.7
+10253,Mechanic,5.12,3,1.08,High,Normal,Medium,42.79,1112.75
+10254,Plumber,2.07,8,1.37,High,Normal,Medium,134.76,982.88
+10255,Plumber,7.15,7,1.83,High,Urgent,Medium,42.06,1210.22
+10256,Painter,1.73,2,1.17,High,Normal,High,56.04,968.78
+10257,Painter,7.04,4,0.88,Low,Normal,High,6.23,610.68
+10258,Electrician,9.06,11,0.75,Low,Normal,Low,51.84,611.25
+10259,Electrician,4.49,3,0.56,Medium,Urgent,Medium,76.79,957.45
+10260,Carpenter,3.4,2,1.36,Medium,Urgent,Medium,46.52,1092.87
+10261,Electrician,5.15,1,0.63,Low,Normal,Low,405.93,1046.33
+10262,Painter,0.5,1,0.84,Medium,Urgent,High,21.92,865.64
+10263,Plumber,4.8,7,1.23,Low,Urgent,Medium,39.9,836.08
+10264,Electrician,3.56,8,0.69,Low,Urgent,Low,28.36,494.22
+10265,AC Technician,3.72,10,1.98,Medium,Urgent,High,39.89,1513.62
+10266,Electrician,6.42,9,2.48,High,Urgent,Medium,196.65,1637.79
+10267,Plumber,3.66,9,1.12,Medium,Normal,Low,307.36,942.48
+10268,Electrician,1.7,15,1.2,Medium,Normal,Low,34.79,733.69
+10269,Electrician,3.48,4,2.19,High,Emergency,High,34.02,1494.47
+10270,Electrician,4.05,11,1.01,High,Normal,High,22.04,971.92
+10271,Electrician,4.19,2,0.97,Medium,Normal,Medium,258.86,1017.41
+10272,Electrician,4.33,13,3.29,Medium,Urgent,Low,215.08,1389.71
+10273,Electrician,8.15,6,2.71,Low,Urgent,Low,63.06,1106.1
+10274,Carpenter,1.76,6,2.28,Medium,Urgent,Medium,17.36,1071.89
+10275,Carpenter,4.38,3,2.78,Low,Urgent,Medium,18.98,1222.03
+10276,Plumber,9.76,8,0.5,Medium,Normal,Medium,83.15,741.31
+10277,Plumber,1.11,6,3.63,Medium,Urgent,Medium,121.43,1176.0
+10278,Mechanic,4.39,15,2.0,Low,Emergency,Medium,8.88,1312.22
+10279,AC Technician,2.53,3,2.93,Medium,Normal,Medium,50.84,1370.1
+10280,AC Technician,2.95,7,1.99,Medium,Normal,Medium,353.65,1451.19
+10281,Electrician,2.01,14,1.62,Medium,Urgent,Low,56.4,918.8
+10282,Electrician,3.41,13,1.32,Low,Normal,Medium,310.95,968.41
+10283,Plumber,14.52,12,1.97,Low,Normal,Medium,134.16,873.69
+10284,Plumber,1.55,8,1.29,Medium,Normal,Medium,23.71,638.29
+10285,Mechanic,1.66,14,2.69,High,Normal,Low,52.32,1256.11
+10286,Plumber,1.51,4,0.59,High,Normal,Low,61.64,817.59
+10287,Electrician,13.38,13,1.12,Medium,Urgent,Medium,27.04,1077.88
+10288,Plumber,2.77,9,5.57,Medium,Normal,Low,26.58,1252.14
+10289,Mechanic,3.79,6,1.06,Medium,Urgent,Medium,316.32,1352.3
+10290,Electrician,2.89,4,1.35,High,Normal,Medium,26.38,1060.34
+10291,Painter,1.95,8,0.91,Low,Normal,Low,206.12,552.98
+10292,Electrician,3.26,1,1.93,Medium,Normal,Medium,45.31,874.48
+10293,AC Technician,22.64,11,0.99,Medium,Urgent,Medium,68.33,1288.26
+10294,Electrician,10.51,4,1.4,Medium,Emergency,Low,122.96,1183.41
+10295,Painter,2.09,6,2.65,Low,Normal,High,38.53,914.0
+10296,AC Technician,6.15,3,1.02,Low,Emergency,Medium,123.71,1236.92
+10297,AC Technician,2.12,7,2.56,Medium,Normal,High,9.06,1282.7
+10298,Painter,1.07,6,2.61,Medium,Normal,Low,108.82,853.81
+10299,Painter,8.04,3,3.02,Medium,Urgent,High,5.94,1117.1
+10300,Carpenter,8.89,14,1.71,Low,Normal,High,55.88,959.47
+10301,Painter,8.19,12,11.7,High,Urgent,Low,164.72,2508.83
+10302,Electrician,2.75,6,3.02,Medium,Normal,Medium,130.62,1123.61
+10303,Mechanic,3.42,1,1.92,High,Urgent,Medium,19.14,1478.83
+10304,Mechanic,6.62,13,0.91,Low,Normal,Medium,21.77,873.42
+10305,AC Technician,5.11,11,1.48,High,Normal,Medium,35.21,1399.81
+10306,Mechanic,2.91,9,3.8,High,Normal,High,84.45,1718.6
+10307,Plumber,1.2,10,4.53,High,Emergency,Medium,9.19,1577.01
+10308,Carpenter,4.19,1,3.92,High,Normal,High,69.18,1682.75
+10309,Plumber,8.39,8,2.55,Medium,Normal,High,95.72,1212.15
+10310,Electrician,1.63,3,0.72,Medium,Normal,High,52.82,654.57
+10311,Mechanic,6.11,10,2.12,Medium,Normal,Medium,118.55,1241.17
+10312,Plumber,4.9,14,0.73,Medium,Normal,Medium,87.68,676.42
+10313,Plumber,6.62,8,0.62,High,Urgent,High,40.79,922.61
+10314,Plumber,7.23,10,1.82,Low,Normal,Medium,10.11,630.61
+10315,Plumber,2.34,11,2.17,Medium,Normal,Low,80.11,798.16
+10316,Plumber,1.2,14,2.75,High,Normal,Medium,27.03,1102.65
+10317,Plumber,2.63,1,2.13,Low,Normal,Low,39.32,837.47
+10318,Carpenter,7.32,5,2.18,Low,Normal,High,113.2,1109.31
+10319,Plumber,2.61,5,0.85,Medium,Normal,Medium,289.26,1003.39
+10320,AC Technician,2.34,11,1.47,Medium,Normal,Medium,67.49,1069.79
+10321,AC Technician,1.04,7,0.62,High,Urgent,Low,122.01,1094.55
+10322,Mechanic,13.62,12,0.5,Low,Normal,Medium,16.54,750.28
+10323,Plumber,6.99,8,2.48,Medium,Urgent,Medium,89.62,1184.49
+10324,Mechanic,6.71,15,0.98,Medium,Normal,Medium,66.03,1007.69
+10325,Painter,7.74,12,2.69,Medium,Urgent,Medium,239.66,1250.01
+10326,Carpenter,5.84,1,3.12,Medium,Emergency,Medium,40.84,1437.61
+10327,Painter,3.24,15,1.07,High,Normal,Low,55.06,807.04
+10328,Mechanic,3.43,15,2.26,Medium,Normal,Medium,202.11,1343.4
+10329,Carpenter,2.84,1,1.04,Low,Normal,Medium,63.94,835.63
+10330,Plumber,25.71,6,0.5,Medium,Urgent,High,23.13,1053.95
+10331,Painter,5.76,15,1.69,Medium,Normal,High,899.31,1668.14
+10332,Electrician,2.76,13,1.17,Medium,Normal,Medium,23.84,787.23
+10333,Carpenter,5.39,8,1.19,Low,Normal,Medium,65.71,691.99
+10334,AC Technician,1.86,9,5.34,Low,Normal,Low,99.16,1812.57
+10335,Electrician,11.4,1,0.61,High,Urgent,High,91.62,1387.54
+10336,Carpenter,2.4,9,1.99,Low,Normal,High,57.99,795.77
+10337,Electrician,5.53,10,0.85,Medium,Urgent,Low,58.28,947.35
+10338,Carpenter,8.31,6,2.75,Medium,Urgent,Medium,55.43,1214.45
+10339,Electrician,5.09,5,1.89,Low,Normal,Medium,22.97,880.77
+10340,AC Technician,4.13,13,1.98,Low,Normal,Low,601.98,1562.93
+10341,Electrician,3.89,7,0.87,Medium,Urgent,High,56.26,949.96
+10342,AC Technician,3.7,4,0.98,Medium,Urgent,High,127.35,1257.27
+10343,Painter,2.55,6,2.79,Medium,Urgent,High,50.17,1147.15
+10344,Carpenter,2.79,8,4.7,Medium,Emergency,Low,49.17,1549.65
+10345,Painter,11.19,4,2.11,Low,Normal,Medium,44.46,799.28
+10346,Painter,3.57,9,0.9,Low,Urgent,High,14.88,803.73
+10347,AC Technician,2.19,13,1.94,Low,Urgent,Medium,59.7,1172.87
+10348,Plumber,2.66,12,7.06,Medium,Normal,Medium,46.66,1604.58
+10349,Carpenter,8.52,4,1.67,Medium,Normal,Medium,226.22,1072.53
+10350,Electrician,6.27,8,3.88,High,Normal,Low,21.19,1513.63
+10351,Carpenter,5.77,9,0.99,Low,Normal,Medium,39.36,627.56
+10352,Electrician,3.2,11,1.53,Medium,Normal,High,28.55,1027.77
+10353,Mechanic,5.83,12,2.3,Medium,Urgent,Low,296.64,1535.19
+10354,Mechanic,2.43,8,2.01,Medium,Urgent,Low,29.39,1139.9
+10355,Mechanic,3.2,5,0.98,Medium,Normal,Medium,123.01,1004.45
+10356,Mechanic,7.75,10,0.95,Low,Normal,Medium,184.96,1091.5
+10357,Painter,7.24,2,2.89,Medium,Normal,Medium,60.57,939.04
+10358,Painter,1.9,11,3.28,Medium,Normal,Low,17.69,872.42
+10359,Mechanic,2.08,14,4.0,Medium,Normal,Medium,17.92,1474.8
+10360,Carpenter,4.17,11,4.8,Low,Normal,Low,165.63,1341.16
+10361,AC Technician,13.37,7,1.7,Medium,Urgent,Medium,19.87,1359.76
+10362,Electrician,0.97,13,1.29,Medium,Normal,Medium,103.75,797.22
+10363,Electrician,4.71,8,3.62,Medium,Normal,Medium,78.6,1273.37
+10364,Electrician,1.43,9,2.44,Low,Urgent,Medium,102.22,1024.91
+10365,Carpenter,2.44,13,0.85,Medium,Normal,Medium,112.35,700.63
+10366,Plumber,2.97,3,0.83,Medium,Urgent,Medium,27.56,826.73
+10367,Painter,2.85,12,2.13,Medium,Normal,Medium,26.43,826.07
+10368,Carpenter,2.63,11,1.41,Medium,Normal,Medium,143.3,879.59
+10369,Plumber,3.88,8,1.54,Low,Normal,Medium,37.36,774.49
+10370,AC Technician,2.62,2,3.05,Low,Normal,Medium,4.48,1454.97
+10371,Painter,1.35,12,2.51,Medium,Emergency,Medium,134.12,1224.28
+10372,Plumber,6.76,4,3.58,Medium,Normal,Medium,24.87,1226.38
+10373,Plumber,6.63,14,0.5,Medium,Normal,Low,111.85,661.63
+10374,Plumber,7.08,12,1.84,Medium,Normal,Medium,282.26,1184.97
+10375,Electrician,1.27,6,2.41,Medium,Emergency,Low,71.29,1279.97
+10376,Electrician,4.78,7,0.61,Medium,Normal,High,189.76,964.0
+10377,AC Technician,6.28,1,1.04,Medium,Normal,Medium,81.76,1097.21
+10378,Mechanic,1.84,8,0.93,Medium,Emergency,Low,342.9,1325.68
+10379,Plumber,3.88,1,1.59,Low,Normal,Medium,24.24,785.25
+10380,Carpenter,3.55,15,4.3,High,Normal,Medium,69.53,1579.68
+10381,Mechanic,14.53,10,5.5,High,Normal,High,137.44,2370.82
+10382,AC Technician,15.42,4,0.95,Medium,Normal,High,57.95,1204.99
+10383,Painter,1.16,13,2.17,High,Urgent,High,221.9,1439.91
+10384,Mechanic,23.23,1,2.22,High,Normal,Medium,45.51,1634.43
+10385,Plumber,2.0,9,1.99,Medium,Emergency,High,555.22,1605.43
+10386,AC Technician,7.82,2,2.01,Medium,Normal,Medium,585.34,1805.96
+10387,Carpenter,7.76,1,1.89,Medium,Normal,High,92.95,1136.56
+10388,AC Technician,1.88,4,4.47,Low,Urgent,Low,121.83,1902.03
+10389,Electrician,5.5,5,3.11,Low,Normal,High,230.83,1420.88
+10390,AC Technician,3.57,11,0.81,Medium,Normal,Medium,21.39,875.96
+10391,Carpenter,5.75,14,2.57,Medium,Normal,Medium,18.88,1063.54
+10392,Electrician,4.55,12,2.73,Medium,Urgent,High,246.27,1465.69
+10393,Mechanic,9.13,12,1.91,Medium,Urgent,Medium,92.2,1247.74
+10394,Carpenter,4.07,9,3.16,Medium,Normal,High,55.9,1369.26
+10395,Electrician,3.42,6,1.76,Medium,Normal,Low,70.89,929.93
+10396,Mechanic,8.49,4,1.78,Low,Normal,Medium,6.45,1029.95
+10397,Painter,5.86,15,1.69,Medium,Normal,Medium,57.94,735.95
+10398,Plumber,6.53,8,0.5,Low,Normal,Low,33.01,444.81
+10399,Mechanic,2.39,9,1.49,Low,Emergency,Medium,175.58,1186.83
+10400,Mechanic,1.82,1,1.04,Low,Normal,Medium,189.62,995.24
+10401,Plumber,2.56,7,0.75,Low,Normal,Low,124.8,555.79
+10402,AC Technician,2.47,11,3.82,Low,Normal,Medium,104.11,1528.32
+10403,Painter,6.79,8,2.14,Medium,Normal,Low,15.68,670.8
+10404,Electrician,7.79,10,1.54,Medium,Normal,High,126.55,1196.39
+10405,AC Technician,3.45,13,1.1,Low,Normal,High,131.55,1034.29
+10406,AC Technician,10.81,1,1.88,High,Normal,Medium,243.52,1770.74
+10407,Plumber,10.33,14,2.9,Medium,Normal,Medium,583.01,1599.17
+10408,Painter,4.6,13,0.94,High,Urgent,Medium,12.9,822.37
+10409,Electrician,2.13,7,1.56,Medium,Normal,Medium,47.54,817.75
+10410,AC Technician,11.99,12,2.69,Low,Normal,High,33.37,1400.82
+10411,Carpenter,3.69,1,0.5,High,Normal,Medium,83.3,1041.08
+10412,Carpenter,4.22,5,1.51,High,Normal,Medium,71.05,1165.73
+10413,Electrician,3.02,2,1.2,Medium,Normal,Low,55.47,868.48
+10414,AC Technician,2.03,10,1.44,Medium,Normal,Medium,195.9,1249.16
+10415,Electrician,1.34,13,1.15,Medium,Normal,High,23.3,911.3
+10416,Plumber,6.08,10,1.71,Medium,Normal,Low,24.75,783.81
+10417,Electrician,2.19,11,5.17,Medium,Normal,Low,25.17,1462.88
+10418,Painter,34.91,3,1.28,Medium,Urgent,Low,48.89,1268.93
+10419,Electrician,1.76,15,1.88,Low,Emergency,Low,20.52,795.06
+10420,AC Technician,1.56,3,5.4,Low,Urgent,Medium,66.78,2034.58
+10421,Carpenter,5.57,8,1.12,Low,Normal,Medium,59.41,646.39
+10422,Electrician,11.6,11,4.83,Low,Urgent,Medium,31.93,1543.77
+10423,Electrician,4.04,13,1.57,Medium,Normal,Low,167.97,860.71
+10424,Electrician,5.82,15,4.73,High,Normal,Medium,66.06,1683.31
+10425,Carpenter,1.02,9,2.5,Low,Emergency,High,202.89,1410.94
+10426,Painter,2.37,9,1.9,Medium,Urgent,Medium,57.68,970.09
+10427,Plumber,1.78,7,1.51,Low,Normal,Low,68.43,695.2
+10428,Painter,0.99,9,1.07,Medium,Emergency,Medium,39.93,759.65
+10429,Electrician,4.2,11,1.64,Medium,Normal,Low,69.61,750.67
+10430,Painter,0.77,10,2.74,Medium,Normal,High,142.91,1222.6
+10431,AC Technician,1.49,9,1.56,High,Normal,High,46.46,1382.34
+10432,Painter,2.62,7,1.29,High,Normal,High,117.73,1024.6
+10433,Carpenter,2.12,3,1.34,High,Emergency,Low,31.1,1200.66
+10434,Painter,5.13,1,2.9,High,Normal,Low,149.76,1258.88
+10435,Electrician,4.81,7,3.35,Medium,Normal,High,39.26,1128.91
+10436,Electrician,7.34,6,1.04,Medium,Urgent,Medium,164.3,989.06
+10437,Electrician,6.63,10,1.04,Medium,Urgent,Medium,74.51,932.26
+10438,Mechanic,8.77,14,1.98,Medium,Urgent,Medium,320.84,1517.69
+10439,Painter,3.85,11,4.04,Low,Emergency,Low,22.11,1088.58
+10440,Carpenter,4.8,13,3.19,Low,Urgent,Medium,16.02,1286.84
+10441,AC Technician,5.57,9,0.72,Low,Normal,High,37.86,847.28
+10442,Electrician,4.27,14,1.33,Medium,Normal,Medium,17.56,799.82
+10443,Painter,2.9,15,0.88,Medium,Urgent,Medium,17.59,732.15
+10444,Electrician,3.04,3,1.33,Low,Normal,High,130.52,920.79
+10445,Plumber,2.14,10,4.24,Medium,Normal,Medium,69.81,1182.15
+10446,Carpenter,5.23,8,0.65,Medium,Normal,Low,43.39,743.16
+10447,AC Technician,3.6,15,0.57,Medium,Normal,Medium,47.61,878.64
+10448,Carpenter,2.39,9,0.94,Low,Normal,Low,38.58,463.17
+10449,Electrician,2.39,1,1.87,Low,Urgent,Medium,365.17,1293.24
+10450,Carpenter,1.61,4,2.3,Medium,Normal,Medium,33.6,975.95
+10451,Electrician,7.81,2,2.06,Medium,Normal,Low,18.69,989.65
+10452,AC Technician,4.08,4,3.25,High,Normal,Low,155.41,1805.63
+10453,Carpenter,2.07,2,0.53,Medium,Urgent,Medium,56.5,931.84
+10454,Electrician,6.9,12,3.28,High,Normal,Low,538.49,1844.07
+10455,Electrician,2.58,8,1.29,Medium,Normal,Medium,41.42,796.77
+10456,Electrician,1.4,11,2.47,Medium,Normal,Low,163.36,1038.13
+10457,AC Technician,8.05,15,0.69,High,Normal,Medium,206.89,1140.36
+10458,Mechanic,2.62,10,1.57,Low,Normal,High,41.62,999.26
+10459,Painter,2.87,8,1.82,Medium,Normal,Low,33.35,715.07
+10460,Carpenter,3.97,5,3.21,Low,Normal,High,147.14,1184.41
+10461,Mechanic,8.78,12,0.59,Medium,Urgent,Low,124.57,1020.53
+10462,Electrician,3.91,8,1.6,Low,Normal,Medium,17.11,746.97
+10463,AC Technician,1.63,12,0.8,Medium,Normal,Medium,22.68,928.63
+10464,Plumber,5.71,1,2.15,Medium,Urgent,Low,5.55,1057.66
+10465,Mechanic,2.72,3,2.54,Low,Urgent,Low,127.15,1294.93
+10466,Carpenter,15.02,2,3.48,Low,Normal,Medium,53.96,1392.38
+10467,Carpenter,3.85,11,1.13,Medium,Normal,High,59.61,860.68
+10468,AC Technician,0.77,8,2.79,Low,Normal,High,12.92,1295.08
+10469,Electrician,4.99,5,3.65,Medium,Normal,High,23.38,1299.87
+10470,Mechanic,15.64,5,0.57,High,Urgent,Medium,43.47,1370.0
+10471,Plumber,12.0,10,2.29,Low,Normal,Low,35.79,720.56
+10472,Mechanic,14.42,15,2.84,Medium,Normal,Low,78.87,1463.64
+10473,Electrician,1.85,15,1.34,Medium,Urgent,Medium,125.65,978.9
+10474,Electrician,7.44,8,0.74,Low,Urgent,High,678.32,1523.43
+10475,Plumber,2.29,11,2.81,Low,Urgent,Low,68.72,874.64
+10476,Plumber,4.53,2,0.75,Medium,Urgent,Low,213.88,998.15
+10477,Mechanic,1.54,15,1.4,Medium,Normal,Medium,30.57,929.07
+10478,Carpenter,2.43,1,1.53,High,Normal,High,13.13,1190.45
+10479,Carpenter,2.37,6,2.44,Medium,Normal,Medium,49.29,924.18
+10480,Plumber,7.37,11,1.06,Medium,Urgent,Medium,14.19,883.32
+10481,Plumber,6.87,15,1.03,High,Normal,Medium,71.14,827.14
+10482,Electrician,4.71,3,1.67,High,Normal,Medium,32.12,1045.25
+10483,Mechanic,1.46,10,2.93,High,Normal,Medium,9.93,1318.39
+10484,Plumber,3.08,3,6.48,Low,Urgent,Medium,397.83,2011.58
+10485,Electrician,2.25,1,0.62,High,Normal,Medium,40.95,955.06
+10486,Plumber,7.22,7,1.91,High,Normal,Medium,13.63,1064.95
+10487,Mechanic,9.01,9,0.8,Medium,Urgent,Low,172.12,1195.02
+10488,Plumber,8.25,4,2.95,Medium,Urgent,Low,33.83,1140.79
+10489,Mechanic,2.24,15,0.88,High,Normal,Low,208.55,1158.13
+10490,Mechanic,0.54,10,1.03,Medium,Normal,Low,33.67,777.12
+10491,Carpenter,1.08,7,1.09,Medium,Urgent,Low,40.82,790.63
+10492,Carpenter,10.74,8,1.5,Medium,Normal,Medium,98.97,1084.26
+10493,Carpenter,2.89,7,1.92,Medium,Normal,High,126.88,1204.06
+10494,Plumber,2.25,2,2.12,Medium,Emergency,Medium,151.18,1278.83
+10495,Painter,12.59,10,1.56,Low,Normal,Medium,64.09,807.94
+10496,Mechanic,9.59,12,0.69,Medium,Normal,High,118.94,1070.74
+10497,Mechanic,3.93,7,2.46,Medium,Normal,High,147.77,1410.51
+10498,Carpenter,3.12,7,1.52,Medium,Normal,Low,85.68,838.83
+10499,Plumber,3.51,14,3.22,Medium,Normal,Low,60.78,978.47
+10500,Mechanic,4.54,10,1.01,High,Urgent,Low,16.52,874.26
+10501,Painter,12.21,5,0.58,Medium,Normal,High,127.63,1019.53
+10502,AC Technician,5.23,1,1.54,Medium,Urgent,Low,73.13,1245.79
+10503,AC Technician,6.51,13,3.5,Low,Urgent,Medium,46.36,1576.8
+10504,Mechanic,8.95,10,1.73,Medium,Urgent,Medium,251.58,1428.16
+10505,Mechanic,1.66,10,1.39,High,Normal,Medium,16.81,1039.9
+10506,Painter,6.64,5,0.91,Medium,Urgent,Medium,362.87,1178.85
+10507,Plumber,3.12,3,4.66,High,Normal,High,68.56,1594.96
+10508,Painter,0.63,8,0.83,High,Urgent,Medium,96.3,889.75
+10509,Mechanic,0.83,12,1.0,Medium,Normal,High,47.23,933.55
+10510,Electrician,1.85,5,2.23,Medium,Urgent,Low,13.24,1008.39
+10511,Electrician,5.65,8,0.5,Medium,Normal,High,60.97,835.38
+10512,Painter,4.19,15,3.46,Medium,Normal,Medium,97.98,968.92
+10513,Electrician,4.41,4,2.31,Low,Normal,Low,137.86,893.05
+10514,Plumber,15.72,4,2.74,Low,Normal,High,57.51,1203.13
+10515,Plumber,1.55,4,2.22,Low,Normal,High,7.83,783.15
+10516,Electrician,3.78,14,1.42,Medium,Normal,High,15.0,809.8
+10517,Plumber,4.8,8,0.81,Low,Urgent,High,545.67,1219.1
+10518,Painter,2.27,14,1.44,Medium,Urgent,Medium,23.51,785.33
+10519,Electrician,3.94,15,0.86,Medium,Normal,Low,292.09,900.73
+10520,Painter,1.22,7,2.12,Medium,Urgent,Low,27.55,802.78
+10521,AC Technician,10.65,1,2.59,High,Urgent,High,58.41,1857.25
+10522,Plumber,2.36,5,3.92,Medium,Urgent,High,131.0,1521.5
+10523,Electrician,16.65,9,1.97,Low,Normal,High,30.87,1129.77
+10524,Carpenter,3.77,6,2.78,High,Normal,High,344.54,1500.74
+10525,Electrician,8.09,1,1.3,High,Urgent,Medium,75.62,1186.9
+10526,Plumber,3.71,15,1.17,Medium,Normal,Low,111.15,790.48
+10527,AC Technician,3.77,5,2.1,Medium,Normal,Low,53.65,1312.47
+10528,AC Technician,2.53,10,1.23,Low,Normal,Medium,135.47,822.69
+10529,Painter,4.2,15,1.85,Medium,Normal,Medium,339.95,1125.75
+10530,Plumber,4.85,9,0.81,Low,Normal,Low,61.48,620.44
+10531,Carpenter,2.19,11,0.91,Medium,Normal,High,395.33,1099.63
+10532,Carpenter,3.53,1,2.33,Low,Normal,Medium,38.03,1061.23
+10533,Plumber,2.49,11,2.72,Medium,Normal,Medium,150.52,1044.01
+10534,Carpenter,20.2,13,0.85,Low,Normal,High,114.33,1017.08
+10535,Electrician,3.62,14,2.38,Low,Urgent,Medium,24.08,921.41
+10536,Electrician,11.73,2,1.13,Low,Normal,Medium,86.82,964.51
+10537,Mechanic,3.35,4,1.58,Medium,Normal,Medium,70.62,1129.36
+10538,Electrician,4.65,1,3.78,Low,Normal,Medium,29.87,1332.48
+10539,Electrician,1.49,14,2.59,Medium,Normal,Low,100.28,1085.98
+10540,Painter,2.8,5,2.57,Medium,Emergency,Medium,81.15,1189.56
+10541,AC Technician,4.49,8,5.12,Medium,Normal,Medium,65.2,2173.9
+10542,Mechanic,12.08,8,1.01,Low,Normal,High,65.46,1069.58
+10543,Painter,4.53,11,0.85,High,Normal,High,64.07,956.62
+10544,AC Technician,10.45,14,1.0,Medium,Normal,Low,48.54,925.02
+10545,Electrician,6.12,5,1.34,Low,Normal,High,80.63,778.06
+10546,Mechanic,12.45,12,0.5,Low,Urgent,Low,36.82,732.19
+10547,Plumber,3.7,5,1.38,Low,Normal,Low,999.05,1510.96
+10548,Electrician,21.56,3,1.12,Medium,Urgent,Medium,17.13,1240.09
+10549,Painter,2.72,2,2.55,Low,Normal,High,39.07,940.81
+10550,Mechanic,2.22,6,1.95,High,Normal,High,42.28,1287.49
+10551,Mechanic,1.61,9,1.08,Medium,Urgent,High,539.42,1555.73
+10552,Electrician,20.66,12,2.26,Low,Normal,Low,18.73,983.02
+10553,Electrician,6.96,13,2.46,Medium,Urgent,Low,107.33,1224.57
+10554,AC Technician,3.03,8,0.97,Low,Normal,Low,89.87,742.97
+10555,Electrician,9.48,7,1.16,Low,Normal,Medium,97.87,807.12
+10556,Plumber,6.33,3,0.5,Medium,Normal,Medium,241.37,909.5
+10557,Plumber,15.89,14,0.8,Low,Normal,Low,236.47,786.75
+10558,Mechanic,1.27,6,0.99,Low,Urgent,Medium,44.66,948.46
+10559,Mechanic,3.19,12,1.64,High,Normal,Medium,85.12,1216.37
+10560,Mechanic,2.76,10,0.87,Medium,Normal,Medium,10.87,741.38
+10561,Electrician,0.93,14,1.14,High,Urgent,Medium,77.41,1116.07
+10562,Plumber,8.28,15,0.73,Low,Urgent,Medium,31.69,702.95
+10563,Painter,3.18,11,1.74,High,Urgent,Medium,58.18,1087.85
+10564,Carpenter,6.57,10,2.04,Medium,Urgent,Medium,13.0,989.78
+10565,Carpenter,21.09,3,2.01,Low,Normal,Low,105.1,1154.87
+10566,Carpenter,2.99,1,1.58,High,Normal,Low,12.85,1179.52
+10567,Painter,2.85,9,0.6,Low,Emergency,High,81.31,748.13
+10568,Electrician,4.2,11,1.07,Medium,Normal,Medium,20.56,759.98
+10569,Plumber,7.85,12,1.22,High,Normal,Low,29.97,839.02
+10570,Mechanic,2.57,4,1.22,Medium,Urgent,Medium,222.46,1431.66
+10571,Plumber,2.45,8,1.64,Medium,Normal,Medium,126.21,938.49
+10572,Painter,8.26,13,3.8,Medium,Urgent,Low,221.23,1362.21
+10573,Mechanic,5.07,2,2.59,Low,Normal,Low,333.53,1379.5
+10574,Painter,0.88,6,0.85,High,Urgent,High,32.37,894.6
+10575,AC Technician,1.6,15,2.39,Low,Normal,Medium,313.87,1453.38
+10576,Mechanic,11.37,3,2.33,Low,Normal,Low,16.19,1029.41
+10577,AC Technician,5.15,5,0.95,Low,Urgent,High,147.84,1101.42
+10578,Mechanic,2.23,8,2.65,High,Normal,Medium,42.81,1402.6
+10579,AC Technician,3.41,11,1.42,Medium,Normal,Medium,27.65,1039.86
+10580,Plumber,3.89,4,0.65,Medium,Urgent,Low,129.6,852.76
+10581,Mechanic,6.55,12,2.08,High,Emergency,Low,180.36,1636.09
+10582,Mechanic,1.45,4,1.79,Low,Emergency,Low,175.08,1328.99
+10583,Electrician,2.11,6,1.36,High,Normal,High,86.91,1030.23
+10584,Plumber,4.7,9,1.53,Low,Normal,Medium,79.99,746.32
+10585,AC Technician,3.59,1,1.0,Medium,Normal,High,118.73,1217.91
+10586,Carpenter,5.82,12,2.29,Low,Normal,Low,94.99,919.81
+10587,Electrician,1.59,11,1.53,High,Normal,Medium,120.46,1139.95
+10588,Plumber,4.99,13,1.74,High,Normal,Medium,85.97,1019.63
+10589,Electrician,8.47,5,1.96,Medium,Normal,Medium,162.84,1101.25
+10590,Electrician,5.48,6,0.77,Low,Normal,Medium,13.77,464.34
+10591,AC Technician,4.26,14,0.9,Low,Normal,Medium,61.48,700.88
+10592,Mechanic,3.6,2,0.5,Medium,Normal,Low,17.57,771.53
+10593,Plumber,2.11,8,2.23,Medium,Normal,Low,92.45,846.8
+10594,Carpenter,3.66,8,0.74,Low,Urgent,High,362.1,1043.54
+10595,Electrician,9.55,7,1.7,Medium,Emergency,Low,43.64,1081.72
+10596,Plumber,3.54,7,1.97,Medium,Normal,Low,79.62,918.4
+10597,Carpenter,2.03,12,2.28,High,Emergency,High,149.38,1627.33
+10598,Carpenter,2.71,3,0.74,Medium,Urgent,Low,8.87,690.61
+10599,AC Technician,4.46,14,1.51,Medium,Normal,Medium,41.59,1052.68
+10600,Carpenter,2.95,14,4.42,Medium,Normal,High,100.94,1495.03
+10601,Mechanic,5.47,3,4.54,Low,Normal,Medium,3.87,1528.53
+10602,Painter,5.62,15,2.89,Medium,Normal,Low,26.4,812.11
+10603,AC Technician,7.32,4,1.93,Medium,Normal,Medium,210.79,1414.48
+10604,Carpenter,10.75,1,0.84,Low,Normal,Medium,191.14,1030.33
+10605,AC Technician,7.9,6,2.45,Medium,Urgent,Medium,101.93,1612.32
+10606,Painter,1.97,12,1.42,High,Normal,Medium,169.39,942.97
+10607,AC Technician,2.01,13,2.22,Medium,Normal,High,86.93,1372.81
+10608,Electrician,3.65,10,1.06,Medium,Emergency,Low,122.17,1018.65
+10609,Painter,2.79,13,1.41,Medium,Emergency,Low,51.13,827.05
+10610,Mechanic,1.7,4,1.74,Medium,Urgent,Medium,78.71,1196.0
+10611,Mechanic,2.81,14,1.83,Low,Urgent,Medium,37.25,962.01
+10612,Carpenter,2.74,10,2.13,High,Emergency,High,248.01,1729.07
+10613,AC Technician,2.38,3,1.1,High,Normal,Low,321.04,1499.27
+10614,AC Technician,3.07,2,0.68,Low,Urgent,Low,278.64,1113.13
+10615,Plumber,9.01,5,4.29,Low,Normal,Medium,46.61,1176.96
+10616,Painter,4.45,2,7.34,Medium,Normal,High,27.01,1780.46
+10617,Painter,22.87,5,2.07,Medium,Normal,Low,251.38,1340.41
+10618,Plumber,4.36,15,0.69,Medium,Normal,High,120.77,734.77
+10619,Electrician,3.13,4,0.97,Medium,Normal,Medium,97.38,816.18
+10620,Electrician,3.87,10,2.15,Medium,Normal,Low,37.2,879.55
+10621,Painter,4.64,15,3.6,Medium,Normal,Medium,107.3,1041.16
+10622,Mechanic,5.28,4,0.74,Low,Normal,Low,23.68,715.49
+10623,AC Technician,17.21,11,1.45,Low,Normal,Medium,132.17,1170.61
+10624,Mechanic,2.1,7,1.77,Medium,Urgent,Low,278.35,1287.03
+10625,AC Technician,7.16,5,2.68,High,Normal,Medium,358.18,1935.03
+10626,Plumber,4.48,15,1.27,Medium,Normal,Low,142.38,686.51
+10627,Painter,1.24,10,0.59,Medium,Normal,High,17.6,478.89
+10628,Electrician,6.72,7,2.31,High,Urgent,High,85.4,1499.97
+10629,Mechanic,9.61,13,3.15,Medium,Normal,Medium,595.67,1940.09
+10630,Painter,2.08,14,1.49,Medium,Normal,Medium,29.41,820.9
+10631,AC Technician,3.83,12,2.02,Low,Normal,High,66.08,1307.67
+10632,Painter,1.11,14,1.17,Medium,Urgent,Low,288.16,909.58
+10633,Electrician,1.56,5,0.93,Medium,Emergency,High,129.95,1311.23
+10634,Plumber,8.2,6,2.96,Medium,Urgent,Medium,837.28,2041.62
+10635,Electrician,2.76,4,1.99,Medium,Urgent,High,33.69,1098.58
+10636,Electrician,1.74,11,2.13,Medium,Normal,Low,26.06,671.0
+10637,Carpenter,4.55,13,3.98,Low,Normal,Low,238.44,1338.47
+10638,Carpenter,2.65,10,0.82,High,Normal,Medium,21.2,874.73
+10639,Painter,2.75,9,1.11,Low,Normal,Low,57.58,514.52
+10640,AC Technician,6.57,12,1.73,Medium,Emergency,Low,65.65,1362.96
+10641,Painter,1.67,3,1.11,Medium,Emergency,High,197.55,1091.98
+10642,Painter,2.01,6,2.55,Low,Normal,Low,129.58,721.96
+10643,Electrician,4.31,11,1.4,Medium,Normal,Low,110.73,874.0
+10644,Plumber,7.75,1,0.85,Low,Normal,Low,46.88,623.35
+10645,Carpenter,9.41,14,1.63,Medium,Normal,Medium,236.28,1116.69
+10646,AC Technician,2.39,3,1.74,High,Normal,Medium,3927.76,5120.06
+10647,Electrician,7.58,12,2.8,Medium,Normal,Low,139.95,1161.0
+10648,Mechanic,2.19,10,2.0,High,Normal,High,77.45,1300.83
+10649,Carpenter,14.37,13,2.09,Low,Normal,High,19.15,1090.33
+10650,Electrician,1.71,12,1.91,Medium,Normal,Low,37.06,762.08
+10651,Plumber,10.04,8,1.4,High,Urgent,High,56.62,1216.96
+10652,AC Technician,2.4,12,1.01,High,Normal,Medium,41.08,1252.74
+10653,Carpenter,16.44,6,1.88,Medium,Normal,Medium,68.99,1093.82
+10654,Plumber,5.9,9,1.28,Medium,Normal,High,414.89,1188.65
+10655,AC Technician,1.86,14,4.47,High,Urgent,High,244.0,2375.91
+10656,Plumber,2.65,2,3.6,Medium,Normal,Medium,59.81,1091.87
+10657,AC Technician,6.77,6,2.32,Medium,Urgent,Medium,20.94,1488.82
+10658,Plumber,8.23,1,1.98,Low,Normal,Low,267.03,1118.66
+10659,Carpenter,3.67,9,1.49,Low,Normal,Medium,66.75,780.52
+10660,Plumber,3.98,12,0.72,Medium,Normal,Medium,12.47,398.88
+10661,Plumber,6.66,1,1.37,Medium,Urgent,Low,142.94,1033.52
+10662,AC Technician,4.24,9,1.67,Low,Emergency,High,195.52,1397.94
+10663,Electrician,1.52,7,1.81,Low,Urgent,Medium,6.2,891.35
+10664,Electrician,2.15,12,2.1,Medium,Urgent,Low,30.74,1032.26
+10665,Plumber,4.57,4,2.78,Medium,Normal,High,62.77,1156.77
+10666,Carpenter,9.25,3,1.02,Medium,Normal,Medium,146.13,910.83
+10667,Painter,12.35,2,1.03,Medium,Normal,Medium,41.86,971.09
+10668,AC Technician,6.76,7,3.86,Low,Normal,Medium,30.5,1529.49
+10669,Plumber,4.74,8,2.53,High,Normal,High,145.06,1428.57
+10670,Plumber,6.61,14,1.23,Medium,Urgent,High,43.89,985.48
+10671,Electrician,2.39,7,1.47,Low,Urgent,Low,120.55,856.55
+10672,Mechanic,3.45,3,1.47,Medium,Urgent,Medium,23.07,1094.85
+10673,AC Technician,2.13,11,1.6,Medium,Normal,High,18.13,1218.4
+10674,Carpenter,1.57,1,2.1,Medium,Urgent,High,149.2,1362.73
+10675,Carpenter,4.9,6,7.55,Medium,Urgent,Low,90.24,2091.13
+10676,Plumber,4.41,10,1.76,Medium,Urgent,Medium,176.35,1086.23
+10677,AC Technician,6.33,4,2.37,Medium,Normal,High,41.16,1435.52
+10678,Mechanic,5.72,9,0.55,Low,Normal,Low,31.65,656.41
+10679,Electrician,4.59,7,1.16,Medium,Urgent,Medium,273.34,1225.17
+10680,Plumber,5.76,15,3.36,Low,Emergency,Medium,15.29,1264.62
+10681,Electrician,3.74,5,2.01,Medium,Normal,Medium,245.05,1178.19
+10682,Electrician,5.19,14,0.5,Medium,Normal,Medium,262.57,769.51
+10683,Electrician,2.29,10,2.38,Medium,Normal,Low,165.69,1083.83
+10684,Mechanic,5.03,12,5.15,Low,Normal,High,35.24,1670.14
+10685,Carpenter,6.24,3,0.5,Medium,Urgent,Low,30.98,805.62
+10686,Plumber,2.38,1,4.02,Medium,Normal,High,56.82,1340.82
+10687,Mechanic,4.0,11,0.5,Medium,Normal,Medium,19.2,658.05
+10688,AC Technician,2.46,8,2.81,Medium,Urgent,Low,26.8,1434.85
+10689,Painter,2.64,5,1.56,Low,Normal,High,133.58,948.97
+10690,Mechanic,1.72,14,0.5,Medium,Normal,High,134.2,892.96
+10691,Plumber,9.6,5,2.07,Medium,Normal,Medium,24.54,1019.92
+10692,AC Technician,8.31,7,3.2,Medium,Normal,Low,137.84,1730.3
+10693,Plumber,5.68,11,1.97,Low,Emergency,Medium,110.42,1126.21
+10694,Plumber,15.96,15,2.25,High,Urgent,High,317.31,1673.84
+10695,AC Technician,3.37,14,1.22,High,Emergency,Low,123.86,1464.25
+10696,Mechanic,34.22,10,0.5,High,Normal,High,202.06,1647.39
+10697,Painter,3.27,2,2.41,Low,Urgent,Medium,112.96,1104.34
+10698,Carpenter,4.64,2,4.64,Medium,Normal,Medium,186.78,1714.45
+10699,Carpenter,2.9,11,3.16,Low,Urgent,Medium,19.35,912.11
+10700,Plumber,5.04,8,0.5,High,Normal,Low,62.07,711.98
+10701,Plumber,7.04,2,0.61,Medium,Normal,High,67.43,874.04
+10702,Plumber,3.55,11,0.93,Low,Normal,Low,54.94,442.45
+10703,Electrician,13.86,15,0.58,Medium,Urgent,High,109.28,832.21
+10704,AC Technician,4.58,1,1.61,High,Urgent,Low,132.21,1490.56
+10705,Plumber,4.69,13,2.0,High,Normal,Low,103.78,1044.21
+10706,Mechanic,2.0,6,0.65,Medium,Normal,High,58.74,840.6
+10707,Painter,5.21,6,2.54,Medium,Urgent,Medium,33.59,932.33
+10708,Painter,3.5,11,2.28,Medium,Normal,Low,210.02,935.92
+10709,Mechanic,2.49,4,1.12,High,Normal,Medium,99.46,1193.02
+10710,Mechanic,2.21,3,1.41,Medium,Urgent,Low,25.31,1005.99
+10711,AC Technician,26.41,15,0.5,Medium,Normal,High,57.76,1331.66
+10712,Carpenter,3.19,6,1.28,Medium,Urgent,Low,12.26,833.27
+10713,Painter,1.35,3,1.58,High,Normal,Medium,72.63,896.08
+10714,AC Technician,2.33,11,1.74,Low,Urgent,Low,57.49,989.62
+10715,Painter,3.72,4,1.98,Medium,Normal,Medium,39.47,814.91
+10716,Electrician,5.72,12,1.82,Low,Urgent,High,341.93,1366.98
+10717,Mechanic,5.75,2,1.33,Medium,Normal,High,22.06,1086.62
+10718,Electrician,6.28,8,1.87,Medium,Urgent,Medium,142.08,1190.33
+10719,Carpenter,2.42,7,2.92,Low,Urgent,Low,624.35,1595.78
+10720,AC Technician,4.93,15,1.48,Medium,Normal,Low,205.87,1314.65
+10721,Mechanic,2.05,8,1.91,Low,Normal,High,67.93,1067.2
+10722,Mechanic,2.47,14,1.4,High,Normal,Low,22.55,1004.75
+10723,Electrician,1.99,4,1.05,High,Normal,Medium,17.96,972.68
+10724,AC Technician,1.64,8,2.17,Medium,Normal,Medium,46.45,1255.26
+10725,Electrician,8.3,13,1.11,Medium,Normal,High,35.27,870.46
+10726,Electrician,6.33,3,1.99,Low,Normal,Medium,34.14,795.3
+10727,Plumber,7.79,14,1.6,High,Emergency,Medium,50.59,1315.49
+10728,Electrician,3.97,12,1.3,Medium,Normal,High,63.29,902.0
+10729,Mechanic,6.75,11,1.28,Low,Normal,High,113.89,916.41
+10730,Mechanic,1.09,4,1.14,High,Normal,Medium,20.33,1092.93
+10731,Plumber,7.18,13,0.57,Low,Normal,High,35.44,580.76
+10732,Electrician,4.38,13,1.99,Medium,Normal,Medium,59.76,845.77
+10733,Electrician,6.06,5,1.81,Low,Urgent,Medium,57.66,955.41
+10734,Plumber,5.07,9,2.66,Medium,Normal,Low,439.85,1394.82
+10735,Electrician,1.9,1,1.13,Low,Normal,Medium,88.43,841.95
+10736,Carpenter,1.31,6,5.08,Low,Normal,Medium,13.96,1332.44
+10737,Electrician,2.31,3,1.24,Medium,Normal,Low,106.5,829.54
+10738,Plumber,5.79,9,0.91,High,Urgent,Low,120.98,1061.37
+10739,Plumber,6.34,9,0.85,Low,Normal,Medium,61.86,608.03
+10740,Plumber,1.44,8,0.54,Medium,Normal,Low,20.83,430.56
+10741,Electrician,1.9,11,4.06,Medium,Normal,Medium,406.69,1570.23
+10742,Electrician,2.29,14,3.67,High,Normal,Medium,24.05,1322.24
+10743,AC Technician,2.98,3,2.28,Low,Normal,Medium,135.74,1355.75
+10744,Electrician,1.45,4,0.9,Medium,Normal,Low,85.63,787.91
+10745,Mechanic,1.39,4,4.82,High,Emergency,Medium,127.84,2177.51
+10746,Mechanic,2.13,14,1.26,Medium,Normal,Medium,386.39,1261.88
+10747,Plumber,4.1,2,1.33,Medium,Normal,Medium,122.93,901.96
+10748,Mechanic,1.65,1,3.82,High,Urgent,Medium,40.1,1858.52
+10749,Painter,3.55,3,2.36,Medium,Normal,High,211.87,1097.13
+10750,Painter,8.27,12,6.14,Medium,Normal,Low,37.3,1459.05
+10751,Plumber,1.51,9,1.83,Medium,Urgent,Medium,82.56,950.27
+10752,Plumber,3.32,14,1.23,High,Urgent,Medium,19.24,1011.57
+10753,Plumber,8.07,4,1.07,High,Emergency,High,24.95,1313.71
+10754,Mechanic,2.85,6,0.5,Medium,Urgent,Low,73.8,781.89
+10755,Carpenter,2.55,9,1.32,Medium,Normal,Medium,101.3,863.46
+10756,Plumber,8.91,2,3.19,Medium,Urgent,Medium,12.78,1371.97
+10757,Plumber,3.09,14,2.27,Low,Normal,Medium,115.27,932.45
+10758,AC Technician,8.54,13,1.59,Low,Normal,High,30.89,1032.44
+10759,Electrician,5.25,3,0.85,Low,Urgent,Low,252.07,829.86
+10760,Mechanic,3.01,13,1.81,Low,Urgent,Low,49.31,998.69
+10761,Carpenter,5.45,7,2.94,Medium,Urgent,Medium,22.79,1285.99
+10762,Electrician,4.86,6,2.05,Low,Normal,Medium,75.63,881.04
+10763,Electrician,8.04,15,1.74,Low,Urgent,Low,28.04,903.02
+10764,Electrician,2.6,8,0.96,Medium,Normal,Medium,249.37,835.15
+10765,AC Technician,3.97,4,2.68,Low,Urgent,Low,70.14,1331.74
+10766,Electrician,3.69,13,0.5,Low,Urgent,High,60.24,604.15
+10767,Electrician,6.4,11,1.99,Low,Normal,Medium,126.7,910.24
+10768,Electrician,1.84,3,7.72,Low,Urgent,Low,25.66,1750.35
+10769,Electrician,8.02,11,0.62,Medium,Normal,Medium,19.31,794.81
+10770,Carpenter,5.4,10,1.35,Medium,Normal,High,105.46,1086.62
+10771,Plumber,1.49,5,1.56,High,Emergency,High,23.34,1292.94
+10772,Mechanic,9.21,7,1.18,Medium,Normal,Low,23.34,818.56
+10773,Carpenter,19.27,13,2.98,Medium,Normal,Medium,161.86,1457.66
+10774,Painter,7.94,3,2.1,High,Normal,Low,118.52,1224.52
+10775,Electrician,10.78,11,1.72,Medium,Normal,Low,20.01,916.45
+10776,AC Technician,4.1,13,2.57,Medium,Normal,High,37.75,1483.97
+10777,Carpenter,1.17,15,1.58,Medium,Normal,High,28.4,856.84
+10778,Electrician,1.02,5,11.26,Medium,Normal,Low,414.19,2848.64
+10779,Painter,4.64,4,1.72,Medium,Normal,High,173.47,1014.62
+10780,AC Technician,2.52,15,1.77,Low,Urgent,Medium,46.02,995.86
+10781,Plumber,2.0,7,0.54,Medium,Normal,Medium,124.74,821.31
+10782,AC Technician,3.69,9,1.12,Low,Normal,High,18.06,922.6
+10783,Mechanic,6.01,8,3.19,Medium,Urgent,Medium,35.78,1563.06
+10784,Carpenter,1.36,8,0.69,High,Normal,High,77.86,939.2
+10785,AC Technician,2.79,10,0.5,Medium,Normal,Low,110.19,723.95
+10786,Plumber,11.44,7,1.6,Low,Normal,Medium,63.6,887.44
+10787,Painter,1.78,6,3.67,Medium,Normal,Medium,89.84,970.49
+10788,Plumber,7.22,7,1.61,Medium,Urgent,High,75.82,1092.17
+10789,Painter,2.72,10,1.27,High,Normal,Low,59.53,839.21
+10790,Carpenter,5.71,13,0.5,Medium,Normal,Medium,52.14,716.89
+10791,Electrician,8.5,9,2.08,Medium,Urgent,Medium,45.77,1073.17
+10792,Plumber,6.58,11,2.36,Medium,Normal,Medium,88.41,983.4
+10793,Plumber,7.42,7,0.52,Medium,Urgent,Low,105.72,726.05
+10794,Electrician,1.68,12,3.17,Medium,Normal,Low,85.49,1137.21
+10795,Electrician,8.6,6,2.52,Low,Normal,Medium,21.57,977.72
+10796,Plumber,2.09,7,3.16,Low,Urgent,Low,25.82,934.29
+10797,Electrician,4.65,1,2.25,Low,Normal,Medium,104.47,982.63
+10798,Electrician,4.65,4,2.35,Medium,Normal,Medium,305.42,1440.5
+10799,Carpenter,5.47,12,2.17,High,Emergency,High,81.65,1447.5
+10800,Carpenter,4.92,2,2.69,Medium,Normal,High,46.45,1147.23
+10801,Painter,2.1,4,0.51,Medium,Urgent,Low,87.74,703.21
+10802,Plumber,1.46,12,0.62,High,Normal,High,22.49,820.36
+10803,AC Technician,7.23,14,0.99,Low,Normal,High,259.55,1244.71
+10804,Carpenter,4.41,7,1.45,Low,Urgent,Medium,84.49,929.73
+10805,Electrician,8.82,7,2.0,High,Normal,Medium,35.89,1166.29
+10806,Electrician,3.74,8,1.92,High,Normal,Low,59.34,1074.82
+10807,Carpenter,1.4,12,3.13,Medium,Urgent,Medium,41.39,1239.43
+10808,Electrician,7.73,8,3.2,Low,Normal,Medium,260.26,1426.21
+10809,Mechanic,2.95,3,0.91,High,Normal,Medium,57.27,1105.24
+10810,AC Technician,4.93,7,1.82,Medium,Urgent,Low,81.89,1218.44
+10811,Electrician,2.42,4,0.93,Medium,Normal,Low,124.43,788.61
+10812,Electrician,12.6,11,1.4,Low,Normal,Medium,33.42,636.61
+10813,AC Technician,2.05,3,1.91,Medium,Urgent,Low,85.09,1290.07
+10814,Mechanic,3.03,10,0.5,High,Normal,Medium,92.24,1060.7
+10815,Electrician,4.17,2,6.99,High,Emergency,High,14.82,2445.54
+10816,AC Technician,1.76,15,2.23,Medium,Urgent,Medium,90.26,1404.51
+10817,AC Technician,4.89,10,1.08,Medium,Normal,Low,66.97,991.83
+10818,Mechanic,12.31,3,5.18,Medium,Normal,Low,79.84,2013.49
+10819,Carpenter,2.71,15,1.26,Medium,Emergency,Medium,72.65,1162.43
+10820,Plumber,5.13,9,1.7,Medium,Urgent,High,90.85,1098.75
+10821,Electrician,0.53,10,1.16,Low,Normal,Medium,267.03,807.7
+10822,Carpenter,3.75,1,4.37,Low,Normal,High,21.55,1221.57
+10823,Plumber,3.08,3,1.47,Medium,Normal,High,49.79,951.69
+10824,Carpenter,2.14,13,1.72,Low,Urgent,Low,136.54,927.39
+10825,Painter,8.4,8,3.31,Low,Urgent,Medium,113.4,1119.32
+10826,Electrician,3.05,10,2.25,High,Urgent,Medium,110.99,1278.97
+10827,Carpenter,3.39,15,1.52,Medium,Normal,Medium,1100.56,1964.15
+10828,Plumber,2.94,7,3.12,Low,Urgent,Medium,129.56,1088.2
+10829,AC Technician,0.97,6,7.57,Medium,Normal,Medium,217.23,2660.37
+10830,Plumber,1.71,13,1.91,Medium,Normal,Medium,51.57,812.47
+10831,Carpenter,7.71,1,1.69,Medium,Normal,Medium,25.97,1045.45
+10832,Mechanic,0.84,7,1.74,Medium,Normal,Medium,51.2,936.1
+10833,Plumber,2.22,13,3.53,Medium,Normal,Low,142.87,1150.32
+10834,Carpenter,2.89,4,1.08,Low,Normal,Medium,105.3,702.5
+10835,Carpenter,13.54,5,1.32,Medium,Normal,Medium,104.93,1014.31
+10836,Mechanic,6.71,8,0.6,Low,Urgent,Medium,56.58,905.06
+10837,Painter,2.58,2,0.75,Medium,Normal,Low,48.24,579.68
+10838,AC Technician,9.87,2,1.14,Low,Normal,Low,58.57,1062.77
+10839,Plumber,2.26,4,1.51,Low,Normal,Medium,144.67,784.5
+10840,Mechanic,7.98,14,4.7,Low,Normal,Medium,162.51,1646.09
+10841,Electrician,1.45,4,2.19,High,Normal,Low,25.63,1158.82
+10842,Painter,8.35,11,0.89,Low,Urgent,Medium,150.26,826.93
+10843,Mechanic,2.88,7,1.0,Low,Normal,Medium,36.57,767.51
+10844,Plumber,1.84,12,3.68,Low,Normal,Medium,112.05,1107.08
+10845,Electrician,3.3,5,3.15,Medium,Urgent,Low,57.86,1338.51
+10846,AC Technician,4.71,14,1.6,Medium,Normal,Medium,335.56,1413.57
+10847,Plumber,2.7,6,1.19,High,Urgent,High,46.15,1129.47
+10848,Carpenter,5.75,12,3.15,Medium,Normal,Medium,83.81,1218.94
+10849,Electrician,2.54,13,0.85,Medium,Urgent,Medium,128.59,879.86
+10850,AC Technician,6.03,7,2.0,Medium,Normal,Low,29.25,1045.75
+10851,Electrician,5.3,11,6.42,Low,Normal,Low,65.18,1593.95
+10852,Electrician,3.69,2,1.78,High,Normal,High,53.7,1340.39
+10853,AC Technician,2.81,8,0.97,High,Normal,High,41.94,1227.0
+10854,AC Technician,4.3,6,2.02,Low,Urgent,Low,45.16,1075.78
+10855,Electrician,5.73,15,1.17,Medium,Normal,High,213.15,1120.31
+10856,Mechanic,17.02,15,0.66,Low,Normal,Low,38.53,786.89
+10857,Painter,7.59,12,2.42,Medium,Urgent,Medium,123.52,967.6
+10858,AC Technician,7.79,15,3.14,Medium,Urgent,Medium,96.02,1759.84
+10859,Plumber,35.65,15,1.29,High,Normal,Medium,17.34,1276.39
+10860,Mechanic,5.59,12,1.24,Medium,Normal,Medium,117.82,1149.63
+10861,Painter,5.47,9,0.86,Medium,Urgent,Medium,17.06,823.65
+10862,Painter,6.4,4,1.43,Medium,Urgent,Low,131.38,926.37
+10863,Painter,1.87,13,1.11,Low,Urgent,High,42.22,748.66
+10864,Mechanic,2.8,3,0.84,Medium,Urgent,Low,70.69,1122.24
+10865,Electrician,2.68,3,5.07,Medium,Normal,Low,19.22,1484.34
+10866,AC Technician,6.15,14,2.09,Medium,Normal,High,79.23,1377.41
+10867,AC Technician,3.4,2,2.24,High,Normal,Medium,177.14,1845.14
+10868,Painter,4.26,3,2.71,Low,Normal,Medium,31.28,817.96
+10869,Electrician,8.44,8,2.53,Low,Urgent,Low,38.2,1054.58
+10870,Electrician,7.18,9,1.21,Low,Normal,Low,110.46,652.93
+10871,Painter,3.43,1,1.86,Low,Normal,Low,113.25,647.81
+10872,Electrician,2.38,6,1.33,Medium,Normal,Medium,6.15,725.16
+10873,AC Technician,8.74,4,2.06,High,Normal,Medium,526.06,1985.32
+10874,Plumber,6.73,5,1.94,Medium,Normal,Medium,118.93,1024.95
+10875,Carpenter,1.21,3,1.24,Medium,Normal,High,140.74,896.19
+10876,AC Technician,3.08,11,0.69,Medium,Urgent,High,60.73,1127.39
+10877,Plumber,4.35,8,1.72,Medium,Normal,Medium,10.96,728.08
+10878,Plumber,6.76,15,1.38,High,Normal,High,137.65,1187.66
+10879,Carpenter,7.43,1,0.5,Medium,Normal,High,39.84,964.63
+10880,Mechanic,4.73,12,2.15,Medium,Normal,High,120.78,1279.29
+10881,Plumber,5.88,14,2.85,High,Urgent,Medium,56.33,1267.0
+10882,Carpenter,4.04,8,7.52,Medium,Normal,Low,88.95,1959.25
+10883,AC Technician,2.37,11,1.23,Low,Urgent,Low,32.3,972.42
+10884,Mechanic,3.2,7,1.12,Medium,Normal,High,166.4,1112.48
+10885,Electrician,3.91,9,0.79,Medium,Normal,Medium,21.36,778.75
+10886,Plumber,3.76,14,1.78,Medium,Normal,High,662.2,1520.05
+10887,Plumber,0.99,8,1.78,High,Urgent,Medium,657.17,1650.5
+10888,Electrician,2.9,9,0.95,Medium,Emergency,Low,358.78,1160.27
+10889,Electrician,4.02,15,1.41,Medium,Normal,Medium,251.01,1019.08
+10890,Carpenter,3.15,8,0.5,High,Normal,High,64.42,998.68
+10891,Plumber,3.23,3,2.79,Medium,Normal,Low,225.1,1227.05
+10892,AC Technician,5.48,11,0.97,Medium,Normal,Medium,63.68,989.73
+10893,Plumber,1.77,11,1.53,Low,Normal,High,14.83,758.26
+10894,Electrician,1.19,4,0.65,Medium,Urgent,Low,315.2,1004.93
+10895,Painter,3.0,11,1.09,Medium,Normal,Low,216.77,715.57
+10896,AC Technician,6.69,1,1.32,Low,Urgent,Medium,67.94,1108.49
+10897,Plumber,13.0,5,1.56,Medium,Urgent,High,20.59,1099.28
+10898,Electrician,6.77,13,2.11,Low,Normal,Medium,39.01,776.13
+10899,Electrician,1.34,10,3.83,Low,Normal,Low,11.35,1135.13
+10900,Mechanic,3.26,10,2.47,Medium,Urgent,Low,180.38,1422.97
+10901,Mechanic,4.64,10,2.85,Low,Normal,Medium,14.11,1144.86
+10902,Plumber,4.38,3,3.84,Medium,Normal,Medium,93.39,1361.04
+10903,Electrician,5.69,15,2.23,Medium,Urgent,Low,30.15,951.56
+10904,Mechanic,1.99,5,1.53,Medium,Normal,High,16.83,1062.38
+10905,AC Technician,4.04,12,2.93,Low,Urgent,Low,88.97,1533.71
+10906,Carpenter,5.22,15,3.05,Medium,Normal,High,50.21,1207.43
+10907,Mechanic,6.99,4,2.34,Low,Normal,High,162.1,1503.8
+10908,Electrician,2.16,10,0.64,Medium,Normal,Medium,19.74,681.24
+10909,Plumber,3.01,1,0.93,Medium,Normal,Medium,32.87,843.7
+10910,Plumber,0.55,10,1.32,Medium,Normal,Low,6.44,687.11
+10911,Painter,2.47,7,2.54,Medium,Normal,Medium,7.89,813.17
+10912,AC Technician,2.64,2,1.55,High,Normal,Medium,423.35,1695.58
+10913,AC Technician,1.85,11,3.17,Low,Normal,Low,563.18,1777.38
+10914,AC Technician,4.35,15,3.54,High,Normal,Medium,76.92,1718.27
+10915,AC Technician,3.71,2,3.3,High,Normal,Low,30.76,1705.41
+10916,AC Technician,0.76,14,3.31,Medium,Normal,Low,52.02,1411.77
+10917,Electrician,4.5,13,0.82,Low,Normal,Medium,167.93,833.33
+10918,Electrician,1.98,9,2.12,Low,Normal,Medium,41.91,834.79
+10919,Plumber,5.47,14,1.08,High,Normal,Low,88.91,1046.86
+10920,Mechanic,1.53,5,0.56,Low,Normal,Low,69.22,503.47
+10921,Electrician,3.94,11,1.31,High,Normal,Low,39.69,836.54
+10922,Painter,3.15,11,3.57,Medium,Urgent,Medium,41.42,1097.22
+10923,Carpenter,4.8,9,2.09,Medium,Urgent,Medium,94.0,1228.51
+10924,Mechanic,4.22,13,5.48,Medium,Normal,Low,26.39,1788.95
+10925,Electrician,3.21,14,1.75,Low,Urgent,Medium,110.14,839.67
+10926,Plumber,1.28,12,7.15,Medium,Normal,High,43.75,1704.74
+10927,Electrician,1.33,9,1.75,High,Normal,Medium,79.63,980.41
+10928,AC Technician,2.53,15,1.59,Low,Normal,Medium,279.77,1101.2
+10929,Mechanic,3.83,9,0.71,High,Normal,Medium,59.25,1143.99
+10930,Painter,2.49,10,3.12,High,Normal,High,175.88,1299.69
+10931,Plumber,6.05,3,1.15,Low,Normal,High,11.68,731.63
+10932,Plumber,3.15,5,1.05,Medium,Urgent,Low,43.8,789.86
+10933,Plumber,1.93,14,3.47,Low,Normal,Low,72.07,892.94
+10934,Painter,3.16,8,3.22,Medium,Normal,Low,479.78,1275.18
+10935,Painter,4.54,8,3.16,High,Normal,Medium,9.88,1090.65
+10936,Electrician,4.87,13,1.25,High,Normal,Low,63.67,963.77
+10937,AC Technician,14.92,5,1.52,High,Normal,High,300.87,1886.76
+10938,Electrician,2.38,4,1.51,Low,Normal,Low,31.98,728.68
+10939,AC Technician,3.66,1,2.55,Medium,Normal,Medium,56.67,1355.67
+10940,Electrician,5.24,4,4.11,Low,Normal,Low,97.68,1305.09
+10941,Plumber,3.79,8,1.97,High,Normal,Medium,84.31,1098.47
+10942,Painter,2.69,11,5.34,Low,Emergency,Medium,335.55,1625.2
+10943,Electrician,1.26,5,2.74,Low,Urgent,Medium,109.78,1142.46
+10944,Plumber,2.67,7,1.36,Low,Normal,Medium,264.48,871.66
+10945,Mechanic,1.78,4,2.62,Low,Normal,Medium,48.91,1143.29
+10946,Plumber,1.11,13,4.52,Low,Urgent,Medium,33.43,1238.39
+10947,Carpenter,2.18,8,5.41,Low,Urgent,High,55.94,1525.07
+10948,AC Technician,1.82,3,3.27,High,Normal,High,22.0,1881.81
+10949,AC Technician,5.87,10,1.59,Medium,Normal,Medium,113.69,1067.07
+10950,Plumber,5.95,6,1.37,Low,Urgent,Medium,47.66,822.72
+10951,Mechanic,2.01,13,2.24,Medium,Normal,High,35.81,1225.59
+10952,Plumber,3.2,5,4.43,Medium,Urgent,Medium,115.43,1510.82
+10953,Plumber,1.01,13,2.05,Medium,Normal,High,22.34,833.44
+10954,Electrician,2.7,11,2.08,Medium,Normal,High,151.49,1184.69
+10955,AC Technician,5.14,3,1.62,Medium,Urgent,Low,43.45,1217.19
+10956,AC Technician,6.99,12,1.28,Medium,Urgent,Low,223.43,1226.39
+10957,Painter,2.31,11,1.42,Low,Normal,Medium,47.34,502.32
+10958,Mechanic,8.23,7,1.71,Medium,Urgent,Medium,131.88,1316.41
+10959,Mechanic,1.3,3,4.55,Medium,Urgent,Medium,83.89,1729.32
+10960,Mechanic,1.57,8,1.35,Medium,Normal,High,147.51,1228.52
+10961,Mechanic,6.43,10,1.62,Medium,Emergency,Medium,78.25,1407.85
+10962,Mechanic,12.85,2,0.92,Medium,Normal,Medium,13.28,1179.32
+10963,Electrician,5.5,6,2.45,Medium,Normal,Medium,192.25,1287.14
+10964,Electrician,3.75,11,3.66,Low,Urgent,Low,64.22,1157.65
+10965,AC Technician,0.79,9,4.29,Low,Normal,Medium,154.4,1633.55
+10966,Mechanic,0.9,15,1.78,Medium,Urgent,High,139.8,1134.94
+10967,AC Technician,4.23,4,2.24,Low,Normal,Low,32.35,1082.76
+10968,Electrician,2.98,12,1.43,Medium,Normal,High,28.08,986.97
+10969,Mechanic,1.74,7,2.18,Low,Normal,High,135.01,1110.16
+10970,Electrician,4.04,4,1.91,Medium,Normal,Low,51.77,888.49
+10971,Plumber,4.19,15,1.63,Medium,Urgent,High,178.83,1097.24
+10972,Electrician,7.61,10,1.71,Medium,Normal,Medium,58.66,962.37
+10973,Electrician,4.26,9,2.08,Medium,Normal,Medium,195.08,1177.72
+10974,AC Technician,9.34,5,1.31,Medium,Normal,Low,107.05,1052.16
+10975,Plumber,3.88,14,1.35,High,Normal,Low,93.5,831.21
+10976,Carpenter,3.55,1,4.52,Medium,Normal,Medium,48.23,1557.96
+10977,Mechanic,8.3,2,8.42,Medium,Normal,Low,88.45,2709.7
+10978,Plumber,1.91,3,0.74,Low,Normal,Medium,231.1,719.38
+10979,Mechanic,29.27,10,0.72,Medium,Normal,High,66.41,1390.55
+10980,Electrician,5.05,2,0.87,Medium,Normal,Medium,119.24,822.81
+10981,AC Technician,5.07,12,1.47,Medium,Normal,Medium,73.43,1172.74
+10982,Painter,5.63,3,2.73,Medium,Normal,High,79.41,1075.99
+10983,Painter,14.9,11,2.26,High,Normal,Low,392.84,1492.27
+10984,Mechanic,6.83,12,1.74,High,Normal,Low,233.16,1241.42
+10985,Electrician,1.21,14,2.18,Medium,Normal,Medium,75.9,933.29
+10986,AC Technician,10.6,5,1.02,High,Normal,Medium,86.87,1367.96
+10987,Plumber,3.02,2,1.35,High,Urgent,Low,34.75,1063.91
+10988,Electrician,4.17,12,1.55,Low,Normal,High,58.97,902.94
+10989,Plumber,1.54,7,0.59,Medium,Urgent,Low,95.53,785.91
+10990,Painter,5.63,15,0.76,Low,Normal,Medium,164.12,582.03
+10991,Carpenter,2.41,3,0.78,Low,Normal,Medium,148.3,788.2
+10992,Painter,4.15,9,2.52,Low,Urgent,Medium,23.12,784.5
+10993,Painter,3.14,2,1.83,Medium,Normal,Medium,186.23,1004.9
+10994,Electrician,15.43,8,2.29,Low,Normal,Low,64.15,1020.02
+10995,AC Technician,16.07,1,0.5,Low,Normal,High,26.13,991.82
+10996,Mechanic,3.99,12,0.63,Low,Normal,High,266.77,1037.38
+10997,Carpenter,4.04,10,2.37,Medium,Normal,Medium,302.86,1224.47
+10998,Electrician,2.95,2,0.5,High,Urgent,Low,91.26,989.81
+10999,AC Technician,8.55,8,3.35,High,Normal,Medium,142.42,1907.05
+11000,Plumber,3.04,7,0.51,Medium,Normal,Medium,151.03,655.85
+11001,Electrician,2.85,11,2.65,Low,Normal,Low,283.09,1027.35
+11002,Mechanic,7.8,8,0.9,High,Normal,Low,145.19,1205.07
+11003,Electrician,2.62,7,3.01,Low,Urgent,Low,18.58,1009.12
+11004,Electrician,3.75,13,11.46,High,Normal,Medium,523.12,3188.9
+11005,Carpenter,1.24,8,0.5,Medium,Urgent,Low,203.5,916.48
+11006,Plumber,6.4,13,2.41,Medium,Normal,High,42.12,1005.89
+11007,AC Technician,15.6,14,0.51,Low,Normal,Medium,25.04,769.64
+11008,Plumber,6.48,13,2.04,Low,Normal,Medium,116.14,685.28
+11009,Carpenter,11.05,15,1.38,Medium,Urgent,Low,53.08,1056.1
+11010,Mechanic,2.1,11,1.7,Medium,Normal,High,97.51,1090.02
+11011,Carpenter,4.57,9,0.89,High,Normal,Low,147.44,896.87
+11012,Carpenter,1.96,8,2.54,Medium,Urgent,Low,39.79,1095.59
+11013,Mechanic,3.27,4,0.64,Medium,Normal,Medium,22.96,871.92
+11014,AC Technician,6.73,13,3.39,Low,Normal,Medium,103.11,1454.77
+11015,Plumber,4.15,11,1.22,Medium,Urgent,High,41.12,988.74
+11016,Electrician,1.4,14,0.66,Low,Normal,Medium,81.13,698.1
+11017,Carpenter,1.5,11,4.22,Medium,Normal,Medium,18.3,1339.23
+11018,Painter,1.43,8,1.5,Medium,Normal,Low,54.48,716.92
+11019,Electrician,5.5,5,5.12,High,Urgent,Medium,143.3,1972.32
+11020,Mechanic,17.05,15,3.34,Medium,Normal,Medium,128.5,1638.16
+11021,AC Technician,10.29,12,0.96,Low,Urgent,Medium,31.87,1017.7
+11022,Painter,0.99,14,1.49,High,Urgent,Low,21.8,927.91
+11023,AC Technician,10.73,9,1.69,Medium,Normal,High,71.22,1240.3
+11024,Mechanic,7.57,8,4.04,Medium,Normal,Low,122.86,1572.63
+11025,Carpenter,1.27,1,2.06,Medium,Urgent,Low,105.13,1035.31
+11026,Plumber,3.1,2,1.75,High,Normal,High,42.01,1175.7
+11027,AC Technician,8.49,11,1.39,Low,Normal,Medium,94.43,1047.29
+11028,Plumber,5.73,4,1.52,Medium,Normal,Medium,314.93,1075.92
+11029,Painter,1.5,2,3.52,Medium,Urgent,Medium,86.07,1288.2
+11030,Plumber,5.99,12,1.57,Low,Normal,Low,13.69,535.85
+11031,Mechanic,0.83,10,1.23,High,Normal,High,85.9,1148.28
+11032,Carpenter,3.29,2,1.11,Medium,Normal,Low,541.29,1361.78
+11033,Mechanic,8.75,8,1.11,Low,Normal,High,19.35,971.42
+11034,AC Technician,3.91,8,0.66,Low,Emergency,Low,72.22,918.64
+11035,Plumber,2.69,1,0.98,High,Normal,Medium,55.91,980.45
+11036,Carpenter,7.32,10,3.97,Medium,Urgent,Medium,77.16,1418.92
+11037,Plumber,7.78,6,1.38,Low,Urgent,Low,85.14,777.03
+11038,Plumber,9.91,14,2.43,Low,Normal,Medium,219.2,1071.09
+11039,Mechanic,7.24,2,0.5,Low,Urgent,High,76.31,1069.09
+11040,Electrician,8.4,13,2.23,Low,Emergency,Low,251.45,1326.09
+11041,Electrician,6.54,1,1.42,Medium,Urgent,High,62.32,1192.24
+11042,Carpenter,4.67,12,1.16,Low,Urgent,Low,49.4,676.88
+11043,Carpenter,4.11,12,1.75,Low,Normal,Medium,35.9,791.18
+11044,Carpenter,3.25,7,1.15,Low,Urgent,Medium,11.39,783.21
+11045,Electrician,1.61,5,0.5,Medium,Normal,Medium,92.37,759.69
+11046,Plumber,1.94,3,2.78,Medium,Urgent,Medium,546.75,1571.94
+11047,Electrician,3.15,6,1.82,Medium,Normal,Medium,110.86,1007.07
+11048,Painter,4.59,11,1.29,Medium,Normal,Medium,139.32,713.56
+11049,AC Technician,10.88,11,0.86,High,Urgent,Medium,46.38,1292.1
+11050,Plumber,3.74,3,0.63,Medium,Normal,Medium,54.91,670.16
+11051,Carpenter,7.94,1,1.8,High,Normal,Medium,187.66,1297.76
+11052,Electrician,8.39,9,4.26,Medium,Urgent,Low,522.54,1912.9
+11053,Plumber,3.27,9,1.78,Low,Urgent,Low,310.43,1030.41
+11054,Electrician,5.92,15,0.67,High,Normal,Medium,156.84,886.64
+11055,Plumber,3.24,12,1.8,Medium,Urgent,High,72.61,1015.32
+11056,Carpenter,9.99,9,1.52,Medium,Urgent,Low,86.46,926.07
+11057,AC Technician,6.1,9,2.68,Low,Urgent,Medium,33.0,1509.3
+11058,Electrician,1.64,10,2.28,Medium,Normal,Low,16.47,868.64
+11059,Mechanic,4.33,7,0.5,High,Normal,Medium,22.72,946.52
+11060,Carpenter,12.64,11,2.2,Low,Urgent,Medium,73.69,1134.73
+11061,AC Technician,3.39,3,0.84,Low,Urgent,Medium,52.35,1000.7
+11062,Carpenter,5.32,13,0.65,Low,Normal,Medium,16.13,639.69
+11063,Plumber,5.71,13,1.4,Medium,Normal,Medium,67.54,704.85
+11064,Carpenter,1.83,7,2.02,High,Normal,Low,50.99,1120.17
+11065,Plumber,5.57,7,0.57,Medium,Urgent,Medium,21.7,826.86
+11066,AC Technician,1.41,8,2.43,High,Urgent,Low,48.42,1502.05
+11067,Plumber,2.46,13,2.52,Medium,Normal,High,50.86,995.78
+11068,Carpenter,8.37,3,1.61,Medium,Normal,High,37.84,847.04
+11069,Electrician,4.99,6,0.92,Low,Normal,Low,177.09,616.69
+11070,Plumber,3.1,10,0.85,Low,Urgent,Low,10.46,598.59
+11071,AC Technician,5.32,11,2.96,Medium,Normal,Medium,9.62,1487.54
+11072,Carpenter,3.69,5,0.61,Low,Normal,High,70.34,773.07
+11073,Mechanic,3.89,2,3.03,Low,Normal,Low,77.18,1278.32
+11074,AC Technician,6.19,8,1.42,High,Urgent,Medium,105.03,1572.67
+11075,AC Technician,2.28,10,1.48,Medium,Normal,Medium,40.9,1108.36
+11076,Plumber,3.97,12,0.54,Low,Normal,Medium,28.0,459.38
+11077,Mechanic,3.08,1,1.43,Medium,Normal,Medium,69.59,1234.15
+11078,Mechanic,1.23,1,2.29,Medium,Emergency,Low,45.08,1349.85
+11079,Carpenter,1.99,6,0.68,High,Normal,High,330.65,1133.44
+11080,Plumber,11.93,9,2.14,Medium,Normal,Low,50.69,907.74
+11081,Plumber,5.09,1,1.66,Low,Normal,High,66.47,849.02
+11082,AC Technician,1.49,3,1.05,Low,Normal,Low,833.32,1562.46
+11083,AC Technician,1.27,7,2.66,Low,Urgent,Medium,57.7,1380.76
+11084,Painter,3.56,5,0.5,Medium,Urgent,Medium,122.26,819.89
+11085,AC Technician,11.87,11,1.94,Medium,Normal,Medium,133.8,1380.04
+11086,Painter,3.37,1,4.28,Medium,Urgent,Low,145.68,1370.88
+11087,Painter,9.89,14,3.83,Medium,Normal,Medium,93.64,1033.0
+11088,Painter,4.97,3,2.0,Medium,Urgent,Low,85.1,856.19
+11089,Mechanic,5.42,7,1.3,Low,Normal,Medium,77.5,859.33
+11090,Mechanic,1.47,15,1.06,Low,Normal,High,39.41,763.4
+11091,Plumber,7.58,10,1.3,Medium,Urgent,Medium,97.08,951.13
+11092,Carpenter,3.03,15,2.2,Medium,Urgent,Medium,533.07,1655.76
+11093,Plumber,7.18,1,0.95,High,Urgent,Medium,235.26,1317.94
+11094,Plumber,2.15,11,2.51,Low,Normal,Medium,95.0,755.76
+11095,Mechanic,4.38,2,5.89,Medium,Urgent,High,164.98,2335.55
+11096,Plumber,4.97,10,1.51,Low,Urgent,Medium,29.39,886.76
+11097,Electrician,3.45,5,0.68,Medium,Normal,High,54.03,914.34
+11098,Painter,5.16,12,0.68,Low,Normal,High,180.88,762.05
+11099,AC Technician,3.18,2,2.54,Medium,Normal,Medium,310.18,1577.74
+11100,Electrician,2.42,14,1.51,Low,Normal,Medium,32.43,703.05
+11101,Electrician,12.26,8,2.7,Low,Urgent,Medium,43.22,1190.8
+11102,Plumber,8.21,8,1.13,Medium,Normal,Medium,621.03,1353.43
+11103,Painter,2.23,9,2.62,Medium,Normal,Low,77.19,793.16
+11104,Painter,5.81,1,1.42,Medium,Normal,Low,434.14,1145.71
+11105,Electrician,2.26,5,1.0,Medium,Urgent,Low,86.22,826.28
+11106,Painter,1.64,11,1.22,High,Normal,Medium,89.67,804.0
+11107,Electrician,8.12,15,0.75,Low,Urgent,Medium,51.65,854.12
+11108,Plumber,1.13,15,5.38,Medium,Normal,Low,179.93,1488.9
+11109,AC Technician,7.52,9,1.48,High,Normal,Medium,272.54,1509.5
+11110,Electrician,3.22,4,2.34,Medium,Urgent,Medium,24.9,1144.07
+11111,Electrician,3.31,8,1.12,Medium,Normal,High,49.28,867.55
+11112,Mechanic,5.18,7,0.82,Medium,Urgent,Low,175.05,1205.26
+11113,Carpenter,5.86,6,1.36,Low,Normal,Medium,61.59,806.55
+11114,AC Technician,2.13,6,3.1,Medium,Normal,Medium,42.8,1485.88
+11115,AC Technician,6.47,14,1.14,Medium,Normal,Medium,192.39,1174.04
+11116,Electrician,4.19,6,0.91,Medium,Urgent,Low,211.34,930.56
+11117,Electrician,1.56,1,1.73,High,Normal,Low,44.72,1152.84
+11118,Painter,3.41,11,2.14,Low,Normal,High,86.69,851.43
+11119,Plumber,10.43,10,4.34,Low,Normal,Medium,20.94,1122.44
+11120,AC Technician,12.9,6,1.95,Medium,Emergency,Low,28.63,1511.73
+11121,Carpenter,6.47,10,2.34,Medium,Urgent,Medium,79.37,1237.18
+11122,Electrician,1.64,15,2.45,Medium,Urgent,Low,72.34,925.07
+11123,Painter,5.49,14,0.77,Medium,Normal,Medium,26.66,566.36
+11124,Electrician,7.12,12,0.86,Medium,Normal,Medium,34.26,777.32
+11125,Mechanic,6.5,9,0.8,High,Urgent,Low,24.17,971.08
+11126,Mechanic,6.79,1,0.69,Medium,Urgent,Low,110.5,967.56
+11127,Mechanic,5.01,8,2.57,Low,Urgent,High,9.8,1272.76
+11128,Carpenter,3.66,13,1.88,Medium,Urgent,High,25.49,1123.28
+11129,Carpenter,2.49,13,1.65,Medium,Urgent,Low,10.88,916.2
+11130,AC Technician,0.98,12,0.5,Low,Normal,Medium,106.59,838.17
+11131,AC Technician,4.93,15,5.61,Low,Normal,Low,11.56,1867.33
+11132,Mechanic,4.41,8,0.9,Medium,Emergency,High,72.37,1202.89
+11133,Electrician,5.76,2,5.6,Medium,Normal,High,361.23,2009.89
+11134,Carpenter,1.47,8,0.64,High,Normal,Medium,373.69,1153.07
+11135,AC Technician,6.14,5,0.95,Medium,Normal,Medium,11.52,1031.47
+11136,Plumber,16.93,13,0.5,Low,Normal,Medium,94.48,775.43
+11137,Mechanic,4.08,12,1.96,Medium,Urgent,Low,26.08,1156.6
+11138,Mechanic,3.69,7,0.79,Medium,Urgent,Medium,21.26,967.28
+11139,Electrician,4.82,6,0.81,High,Normal,Low,62.59,943.83
+11140,Carpenter,16.66,3,0.67,Medium,Normal,Medium,239.44,1131.47
+11141,Plumber,1.85,1,2.54,Medium,Normal,Medium,127.7,1183.88
+11142,Painter,4.47,5,2.44,High,Urgent,Low,34.29,1091.24
+11143,Painter,2.17,4,4.82,Medium,Normal,Medium,141.89,1302.31
+11144,Painter,2.6,4,1.03,Low,Normal,High,7.44,576.79
+11145,Plumber,3.72,15,1.8,Medium,Normal,Medium,33.02,859.63
+11146,Plumber,10.18,11,0.71,Medium,Normal,Medium,30.76,655.94
+11147,Painter,14.11,9,1.27,Medium,Normal,High,75.82,925.25
+11148,Painter,5.33,3,1.14,High,Urgent,Low,57.24,870.58
+11149,Mechanic,2.94,13,2.09,Low,Normal,Medium,60.86,1045.45
+11150,AC Technician,23.21,10,2.95,Medium,Normal,Medium,58.87,1787.85
+11151,Electrician,2.84,8,2.9,Low,Normal,Low,71.69,977.65
+11152,AC Technician,2.56,7,0.93,Low,Normal,High,120.32,1007.18
+11153,Electrician,1.07,9,2.91,Medium,Normal,Medium,81.4,1139.74
+11154,Electrician,10.54,13,1.53,Medium,Urgent,Medium,52.75,1106.19
+11155,Mechanic,7.75,11,1.28,Medium,Normal,Low,104.77,1039.81
+11156,Electrician,22.0,8,1.01,Medium,Urgent,High,160.15,1359.08
+11157,Electrician,1.42,11,1.11,Low,Normal,High,40.2,642.26
+11158,Electrician,11.02,14,4.62,Medium,Urgent,Low,66.06,1563.93
+11159,Mechanic,4.06,5,1.9,Medium,Normal,Medium,224.06,1313.47
+11160,Painter,6.89,14,1.75,Medium,Normal,Low,23.27,697.91
+11161,Electrician,1.18,10,1.33,Medium,Normal,Medium,426.11,1045.22
+11162,Carpenter,11.1,3,7.15,High,Normal,Medium,18.37,2028.99
+11163,Painter,6.8,15,3.52,Medium,Normal,Low,49.63,1007.58
+11164,Electrician,3.75,11,1.0,Medium,Urgent,Medium,27.11,903.49
+11165,Electrician,6.14,6,1.32,Medium,Normal,High,625.11,1494.28
+11166,AC Technician,2.22,4,1.37,Medium,Emergency,Medium,42.38,1491.97
+11167,Painter,2.54,14,1.72,High,Urgent,Low,42.49,914.07
+11168,Mechanic,2.76,13,1.02,Medium,Normal,High,48.39,985.35
+11169,Painter,1.02,1,2.06,Medium,Urgent,Low,77.14,1038.75
+11170,Electrician,7.17,10,3.86,Medium,Normal,Medium,50.48,1379.93
+11171,Plumber,9.1,2,0.69,Medium,Normal,Medium,61.38,876.76
+11172,Painter,2.33,5,0.78,High,Normal,Low,2.06,793.45
+11173,Plumber,4.96,9,1.16,High,Urgent,Low,74.23,1007.87
+11174,Painter,3.19,4,1.2,Low,Normal,Low,71.36,672.11
+11175,Mechanic,4.89,8,5.41,Low,Normal,Low,198.06,1925.13
+11176,Painter,2.46,7,2.92,Medium,Normal,Medium,259.58,1062.43
+11177,Mechanic,2.04,9,2.82,Medium,Normal,High,58.11,1372.97
+11178,Plumber,8.23,13,1.33,High,Normal,Low,158.58,941.03
+11179,Electrician,3.68,3,1.31,Medium,Normal,Medium,23.3,919.54
+11180,Electrician,16.54,12,0.64,High,Urgent,Medium,151.01,1277.35
+11181,Painter,3.99,4,2.55,Medium,Normal,Low,39.55,940.08
+11182,Electrician,1.98,1,2.13,Low,Normal,Medium,21.44,870.45
+11183,Electrician,9.33,7,3.48,Low,Emergency,Low,58.23,1229.59
+11184,Electrician,6.07,5,1.38,Medium,Urgent,Medium,284.43,1419.24
+11185,Electrician,6.51,3,1.44,Low,Normal,Medium,84.02,832.88
+11186,Painter,9.09,7,1.74,Medium,Normal,Medium,313.09,1033.94
+11187,Plumber,2.41,14,2.73,Medium,Normal,High,33.16,1093.17
+11188,AC Technician,3.52,9,0.63,Medium,Urgent,Low,199.91,1207.72
+11189,Electrician,3.41,11,2.48,Low,Normal,High,36.52,942.5
+11190,Carpenter,1.52,3,1.55,High,Normal,Low,87.82,1026.15
+11191,Mechanic,3.19,2,0.81,Medium,Normal,Low,87.07,930.4
+11192,Plumber,10.1,6,0.5,Medium,Normal,Low,135.84,660.03
+11193,AC Technician,4.58,12,1.44,Medium,Normal,High,90.08,1149.91
+11194,AC Technician,1.46,14,3.85,Medium,Urgent,Medium,33.48,1828.75
+11195,AC Technician,1.26,2,4.43,High,Normal,High,169.07,2216.32
+11196,Electrician,12.79,8,1.95,Medium,Normal,Medium,396.1,1336.72
+11197,Plumber,3.61,6,5.29,Medium,Urgent,Medium,39.1,1461.66
+11198,Carpenter,2.42,12,1.53,Low,Normal,High,11.19,829.9
+11199,Plumber,3.17,4,2.83,Low,Normal,High,115.51,924.26
+11200,Painter,1.33,8,1.19,Medium,Normal,High,50.34,747.11
+11201,Mechanic,10.75,13,1.14,Medium,Urgent,Medium,61.49,1307.83
+11202,Mechanic,2.91,7,1.03,Medium,Normal,High,122.26,1166.62
+11203,Painter,10.32,12,0.5,High,Urgent,Low,44.42,951.16
+11204,Carpenter,4.0,10,3.48,Medium,Normal,High,53.58,1361.75
+11205,Electrician,10.8,9,1.05,Low,Normal,High,63.43,913.57
+11206,Electrician,4.64,4,0.95,Medium,Normal,Medium,304.83,1042.61
+11207,Carpenter,7.13,15,0.75,Low,Normal,Low,72.25,674.68
+11208,Mechanic,6.47,4,1.38,Medium,Normal,Low,20.38,1080.82
+11209,Plumber,6.04,14,4.68,Medium,Urgent,High,21.2,1407.42
+11210,Plumber,4.96,15,5.74,Medium,Normal,High,80.58,1620.9
+11211,Painter,3.26,8,0.56,Medium,Normal,Medium,22.66,585.2
+11212,Painter,15.32,14,1.26,Medium,Emergency,High,14.7,1157.29
+11213,Mechanic,2.01,11,0.83,Medium,Normal,Medium,132.36,909.05
+11214,Plumber,3.87,12,2.89,Low,Normal,High,139.0,1065.64
+11215,Plumber,3.9,2,1.87,Medium,Normal,Low,48.51,897.82
+11216,Mechanic,5.15,3,1.06,High,Normal,Low,94.03,1202.04
+11217,Plumber,2.83,2,1.64,Low,Emergency,Medium,84.62,1082.61
+11218,Mechanic,4.84,1,1.17,Medium,Emergency,Medium,128.05,1356.65
+11219,Carpenter,3.42,13,4.27,Low,Normal,Medium,128.35,1222.54
+11220,Electrician,1.23,3,2.2,Medium,Emergency,High,5.18,1227.69
+11221,Electrician,3.88,1,2.38,Low,Normal,Low,55.12,939.82
+11222,Electrician,1.75,15,0.5,Medium,Emergency,Medium,117.67,901.28
+11223,AC Technician,1.11,5,1.5,Low,Urgent,Low,46.5,1083.52
+11224,Carpenter,4.26,13,5.71,Medium,Normal,High,72.69,1705.98
+11225,Electrician,5.48,15,3.57,Low,Normal,Low,148.52,1227.17
+11226,AC Technician,5.64,8,0.5,Medium,Urgent,Medium,76.01,968.45
+11227,Mechanic,5.8,14,1.29,Low,Normal,Medium,316.69,1072.67
+11228,Mechanic,0.96,15,0.74,Medium,Normal,Medium,216.37,1031.45
+11229,AC Technician,1.45,3,4.53,High,Normal,Low,62.27,1958.22
+11230,Electrician,15.97,3,1.82,Low,Normal,Low,57.51,925.53
+11231,Electrician,1.81,6,0.97,High,Normal,Medium,4.05,894.4
+11232,Mechanic,5.99,9,1.6,Medium,Normal,Low,50.58,1034.43
+11233,Electrician,2.35,12,0.5,Medium,Urgent,Low,18.11,584.39
+11234,Carpenter,4.09,3,0.8,Medium,Normal,Medium,87.46,910.72
+11235,Electrician,2.45,3,1.6,Low,Normal,Low,81.69,707.31
+11236,Electrician,5.78,5,2.65,Medium,Normal,Low,140.59,1259.01
+11237,Electrician,4.26,5,0.5,Low,Normal,Medium,283.35,736.31
+11238,Mechanic,2.79,15,1.24,Medium,Normal,Medium,68.29,965.78
+11239,Electrician,1.81,6,2.93,Medium,Normal,Medium,685.68,1691.35
+11240,Electrician,4.68,14,0.64,High,Normal,Medium,88.45,785.78
+11241,AC Technician,1.61,1,1.81,Low,Normal,Medium,18.91,1113.63
+11242,Plumber,5.25,2,1.63,High,Normal,Medium,39.96,964.2
+11243,Plumber,25.56,13,4.54,Low,Normal,Medium,48.29,1428.57
+11244,Electrician,10.2,4,1.36,Medium,Urgent,Low,126.74,1156.12
+11245,Plumber,6.47,2,1.41,Medium,Normal,Medium,27.19,843.92
+11246,Plumber,3.63,9,2.66,Low,Urgent,Medium,52.04,904.72
+11247,Carpenter,0.96,3,0.69,Low,Normal,High,59.68,742.44
+11248,Electrician,1.49,1,1.37,Medium,Normal,Medium,44.79,861.03
+11249,AC Technician,9.71,7,1.18,Low,Normal,Medium,157.81,1045.62
+11250,AC Technician,2.18,9,1.44,Medium,Normal,Medium,133.13,1207.12
+11251,Electrician,2.33,8,2.65,High,Normal,High,225.11,1383.86
+11252,Electrician,3.42,9,2.21,Medium,Urgent,Medium,50.35,1051.16
+11253,Electrician,1.8,1,0.99,Low,Urgent,Medium,233.35,1058.07
+11254,Carpenter,1.59,5,1.71,Low,Normal,High,17.92,750.8
+11255,Electrician,3.72,6,3.95,Low,Emergency,Medium,17.49,1490.97
+11256,AC Technician,2.03,5,0.94,Medium,Normal,Medium,20.83,920.75
+11257,Painter,2.26,9,1.72,Medium,Normal,Low,70.75,755.03
+11258,Painter,2.2,4,1.39,Low,Urgent,Low,233.31,915.42
+11259,Mechanic,5.62,10,1.51,Low,Normal,High,38.39,964.37
+11260,AC Technician,3.26,15,0.57,Medium,Normal,Low,43.52,749.82
+11261,Electrician,3.39,10,3.76,Medium,Normal,Low,56.49,1182.96
+11262,Plumber,5.93,6,0.97,Medium,Normal,Low,124.32,783.86
+11263,Plumber,3.48,7,2.96,High,Normal,High,43.48,1196.68
+11264,AC Technician,3.16,9,1.07,Low,Normal,Medium,41.12,758.95
+11265,Mechanic,5.41,11,1.06,Medium,Normal,Medium,18.26,988.67
+11266,Painter,6.24,5,3.33,High,Urgent,High,39.58,1385.37
+11267,Electrician,3.47,1,2.9,Medium,Emergency,Medium,227.57,1636.17
+11268,AC Technician,4.09,11,1.78,Medium,Normal,High,76.78,1243.1
+11269,Mechanic,2.2,10,2.51,Medium,Normal,Medium,33.45,1171.19
+11270,Mechanic,2.08,2,1.31,Medium,Normal,Medium,241.32,1316.62
+11271,AC Technician,6.71,10,1.56,Medium,Normal,Medium,39.05,1116.85
+11272,Plumber,5.31,2,1.04,Medium,Normal,High,290.02,1122.57
+11273,Plumber,5.35,10,2.75,Medium,Normal,Low,285.32,1157.69
+11274,Mechanic,4.72,12,1.02,Medium,Urgent,Low,74.14,956.9
+11275,Electrician,3.99,1,3.94,Medium,Normal,High,15.67,1382.17
+11276,Plumber,6.37,11,1.29,High,Normal,Medium,691.94,1570.06
+11277,Electrician,7.56,2,1.59,Low,Normal,Medium,103.26,1048.41
+11278,Electrician,7.43,4,2.51,Low,Urgent,Low,50.71,1102.78
+11279,AC Technician,3.59,11,1.59,Medium,Normal,High,182.39,1286.81
+11280,Mechanic,10.47,6,1.3,Low,Urgent,Medium,141.5,1202.89
+11281,Plumber,4.55,15,1.54,Medium,Urgent,High,260.07,1102.0
+11282,Plumber,6.08,15,2.73,Low,Normal,Medium,36.15,962.49
+11283,Mechanic,4.73,15,1.04,Medium,Normal,High,96.4,1120.61
+11284,Carpenter,4.61,2,1.45,Medium,Normal,Medium,21.42,1072.82
+11285,AC Technician,2.27,3,1.58,Low,Normal,Medium,136.5,1153.23
+11286,AC Technician,6.39,3,2.68,Low,Normal,Medium,68.52,1369.6
+11287,Plumber,29.92,9,1.47,Medium,Normal,Medium,92.85,1265.85
+11288,Plumber,2.95,7,4.81,Medium,Urgent,Medium,60.56,1385.78
+11289,Mechanic,4.06,12,1.42,Medium,Normal,Low,54.54,903.08
+11290,Mechanic,2.8,5,1.35,Low,Normal,Medium,29.42,851.44
+11291,Mechanic,2.71,3,1.41,Low,Normal,Medium,154.54,1081.66
+11292,Carpenter,11.73,10,0.69,Low,Normal,Low,310.97,851.86
+11293,Mechanic,2.38,10,0.82,Low,Urgent,Medium,40.18,756.37
+11294,Plumber,2.74,11,1.13,High,Normal,Medium,121.94,971.47
+11295,Plumber,1.23,5,3.17,Low,Normal,Low,108.01,979.07
+11296,Plumber,2.24,8,1.54,Low,Normal,Medium,70.68,617.74
+11297,Electrician,1.13,14,1.16,High,Normal,Low,15.23,868.43
+11298,Electrician,6.08,10,3.35,Medium,Urgent,High,19.08,1461.15
+11299,Carpenter,28.96,14,4.1,Medium,Normal,High,32.11,1787.58
+11300,Plumber,2.96,7,3.42,Medium,Urgent,Medium,8.26,1174.86
+11301,Electrician,1.16,1,0.92,High,Normal,Medium,286.58,1207.53
+11302,Mechanic,7.37,12,1.15,Low,Urgent,Low,101.26,1075.26
+11303,Painter,2.29,7,4.83,Low,Normal,Medium,68.04,1072.3
+11304,Plumber,9.83,1,1.82,High,Normal,Low,7.84,1152.78
+11305,Painter,3.15,3,1.33,Medium,Normal,High,11.31,908.9
+11306,AC Technician,2.45,5,2.45,High,Urgent,High,69.94,1786.53
+11307,Carpenter,3.39,3,2.93,Medium,Normal,Low,502.95,1463.7
+11308,Carpenter,6.66,11,1.1,High,Normal,Medium,34.86,909.56
+11309,Electrician,3.27,10,1.8,Medium,Urgent,Medium,166.3,1101.73
+11310,AC Technician,2.7,5,2.79,Medium,Normal,Medium,43.38,1456.9
+11311,Plumber,3.34,2,0.76,High,Normal,Low,74.09,926.36
+11312,AC Technician,1.54,2,1.58,Low,Urgent,Medium,236.2,1495.42
+11313,Mechanic,5.13,15,0.79,Low,Normal,Low,49.6,708.5
+11314,Electrician,1.07,6,0.85,Medium,Emergency,High,35.16,976.86
+11315,Electrician,2.8,2,1.11,High,Urgent,Medium,289.48,1319.81
+11316,Carpenter,6.66,11,2.11,Low,Emergency,Medium,73.37,1227.04
+11317,Mechanic,4.8,14,1.28,High,Urgent,High,208.76,1502.17
+11318,Electrician,5.9,2,1.05,Medium,Normal,Medium,35.33,774.03
+11319,Painter,3.68,15,1.62,Medium,Normal,Medium,286.2,980.97
+11320,AC Technician,8.96,11,0.77,Medium,Normal,Medium,92.17,952.69
+11321,Mechanic,7.51,4,2.05,High,Urgent,Medium,108.29,1546.76
+11322,Mechanic,5.32,12,3.16,Low,Normal,Medium,79.97,1295.05
+11323,Electrician,7.52,7,1.49,Medium,Urgent,High,42.29,1021.93
+11324,Painter,6.62,10,1.38,Low,Normal,Low,69.99,559.17
+11325,Plumber,2.81,2,1.98,High,Normal,Medium,45.03,1067.8
+11326,AC Technician,1.47,4,0.5,Medium,Normal,Medium,183.01,936.97
+11327,Plumber,5.22,12,2.19,Low,Urgent,Medium,57.22,850.18
+11328,Mechanic,5.72,13,10.73,Low,Normal,High,15.7,2950.0
+11329,Plumber,8.46,1,1.45,Medium,Normal,Low,13.07,780.35
+11330,Electrician,1.97,4,1.46,Medium,Normal,Low,12.47,790.98
+11331,Painter,2.01,10,2.49,High,Normal,Medium,130.06,1114.85
+11332,Mechanic,5.37,14,4.35,Medium,Emergency,Medium,22.16,1947.0
+11333,Mechanic,3.66,11,2.87,Medium,Normal,High,94.64,1544.92
+11334,AC Technician,0.99,11,0.5,Medium,Normal,Medium,80.36,873.25
+11335,AC Technician,5.05,6,2.22,Medium,Normal,Low,65.71,1253.43
+11336,AC Technician,1.02,1,7.73,Low,Normal,Medium,108.68,2621.28
+11337,Electrician,1.95,12,2.31,Low,Normal,Medium,82.13,900.56
+11338,Carpenter,10.21,12,0.77,Medium,Normal,Medium,4.67,776.77
+11339,AC Technician,14.35,7,1.87,Medium,Normal,Low,50.72,1253.51
+11340,Plumber,1.61,8,0.71,Low,Normal,Medium,107.24,491.97
+11341,Electrician,3.04,4,3.37,Medium,Normal,High,361.51,1655.2
+11342,Painter,3.98,7,0.87,Low,Urgent,Medium,378.59,969.08
+11343,Mechanic,13.91,4,1.64,Medium,Normal,Medium,17.94,1277.7
+11344,Mechanic,2.71,7,0.92,Low,Normal,Low,49.42,734.24
+11345,AC Technician,2.74,3,1.12,Medium,Normal,High,14.64,1021.11
+11346,Carpenter,11.76,10,3.94,Low,Urgent,Low,320.5,1670.97
+11347,Mechanic,2.95,4,1.67,Medium,Normal,Medium,193.03,1045.28
+11348,Plumber,6.49,11,1.11,Low,Urgent,Medium,99.54,928.46
+11349,Plumber,1.33,8,0.77,Medium,Urgent,Low,82.77,632.59
+11350,Electrician,3.41,14,0.5,Medium,Emergency,Medium,278.84,1163.76
+11351,Painter,1.17,4,0.72,Low,Urgent,Low,235.41,780.37
+11352,Painter,1.8,5,1.68,Medium,Normal,High,223.19,1096.63
+11353,Plumber,7.06,4,2.88,Medium,Emergency,Low,110.68,1318.95
+11354,Plumber,3.72,10,1.11,Medium,Urgent,High,49.44,774.66
+11355,AC Technician,3.07,2,4.15,Medium,Normal,Medium,150.98,1883.69
+11356,Electrician,2.25,11,1.01,Medium,Normal,Low,158.55,762.6
+11357,Mechanic,3.29,13,1.35,Medium,Emergency,Medium,57.94,1082.8
+11358,Mechanic,4.79,11,0.8,Medium,Normal,Low,49.34,800.35
+11359,Carpenter,7.83,3,2.9,Medium,Urgent,High,217.74,1490.43
+11360,Electrician,0.58,8,5.76,Low,Normal,Low,370.23,1742.34
+11361,Carpenter,2.12,9,0.53,Medium,Urgent,High,33.14,831.92
+11362,Plumber,4.33,6,1.27,Low,Normal,Low,53.87,700.16
+11363,Carpenter,3.59,7,3.44,Medium,Urgent,Low,99.58,1272.99
+11364,Electrician,5.16,12,0.64,Low,Normal,Low,114.05,614.47
+11365,Mechanic,4.68,13,2.23,Low,Urgent,Medium,41.58,1148.85
+11366,Mechanic,3.1,5,3.34,Medium,Normal,Medium,461.06,1743.75
+11367,Electrician,2.64,5,1.65,High,Normal,High,106.92,1197.57
+11368,Electrician,3.23,4,2.21,Low,Normal,Medium,119.27,1001.26
+11369,Electrician,8.82,7,4.67,Medium,Normal,Low,407.03,1815.24
+11370,Plumber,2.28,9,5.25,Medium,Emergency,Medium,44.74,1582.6
+11371,Electrician,3.69,11,1.51,High,Normal,Medium,64.17,937.94
+11372,AC Technician,4.4,5,1.13,Medium,Normal,High,20.02,1134.71
+11373,Plumber,11.86,4,0.89,Low,Urgent,Medium,59.01,874.72
+11374,Painter,3.11,1,2.87,Low,Normal,Medium,15.82,910.98
+11375,AC Technician,7.69,2,0.67,Medium,Normal,Low,148.09,1053.73
+11376,Electrician,9.37,1,1.34,Low,Normal,High,106.7,894.6
+11377,Carpenter,3.68,4,1.67,High,Normal,Low,53.14,1083.25
+11378,AC Technician,3.31,11,1.15,High,Urgent,High,63.41,1380.16
+11379,Carpenter,3.04,12,1.87,High,Normal,Low,150.12,1216.04
+11380,Mechanic,3.21,15,7.69,Low,Normal,High,22.52,2286.13
+11381,Mechanic,7.14,9,1.45,Medium,Normal,High,85.98,1146.98
+11382,Electrician,4.56,7,1.2,Medium,Urgent,High,141.11,1113.07
+11383,Mechanic,4.57,14,2.94,Low,Normal,Medium,11.8,1128.78
+11384,AC Technician,1.72,3,1.82,Low,Urgent,Medium,139.06,1218.01
+11385,AC Technician,1.92,10,3.83,Low,Normal,High,13.14,1527.86
+11386,Electrician,18.05,13,1.74,Medium,Normal,Medium,62.33,1033.4
+11387,Carpenter,3.39,8,1.34,High,Urgent,Medium,21.9,1077.27
+11388,Plumber,2.21,4,0.52,High,Normal,Low,293.31,1133.52
+11389,AC Technician,10.81,10,0.57,Low,Normal,Medium,22.04,872.95
+11390,Electrician,4.73,15,0.5,Medium,Normal,Medium,13.46,654.7
+11391,AC Technician,5.85,4,1.98,Low,Urgent,Medium,80.11,1398.07
+11392,Painter,3.49,9,0.67,Low,Normal,Low,46.35,370.39
+11393,Electrician,3.07,1,3.42,Low,Normal,Medium,15.57,1281.03
+11394,Electrician,3.41,4,1.6,Medium,Normal,High,118.61,1014.42
+11395,Painter,1.43,12,1.35,Medium,Urgent,Medium,9.57,883.84
+11396,Electrician,3.62,8,0.93,High,Normal,High,24.87,1097.91
+11397,Mechanic,4.77,3,2.31,High,Normal,Low,39.44,1230.46
+11398,AC Technician,14.62,6,0.95,Low,Normal,Medium,156.37,1179.41
+11399,Mechanic,4.1,2,0.85,Medium,Normal,Medium,256.07,1147.02
+11400,Plumber,0.72,12,3.28,Low,Normal,Medium,211.2,1024.16
+11401,Mechanic,3.61,15,1.95,Medium,Urgent,Medium,60.14,1258.78
+11402,Electrician,27.73,2,1.36,Medium,Urgent,Low,6.19,1198.7
+11403,AC Technician,7.2,4,2.33,Low,Normal,Medium,103.63,1336.26
+11404,Plumber,2.15,13,1.58,Low,Normal,Low,305.08,781.83
+11405,Electrician,5.9,14,1.99,Low,Normal,Medium,240.76,1038.07
+11406,Plumber,2.26,12,0.95,Low,Normal,High,111.38,776.82
+11407,AC Technician,1.46,11,5.66,High,Normal,Low,21.34,2160.3
+11408,Electrician,3.0,13,1.09,Low,Normal,Medium,41.46,601.27
+11409,AC Technician,4.12,6,4.12,Medium,Urgent,Medium,484.84,2301.51
+11410,Carpenter,1.0,14,1.4,High,Normal,Medium,17.0,852.58
+11411,Painter,1.69,14,2.59,Medium,Normal,Low,22.25,708.98
+11412,AC Technician,3.89,4,2.47,Medium,Emergency,Medium,179.93,1709.22
+11413,Painter,2.88,2,3.19,High,Normal,High,45.55,1358.62
+11414,AC Technician,5.13,8,0.93,Low,Normal,Medium,21.5,837.9
+11415,Electrician,1.61,12,3.06,Low,Normal,Medium,323.1,1276.23
+11416,Painter,6.45,13,4.93,Medium,Emergency,Medium,111.17,1554.89
+11417,Mechanic,1.64,3,1.34,Medium,Normal,High,47.86,1004.39
+11418,Mechanic,12.59,6,1.6,Medium,Normal,Low,22.29,1152.28
+11419,AC Technician,1.12,12,1.13,Low,Normal,Low,543.16,1219.68
+11420,AC Technician,1.76,1,1.27,Medium,Normal,Medium,68.41,1140.09
+11421,Carpenter,5.21,11,4.53,Medium,Normal,Medium,283.53,1614.28
+11422,Mechanic,12.78,5,0.84,High,Normal,Medium,171.34,1361.65
+11423,Mechanic,4.84,1,0.87,Low,Urgent,Low,41.64,866.44
+11424,Plumber,5.78,4,4.26,Low,Urgent,Low,41.97,1292.91
+11425,Plumber,3.91,12,2.31,High,Normal,Medium,297.77,1426.7
+11426,Plumber,1.84,14,5.84,Medium,Normal,Low,302.63,1702.23
+11427,Electrician,2.71,2,1.19,Low,Normal,Medium,10.73,718.12
+11428,Electrician,1.61,7,1.7,Low,Normal,Medium,121.48,766.74
+11429,Painter,1.54,4,1.04,Medium,Normal,Low,62.1,812.7
+11430,Mechanic,5.15,11,1.71,Medium,Normal,Medium,24.95,973.79
+11431,AC Technician,1.72,12,0.52,Medium,Urgent,High,91.08,1112.24
+11432,Carpenter,4.86,15,2.4,High,Normal,High,18.18,1270.85
+11433,Electrician,1.51,6,1.92,Low,Normal,Low,43.97,691.65
+11434,Electrician,4.78,5,1.51,Low,Urgent,Medium,31.55,892.31
+11435,Electrician,2.71,5,1.23,Medium,Urgent,High,42.53,978.71
+11436,AC Technician,10.62,12,0.9,High,Urgent,Medium,65.27,1372.71
+11437,Electrician,4.87,7,2.46,Low,Urgent,Low,25.39,961.96
+11438,Mechanic,9.39,1,0.76,Medium,Normal,Low,338.05,1415.76
+11439,AC Technician,2.24,15,2.15,Low,Normal,Medium,114.81,1226.77
+11440,AC Technician,4.02,2,5.68,Low,Normal,Medium,421.81,2469.82
+11441,Plumber,1.9,14,3.94,High,Urgent,High,59.74,1569.15
+11442,Electrician,2.86,3,0.62,Low,Normal,High,40.5,781.71
+11443,Electrician,3.19,9,1.12,Low,Emergency,Medium,406.84,1185.02
+11444,Electrician,2.29,5,2.04,Medium,Normal,Medium,39.33,936.71
+11445,Electrician,1.61,11,1.5,Medium,Urgent,Low,58.66,752.24
+11446,Mechanic,1.39,7,0.66,Medium,Normal,Low,144.03,850.01
+11447,AC Technician,0.72,6,1.99,Medium,Emergency,Low,20.33,1368.14
+11448,Mechanic,1.8,8,1.56,Low,Normal,High,142.78,971.47
+11449,Carpenter,6.06,15,5.14,Medium,Normal,Low,125.63,1612.55
+11450,Electrician,1.22,4,1.34,Medium,Urgent,Medium,249.47,1091.02
+11451,Painter,1.44,4,3.24,Low,Normal,Medium,170.72,962.22
+11452,Carpenter,14.01,1,0.71,Medium,Normal,Medium,257.23,1176.84
+11453,AC Technician,2.44,12,0.83,Medium,Urgent,Medium,62.78,1134.76
+11454,AC Technician,4.86,11,2.45,High,Urgent,Low,29.59,1484.85
+11455,Plumber,6.13,10,3.07,High,Normal,Medium,578.24,1789.19
+11456,Electrician,6.22,1,0.87,High,Normal,Medium,15.23,1054.27
+11457,Plumber,1.29,12,1.59,Medium,Normal,High,16.84,841.25
+11458,Mechanic,3.27,13,0.67,Low,Normal,Medium,123.36,800.89
+11459,AC Technician,1.2,15,1.4,High,Normal,High,356.02,1633.32
+11460,Plumber,22.45,14,2.64,Medium,Normal,Medium,84.74,1220.38
+11461,Painter,1.22,4,1.2,Medium,Normal,Low,190.43,885.22
+11462,Mechanic,1.81,11,1.34,High,Normal,Medium,9.53,1067.45
+11463,Electrician,1.82,7,0.78,Low,Urgent,High,42.54,737.57
+11464,Plumber,1.31,9,1.05,Low,Normal,Low,10.76,539.7
+11465,Carpenter,10.22,5,4.66,Medium,Normal,Low,153.0,1527.29
+11466,Carpenter,22.07,10,1.64,Medium,Urgent,High,14.92,1318.52
+11467,Mechanic,2.74,15,0.84,Low,Urgent,High,19.53,840.71
+11468,Plumber,1.49,10,1.29,Medium,Normal,Low,117.22,883.23
+11469,Carpenter,0.77,14,0.58,Medium,Emergency,Medium,202.72,1207.16
+11470,Electrician,3.24,14,0.84,Medium,Normal,Medium,59.8,714.19
+11471,AC Technician,3.07,2,3.65,Low,Normal,Medium,123.99,1671.76
+11472,Electrician,2.41,15,1.44,Medium,Normal,Medium,120.04,878.32
+11473,Electrician,4.52,13,5.06,Medium,Normal,High,56.52,1552.94
+11474,Mechanic,5.13,7,1.48,High,Urgent,Low,23.46,1233.66
+11475,Mechanic,4.87,10,1.53,Low,Normal,Medium,123.33,970.47
+11476,Mechanic,3.07,10,2.33,High,Urgent,Low,129.42,1391.16
+11477,Mechanic,1.75,12,0.5,Medium,Normal,Medium,171.4,888.0
+11478,AC Technician,6.23,13,1.78,Medium,Normal,Medium,95.78,1222.45
+11479,Mechanic,3.89,2,1.52,Medium,Normal,Medium,21.79,1095.94
+11480,Mechanic,7.31,1,3.94,Low,Normal,High,139.82,1728.92
+11481,Mechanic,6.81,4,2.85,Medium,Emergency,Medium,70.01,1628.93
+11482,Electrician,1.39,8,0.78,Low,Urgent,Medium,43.26,724.99
+11483,Carpenter,1.37,13,3.39,Low,Urgent,Low,52.21,1117.34
+11484,Plumber,2.24,10,1.33,High,Urgent,High,35.15,1185.05
+11485,Carpenter,1.8,3,0.9,Low,Normal,Medium,170.52,800.88
+11486,Electrician,6.64,11,1.77,High,Normal,Medium,16.98,1060.7
+11487,AC Technician,4.97,8,1.38,Medium,Normal,Medium,25.96,1081.83
+11488,Mechanic,8.51,6,4.07,High,Urgent,Medium,50.46,1801.26
+11489,AC Technician,5.13,12,1.94,Low,Normal,Medium,352.04,1521.2
+11490,Mechanic,4.48,5,1.78,Medium,Normal,Medium,201.2,1283.35
+11491,Electrician,9.15,10,2.74,Medium,Normal,Low,13.59,1181.88
+11492,Painter,5.41,3,3.09,High,Normal,High,270.79,1442.62
+11493,Carpenter,4.05,6,2.55,Low,Normal,High,270.27,1142.82
+11494,Painter,11.2,9,3.78,Low,Normal,Medium,21.67,1026.45
+11495,Mechanic,4.19,10,2.29,High,Normal,High,5.63,1416.65
+11496,Carpenter,3.1,14,1.74,Low,Normal,Medium,65.22,801.41
+11497,AC Technician,2.11,5,3.38,Medium,Urgent,Medium,215.38,1848.2
+11498,Carpenter,6.4,14,1.48,Low,Urgent,High,344.21,1219.58
+11499,Plumber,9.4,13,1.6,Low,Normal,Medium,29.35,635.4
+11500,Carpenter,3.72,6,4.56,Medium,Urgent,Medium,404.23,1864.91
+11501,Carpenter,9.89,3,4.29,Medium,Urgent,Medium,7.55,1451.94
+11502,AC Technician,0.93,4,1.56,Medium,Normal,Medium,48.52,1006.43
+11503,Plumber,3.71,10,1.18,Medium,Urgent,Low,46.19,757.19
+11504,Mechanic,3.75,12,3.89,Medium,Urgent,High,221.92,1923.21
+11505,Painter,2.29,10,2.58,High,Normal,Low,256.8,1314.26
+11506,Mechanic,21.46,11,1.91,Low,Normal,Medium,182.04,1411.33
+11507,Painter,3.68,2,1.28,Medium,Normal,Low,18.16,797.04
+11508,Mechanic,2.88,8,1.93,Medium,Normal,Medium,166.1,1238.51
+11509,Electrician,3.93,14,1.55,Medium,Emergency,Medium,116.63,1189.5
+11510,Painter,0.91,6,1.04,Medium,Normal,Medium,13.18,749.4
+11511,Electrician,2.23,14,1.7,Medium,Normal,Medium,8.87,725.1
+11512,Electrician,7.83,2,1.85,Medium,Emergency,Low,197.95,1368.71
+11513,Carpenter,2.45,15,1.24,Medium,Urgent,Low,58.55,836.86
+11514,Painter,2.12,12,2.75,High,Normal,Low,19.39,1027.15
+11515,AC Technician,9.9,10,3.49,Medium,Urgent,Medium,56.93,1704.51
+11516,Plumber,10.12,10,2.86,Medium,Normal,High,100.89,1264.79
+11517,Electrician,5.6,15,1.32,Low,Normal,Medium,64.53,763.21
+11518,AC Technician,2.78,6,2.51,Medium,Normal,Medium,14.85,1324.04
+11519,Electrician,3.25,3,1.65,Low,Urgent,Low,462.0,1306.19
+11520,Electrician,2.16,14,0.73,High,Normal,High,191.37,1178.0
+11521,Plumber,1.88,2,2.38,Medium,Normal,High,50.13,1069.05
+11522,Mechanic,1.82,10,1.72,Low,Normal,Medium,52.19,935.53
+11523,AC Technician,2.47,4,7.83,Low,Urgent,Low,100.43,2566.33
+11524,Painter,1.83,14,3.87,Medium,Normal,Medium,22.65,942.36
+11525,Carpenter,1.25,15,2.44,High,Normal,High,96.8,1398.81
+11526,Electrician,4.52,8,1.83,Medium,Emergency,Low,18.53,1013.42
+11527,Plumber,4.57,8,1.74,Low,Urgent,Medium,65.33,884.4
+11528,Mechanic,13.13,7,0.84,Medium,Normal,High,21.79,1069.93
+11529,Electrician,2.38,7,0.53,High,Normal,Medium,22.92,873.01
+11530,Plumber,4.77,15,0.91,High,Normal,Medium,363.48,1083.08
+11531,Plumber,4.83,5,1.52,Low,Normal,Medium,74.38,803.13
+11532,Electrician,3.21,15,0.5,Medium,Normal,High,86.26,762.43
+11533,Mechanic,6.59,10,1.12,Medium,Urgent,Medium,9.38,994.05
+11534,Carpenter,6.74,15,1.35,Medium,Normal,High,38.59,921.15
+11535,Electrician,4.88,10,1.37,Medium,Urgent,Medium,111.19,1078.5
+11536,Mechanic,3.21,13,1.04,Medium,Normal,Medium,85.13,971.4
+11537,Painter,2.98,8,1.27,Medium,Urgent,High,8.13,834.33
+11538,Painter,1.44,7,4.57,Low,Normal,Medium,86.24,967.16
+11539,Painter,2.16,4,2.36,Low,Normal,Medium,101.15,732.33
+11540,Mechanic,2.46,4,1.11,Medium,Normal,Low,253.09,1130.68
+11541,Painter,1.72,1,1.5,Low,Normal,High,36.41,662.44
+11542,Plumber,5.29,6,1.54,Medium,Normal,Medium,7.45,755.23
+11543,Plumber,9.13,15,0.97,High,Normal,Low,25.87,1038.16
+11544,Electrician,2.01,15,0.97,High,Urgent,High,23.4,1101.01
+11545,Mechanic,4.73,11,2.93,Low,Normal,High,146.45,1430.52
+11546,Plumber,1.83,6,1.21,Low,Normal,High,4.63,549.88
+11547,Plumber,3.1,8,0.8,Medium,Normal,Medium,44.77,571.4
+11548,Painter,2.35,12,1.53,Medium,Urgent,High,291.72,1205.55
+11549,Plumber,5.95,1,1.69,Low,Normal,High,70.61,900.96
+11550,Plumber,2.37,14,0.5,High,Normal,Low,171.8,916.27
+11551,Electrician,7.99,14,1.53,Low,Normal,High,13.57,835.13
+11552,Mechanic,3.23,15,2.69,Low,Normal,Medium,14.13,1327.31
+11553,Plumber,2.42,2,2.07,Medium,Normal,High,295.08,1244.46
+11554,Plumber,1.56,15,6.25,Medium,Normal,Medium,77.57,1559.7
+11555,Plumber,4.63,10,3.41,Medium,Normal,Medium,77.73,1071.53
+11556,Painter,7.35,9,3.85,Medium,Urgent,Medium,22.92,1273.41
+11557,AC Technician,4.7,3,8.9,High,Normal,Low,77.54,3094.47
+11558,Mechanic,19.34,8,2.51,Low,Normal,Low,22.29,1174.27
+11559,Carpenter,10.8,6,1.74,Medium,Normal,Medium,229.72,1157.6
+11560,AC Technician,3.09,15,2.87,Low,Urgent,High,1072.59,2595.32
+11561,AC Technician,3.07,6,1.11,Medium,Urgent,Low,113.74,1185.98
+11562,Carpenter,5.41,4,1.68,Medium,Normal,Low,37.15,793.05
+11563,AC Technician,2.11,15,1.05,Medium,Urgent,Medium,5.56,998.31
+11564,AC Technician,8.93,3,2.01,Low,Normal,Low,13.01,1225.32
+11565,Painter,5.0,14,1.05,High,Normal,Low,331.91,1079.54
+11566,Mechanic,4.64,15,1.02,Medium,Normal,Low,25.05,837.83
+11567,Electrician,6.33,5,2.03,High,Urgent,Medium,48.38,1385.65
+11568,Electrician,13.34,11,1.44,Medium,Normal,Medium,135.01,965.88
+11569,Mechanic,4.36,12,0.5,High,Normal,High,308.68,1250.14
+11570,Mechanic,3.56,9,0.64,Medium,Normal,Medium,57.42,798.52
+11571,Plumber,11.43,11,0.77,Medium,Normal,Low,46.77,789.79
+11572,Mechanic,7.74,2,0.91,Medium,Emergency,High,75.31,1451.65
+11573,Mechanic,3.06,8,2.03,Medium,Normal,High,37.43,1225.15
+11574,Painter,3.87,8,1.8,Medium,Emergency,Medium,39.5,1008.13
+11575,Electrician,4.44,9,3.04,Medium,Normal,High,105.83,1340.11
+11576,Plumber,5.01,15,2.5,Medium,Urgent,Medium,84.38,1106.1
+11577,Painter,1.45,13,3.05,Medium,Urgent,High,590.88,1697.25
+11578,Painter,1.27,10,2.29,Medium,Urgent,Medium,108.73,1047.89
+11579,AC Technician,2.04,7,1.79,Medium,Normal,Low,221.66,1351.61
+11580,AC Technician,1.93,7,3.1,Medium,Normal,Low,24.02,1352.88
+11581,AC Technician,2.43,1,2.77,Medium,Normal,Medium,118.53,1515.28
+11582,Plumber,6.09,9,1.98,Medium,Normal,High,34.02,1041.76
+11583,Plumber,3.42,4,3.45,High,Emergency,Medium,104.11,1709.66
+11584,Plumber,4.44,14,0.5,Low,Normal,Low,139.56,507.9
+11585,Carpenter,1.6,12,1.31,Low,Normal,Low,73.69,568.46
+11586,AC Technician,2.77,14,1.3,Low,Normal,Medium,778.47,1709.99
+11587,Plumber,5.89,15,3.2,Medium,Normal,High,292.36,1301.61
+11588,Mechanic,5.92,7,4.15,Medium,Normal,Medium,227.52,1684.87
+11589,Plumber,2.29,7,0.64,Medium,Normal,Medium,150.55,709.07
+11590,Electrician,4.33,10,3.76,Low,Urgent,Medium,408.86,1617.94
+11591,Electrician,18.79,7,0.76,High,Normal,High,16.66,1072.62
+11592,Electrician,3.81,5,0.77,Medium,Normal,High,275.97,1072.33
+11593,AC Technician,2.34,11,1.36,Medium,Normal,Low,26.02,957.5
+11594,Plumber,3.4,7,1.29,Low,Normal,Medium,39.87,577.64
+11595,Painter,4.12,15,0.6,Low,Normal,High,122.9,771.76
+11596,Carpenter,3.46,4,2.35,Low,Normal,High,240.62,1216.49
+11597,Electrician,3.77,7,2.39,Medium,Normal,Medium,22.12,1043.45
+11598,Electrician,1.36,8,3.01,Medium,Urgent,Low,41.99,1033.18
+11599,Painter,1.93,14,1.2,Low,Normal,Medium,77.29,472.1
+11600,Plumber,3.46,9,1.53,Medium,Normal,Medium,58.19,816.33
+11601,AC Technician,3.42,2,1.54,Low,Emergency,Low,164.68,1487.73
+11602,Electrician,2.57,6,4.47,Medium,Emergency,High,2177.49,3747.42
+11603,Carpenter,3.4,14,0.5,Low,Normal,Low,106.63,563.55
+11604,Painter,4.03,5,0.87,Low,Emergency,High,33.61,801.55
+11605,Plumber,7.32,6,1.57,Low,Urgent,Medium,19.17,761.14
+11606,Plumber,3.59,3,0.8,Medium,Normal,Low,50.64,661.45
+11607,AC Technician,5.14,11,1.34,High,Normal,Medium,27.38,1183.92
+11608,Plumber,2.61,3,1.45,Medium,Normal,Medium,111.89,775.57
+11609,Mechanic,5.82,6,1.04,Low,Normal,High,110.17,859.14
+11610,Mechanic,5.06,11,1.63,High,Emergency,Medium,44.12,1345.97
+11611,Plumber,7.2,14,2.32,High,Normal,Low,510.28,1568.26
+11612,Painter,6.45,4,1.35,Medium,Normal,High,33.6,891.74
+11613,Painter,5.89,5,1.18,Low,Normal,Medium,62.21,688.39
+11614,Plumber,3.59,2,1.42,Medium,Normal,Low,132.84,826.2
+11615,Painter,4.6,7,1.56,High,Urgent,High,171.07,1314.26
+11616,Electrician,8.3,15,0.53,Medium,Normal,Low,251.53,914.07
+11617,Electrician,2.41,5,2.09,Medium,Normal,Low,107.61,968.02
+11618,Mechanic,2.45,4,1.19,Medium,Normal,Medium,200.52,1096.43
+11619,AC Technician,4.4,6,3.43,High,Urgent,Medium,36.05,1793.66
+11620,Electrician,5.2,14,2.26,Low,Urgent,Medium,175.58,1132.67
+11621,Electrician,2.13,9,3.24,Low,Urgent,High,173.25,1436.39
+11622,Mechanic,3.66,10,0.84,High,Normal,Low,318.27,1313.27
+11623,Painter,3.6,12,1.25,Low,Normal,High,13.22,596.97
+11624,Electrician,0.78,11,0.73,Medium,Normal,Low,28.3,610.63
+11625,Plumber,3.29,9,1.01,Low,Urgent,Low,159.68,670.75
+11626,Painter,3.44,9,3.41,Low,Normal,Low,4.95,812.96
+11627,Plumber,3.44,8,3.94,Low,Urgent,Low,114.66,1114.21
+11628,Electrician,10.69,3,0.77,Medium,Normal,Medium,202.31,1045.44
+11629,Electrician,1.61,7,1.18,Medium,Normal,High,39.39,1012.32
+11630,Plumber,2.13,13,1.5,Medium,Emergency,High,45.6,1043.37
+11631,Mechanic,0.59,1,2.25,Medium,Normal,Medium,23.95,1382.19
+11632,AC Technician,2.73,13,0.53,High,Urgent,Low,41.61,1093.92
+11633,Carpenter,2.9,9,0.58,Medium,Normal,High,42.84,708.31
+11634,Carpenter,2.67,6,2.12,High,Urgent,Medium,35.42,1176.5
+11635,AC Technician,8.56,2,0.5,Medium,Normal,Medium,33.53,1142.09
+11636,Plumber,7.17,12,1.19,Low,Urgent,Medium,53.46,811.28
+11637,Plumber,4.08,1,1.73,Medium,Urgent,Low,52.82,944.94
+11638,AC Technician,2.95,9,2.03,High,Normal,Medium,456.75,1767.03
+11639,Plumber,8.08,3,1.44,Low,Normal,High,47.27,858.79
+11640,Carpenter,3.8,14,1.25,Medium,Normal,Low,98.9,799.03
+11641,Painter,2.14,3,2.65,Medium,Normal,Medium,39.37,922.81
+11642,Electrician,1.12,13,1.87,Low,Emergency,High,38.88,1181.44
+11643,Mechanic,2.81,9,1.05,Medium,Normal,Medium,12.75,774.77
+11644,Electrician,6.64,1,1.61,Low,Urgent,Medium,14.57,1004.23
+11645,Electrician,19.87,11,1.99,Low,Normal,Medium,20.97,997.61
+11646,Mechanic,4.03,14,4.55,High,Normal,High,84.24,1934.22
+11647,Plumber,2.22,4,2.55,Medium,Emergency,Medium,205.65,1444.42
+11648,Painter,1.64,15,3.33,Medium,Normal,Medium,11.74,820.91
+11649,AC Technician,5.74,12,1.07,Medium,Normal,Low,40.48,778.82
+11650,Painter,1.08,12,1.13,High,Normal,High,17.87,880.78
+11651,Plumber,5.73,6,1.36,Medium,Normal,High,53.82,857.66
+11652,Plumber,6.95,2,1.43,Medium,Normal,Medium,205.57,978.73
+11653,Plumber,5.28,7,0.84,Low,Urgent,High,44.84,656.97
+11654,Electrician,3.29,13,3.44,Medium,Normal,Medium,66.85,1322.6
+11655,AC Technician,5.79,9,2.71,Medium,Urgent,High,300.43,1876.99
+11656,Plumber,4.36,10,1.3,Medium,Normal,Low,110.82,756.14
+11657,Plumber,2.2,12,2.33,Medium,Normal,Low,32.78,954.07
+11658,Painter,14.62,6,1.8,Low,Normal,High,82.18,980.29
+11659,Plumber,2.99,1,2.45,High,Normal,Medium,30.64,1294.5
+11660,Electrician,6.74,14,0.68,High,Urgent,Medium,106.75,1011.81
+11661,Electrician,0.68,10,1.43,Medium,Normal,Medium,117.37,770.16
+11662,Carpenter,9.67,9,1.51,Medium,Normal,Medium,17.86,945.05
+11663,Painter,11.11,9,2.31,Medium,Normal,Medium,83.53,1004.41
+11664,Electrician,3.94,13,1.06,Medium,Normal,Medium,62.33,854.52
+11665,AC Technician,5.77,12,0.5,Medium,Normal,Medium,120.87,830.65
+11666,AC Technician,5.77,11,0.8,Medium,Normal,Low,160.99,1034.5
+11667,Painter,2.43,12,1.51,Low,Normal,Low,113.01,657.73
+11668,Plumber,5.72,5,1.63,Low,Normal,Medium,51.77,813.5
+11669,Electrician,2.15,11,4.45,Medium,Urgent,High,178.28,1647.94
+11670,AC Technician,2.49,15,2.25,Medium,Normal,Medium,29.28,1252.85
+11671,Plumber,8.68,4,1.65,Low,Normal,Medium,18.72,713.82
+11672,Carpenter,7.78,9,1.54,Low,Normal,Medium,2.87,729.55
+11673,Painter,2.32,11,3.11,Medium,Urgent,Low,65.36,940.45
+11674,Electrician,2.27,8,1.09,Medium,Normal,Medium,30.83,674.5
+11675,Painter,2.42,15,1.44,Medium,Normal,Low,104.35,679.17
+11676,AC Technician,6.54,7,0.8,Medium,Normal,Medium,9.76,876.41
+11677,Carpenter,1.88,4,3.78,High,Normal,Low,36.7,1316.3
+11678,Mechanic,4.99,3,2.0,Medium,Normal,Medium,112.2,1147.59
+11679,AC Technician,6.6,13,1.01,High,Normal,Medium,25.03,1282.3
+11680,Mechanic,3.62,11,1.46,Low,Normal,High,105.56,969.9
+11681,Painter,7.98,9,2.15,Medium,Normal,Medium,40.16,889.33
+11682,Painter,3.1,7,1.34,Low,Normal,High,67.84,559.51
+11683,Painter,3.31,7,1.13,Low,Normal,Medium,127.12,714.91
+11684,Plumber,1.91,15,1.05,Low,Normal,Medium,181.78,702.39
+11685,Electrician,8.02,11,1.94,Low,Normal,Low,76.9,794.53
+11686,Plumber,2.22,15,1.26,High,Urgent,Low,31.06,910.46
+11687,Mechanic,4.96,13,1.18,Medium,Emergency,Low,44.34,1184.89
+11688,Mechanic,3.66,12,0.68,High,Normal,Low,132.55,826.44
+11689,Mechanic,1.81,9,1.65,Medium,Normal,Medium,25.25,925.02
+11690,Plumber,2.49,4,1.4,Medium,Normal,Medium,58.67,789.79
+11691,Painter,10.44,10,1.28,Low,Urgent,Medium,47.66,779.53
+11692,AC Technician,4.46,11,1.77,Medium,Normal,Medium,63.22,1328.31
+11693,Plumber,1.87,8,2.49,Medium,Normal,Medium,25.55,863.19
+11694,Painter,4.81,1,2.42,High,Urgent,Low,11.0,1236.5
+11695,Carpenter,3.47,15,2.21,High,Normal,Medium,118.01,1335.05
+11696,Mechanic,45.0,13,1.35,Low,Normal,Medium,183.85,1599.44
+11697,Electrician,4.74,6,1.1,Medium,Normal,Medium,11.68,697.24
+11698,Painter,2.93,8,0.82,Medium,Normal,Low,101.39,528.72
+11699,AC Technician,10.72,2,1.09,Medium,Urgent,High,207.1,1582.23
+11700,Carpenter,1.02,15,1.59,Low,Normal,Medium,127.22,893.73
+11701,AC Technician,4.13,4,0.96,Medium,Normal,Medium,46.22,1029.93
+11702,AC Technician,16.22,6,1.66,Medium,Normal,Low,27.29,1287.94
+11703,Plumber,3.55,7,0.86,Medium,Normal,Low,76.02,806.8
+11704,Carpenter,1.11,4,0.56,Medium,Urgent,Medium,89.82,914.99
+11705,Mechanic,2.9,10,2.61,Low,Urgent,High,77.15,1265.41
+11706,AC Technician,10.99,15,1.17,High,Urgent,Low,58.55,1351.53
+11707,Electrician,5.06,13,0.93,Low,Urgent,Medium,23.74,816.04
+11708,Plumber,2.11,8,0.8,Low,Normal,High,106.98,643.35
+11709,AC Technician,2.36,2,2.04,Low,Normal,Medium,112.26,1327.77
+11710,Plumber,2.58,13,3.68,High,Normal,Medium,85.7,1321.27
+11711,Painter,5.0,4,1.22,Medium,Normal,Medium,78.33,800.86
+11712,Plumber,10.11,14,1.37,Low,Normal,Medium,375.87,1028.81
+11713,AC Technician,8.23,6,3.05,Low,Normal,High,37.55,1470.14
+11714,AC Technician,5.36,8,0.51,Medium,Normal,Low,252.51,1018.76
+11715,Plumber,1.48,7,5.31,Medium,Urgent,High,33.65,1434.41
+11716,Painter,1.48,7,7.14,Low,Normal,Low,212.5,1439.12
+11717,Plumber,5.66,3,0.5,High,Normal,High,240.66,1059.74
+11718,Carpenter,1.46,9,1.48,Low,Urgent,High,52.3,872.88
+11719,Carpenter,3.28,7,1.0,Medium,Normal,High,369.06,1108.29
+11720,Painter,4.8,13,1.33,Low,Normal,High,112.06,806.23
+11721,Electrician,1.7,8,1.21,Medium,Normal,Medium,29.16,802.28
+11722,Plumber,1.85,15,2.59,Medium,Urgent,Low,48.22,1019.94
+11723,Carpenter,3.6,5,1.46,Medium,Urgent,Low,217.62,1033.82
+11724,Mechanic,5.54,5,0.89,Medium,Normal,Medium,176.45,1053.43
+11725,Mechanic,8.28,1,1.41,High,Normal,Medium,24.34,1207.89
+11726,Electrician,5.97,12,2.16,High,Normal,Medium,60.99,1168.8
+11727,Plumber,4.07,2,0.75,Medium,Normal,Medium,85.93,839.99
+11728,AC Technician,2.25,5,0.57,Medium,Urgent,Medium,42.2,1054.99
+11729,Electrician,1.78,14,5.4,High,Normal,High,740.85,2493.5
+11730,Plumber,2.67,10,1.05,Low,Urgent,Medium,88.56,810.74
+11731,AC Technician,5.18,9,1.44,Low,Emergency,High,65.9,1325.9
+11732,Electrician,4.92,13,1.23,Low,Normal,Medium,230.64,850.74
+11733,Painter,0.85,12,2.2,High,Urgent,High,48.66,1220.35
+11734,Plumber,2.19,14,4.71,Low,Normal,Medium,191.99,1350.17
+11735,AC Technician,9.18,10,2.25,Low,Normal,Low,13.23,1082.68
+11736,Painter,4.08,7,0.61,Medium,Urgent,Low,44.54,686.69
+11737,AC Technician,1.39,2,0.66,Low,Urgent,High,200.15,1153.88
+11738,Electrician,21.04,6,1.22,Medium,Emergency,Medium,337.04,1435.64
+11739,Mechanic,3.78,11,1.33,Medium,Normal,High,32.35,1051.48
+11740,Painter,5.09,4,0.54,Low,Normal,High,28.79,511.51
+11741,Plumber,5.14,11,2.61,High,Urgent,Medium,123.65,1369.54
+11742,Plumber,2.96,3,0.8,Low,Normal,Medium,37.6,467.25
+11743,Electrician,2.28,1,3.96,High,Normal,High,53.59,1576.53
+11744,AC Technician,17.77,6,4.85,Medium,Normal,High,168.41,2248.01
+11745,Carpenter,7.94,4,1.34,Low,Normal,Medium,40.69,877.76
+11746,Carpenter,6.97,14,2.06,Low,Normal,Low,9.82,737.92
+11747,Painter,5.84,6,0.73,Medium,Urgent,Low,19.09,608.18
+11748,Mechanic,1.87,7,2.31,Medium,Normal,Medium,70.81,1193.87
+11749,Mechanic,9.68,7,1.15,Low,Urgent,High,10.88,1030.3
+11750,Mechanic,2.1,5,0.8,High,Urgent,High,52.08,1298.87
+11751,Carpenter,4.73,14,1.31,Medium,Normal,Medium,17.42,735.57
+11752,Electrician,1.18,12,1.17,High,Normal,Medium,361.38,1247.21
+11753,AC Technician,0.89,3,1.28,Low,Normal,Medium,611.03,1631.21
+11754,Painter,4.85,4,2.83,Low,Urgent,High,24.33,1012.88
+11755,Plumber,2.15,2,0.96,Medium,Normal,Medium,90.63,821.47
+11756,Mechanic,0.92,4,4.6,Low,Normal,Low,26.83,1373.74
+11757,Electrician,5.69,10,0.69,Low,Emergency,Medium,51.45,794.87
+11758,AC Technician,17.75,15,4.27,Low,Normal,Medium,425.59,2223.77
+11759,AC Technician,10.49,8,0.84,Low,Normal,Medium,43.96,865.98
+11760,AC Technician,3.21,2,1.57,Medium,Emergency,High,52.67,1559.35
+11761,Plumber,3.88,1,1.16,Low,Normal,High,27.32,789.86
+11762,Electrician,7.31,7,1.27,High,Normal,Low,220.56,1050.83
+11763,Electrician,8.65,4,2.58,Low,Normal,Low,2.68,984.17
+11764,Electrician,3.01,9,3.97,Medium,Urgent,Medium,45.02,1305.99
+11765,Electrician,3.95,2,3.28,Medium,Urgent,Low,66.96,1287.94
+11766,Electrician,4.79,4,1.22,Medium,Urgent,Medium,36.2,967.78
+11767,AC Technician,5.75,9,1.76,High,Emergency,Low,166.26,1756.02
+11768,Electrician,3.5,5,0.97,High,Normal,Low,233.23,1021.58
+11769,Electrician,3.54,6,0.85,Low,Normal,High,17.08,654.24
+11770,Painter,10.42,4,0.77,Medium,Normal,Low,568.78,1232.6
+11771,Mechanic,9.22,1,1.2,High,Urgent,High,16.89,1497.7
+11772,Painter,5.44,6,1.83,Low,Emergency,Medium,254.33,1208.65
+11773,Carpenter,13.3,5,0.5,Medium,Normal,Medium,81.44,866.38
+11774,AC Technician,2.92,14,1.52,Low,Urgent,Low,42.36,1068.81
+11775,Carpenter,12.41,14,4.01,Medium,Normal,Low,46.55,1423.46
+11776,Mechanic,5.7,7,3.14,Medium,Normal,Medium,67.79,1519.35
+11777,Carpenter,40.66,5,1.09,Medium,Normal,High,86.35,1493.52
+11778,Mechanic,1.63,7,0.66,High,Emergency,High,27.93,1281.18
+11779,Plumber,2.35,10,2.09,Medium,Normal,Low,55.48,766.93
+11780,Mechanic,5.21,6,0.5,High,Normal,Low,32.44,805.55
+11781,Electrician,5.13,12,3.12,Medium,Emergency,Low,20.8,1291.15
+11782,Painter,15.71,15,1.37,Medium,Normal,Medium,30.96,865.0
+11783,Plumber,2.38,7,4.88,Medium,Normal,Low,22.2,1204.2
+11784,Electrician,7.4,2,0.54,Medium,Urgent,Low,46.06,910.71
+11785,Plumber,8.91,2,2.77,High,Normal,High,108.04,1376.46
+11786,Painter,6.41,14,1.47,Low,Normal,High,79.1,737.81
+11787,Plumber,1.93,7,1.28,High,Normal,Medium,504.89,1481.37
+11788,Carpenter,10.63,5,0.67,Medium,Urgent,Low,7.69,935.12
+11789,AC Technician,9.35,10,2.27,Medium,Normal,Medium,112.09,1442.84
+11790,Electrician,5.94,15,2.39,Medium,Normal,Low,70.56,1014.31
+11791,Painter,4.47,7,4.74,Medium,Urgent,Medium,158.49,1395.92
+11792,Plumber,4.54,5,2.93,Medium,Normal,Medium,143.52,1041.87
+11793,Electrician,3.64,13,1.09,Medium,Urgent,Low,59.44,861.31
+11794,Carpenter,6.12,2,0.84,Low,Urgent,High,83.32,827.65
+11795,AC Technician,3.94,13,0.67,Medium,Emergency,Medium,33.31,1093.11
+11796,Plumber,2.09,8,3.91,Medium,Normal,High,129.5,1299.12
+11797,Mechanic,1.81,1,0.97,Medium,Normal,Low,10.71,825.38
+11798,Plumber,2.24,4,3.93,Medium,Normal,Medium,152.45,1433.75
+11799,Mechanic,4.53,11,2.17,Low,Urgent,Low,68.5,1232.9
+11800,Carpenter,3.78,12,1.92,Medium,Emergency,Medium,43.07,1234.52
+11801,Carpenter,4.5,3,1.3,Medium,Normal,Low,55.56,759.41
+11802,Carpenter,5.53,10,2.36,Medium,Normal,Medium,59.79,1158.3
+11803,Electrician,2.46,15,1.55,Medium,Normal,High,256.54,1155.21
+11804,Carpenter,11.08,11,1.25,Medium,Urgent,Medium,1778.44,2699.83
+11805,Carpenter,3.18,11,2.41,Medium,Urgent,Medium,237.43,1308.78
+11806,Carpenter,2.82,3,1.43,Low,Urgent,Medium,39.83,924.72
+11807,Electrician,5.46,10,0.96,Low,Normal,Medium,131.6,686.91
+11808,Mechanic,1.03,11,2.27,Medium,Emergency,Medium,137.46,1475.41
+11809,Plumber,2.18,2,1.51,Low,Normal,Medium,27.79,735.48
+11810,Electrician,7.82,5,2.12,Low,Normal,Low,19.87,769.39
+11811,Plumber,1.1,14,1.18,Low,Normal,Medium,65.81,567.45
+11812,Mechanic,8.62,15,0.74,Medium,Normal,Low,157.23,879.05
+11813,Painter,11.45,3,4.6,High,Urgent,Medium,13.99,1634.75
+11814,Plumber,2.96,11,4.09,Low,Normal,Medium,34.09,985.91
+11815,Painter,4.76,8,2.71,Low,Normal,Low,124.29,824.3
+11816,Mechanic,8.63,9,1.23,High,Normal,High,73.09,1199.15
+11817,Painter,2.76,8,1.3,High,Normal,Medium,288.96,1030.93
+11818,Mechanic,7.21,14,3.7,Low,Urgent,Medium,17.09,1420.21
+11819,Mechanic,2.38,7,1.26,High,Normal,High,736.69,1853.39
+11820,Carpenter,2.73,9,1.06,Low,Normal,Low,15.06,560.2
+11821,AC Technician,2.17,11,5.01,Medium,Normal,Low,9.22,1820.71
+11822,Mechanic,4.94,9,1.52,Low,Urgent,Low,66.09,859.45
+11823,Mechanic,8.88,14,4.69,Medium,Normal,Medium,22.55,1732.71
+11824,Carpenter,3.38,4,0.66,Low,Normal,Low,67.44,538.17
+11825,Painter,1.54,15,2.16,Medium,Normal,High,65.12,918.8
+11826,Electrician,1.77,11,5.66,Low,Normal,Medium,57.64,1428.82
+11827,Mechanic,5.12,15,1.6,Medium,Normal,Medium,30.19,1013.62
+11828,Mechanic,14.55,6,1.33,Medium,Normal,Medium,108.06,1120.94
+11829,AC Technician,5.12,8,0.76,Low,Urgent,Medium,51.04,1032.22
+11830,Mechanic,2.92,1,3.07,High,Normal,Medium,211.38,1689.23
+11831,Mechanic,6.7,14,0.97,Medium,Normal,Medium,58.54,904.76
+11832,AC Technician,3.25,13,1.48,Low,Emergency,Medium,26.72,1179.41
+11833,Mechanic,2.94,5,0.73,Low,Normal,Medium,12.97,688.39
+11834,Electrician,1.93,1,4.12,Medium,Normal,Medium,59.02,1342.98
+11835,Electrician,10.63,11,3.21,Low,Normal,Medium,19.7,973.56
+11836,Electrician,0.62,11,1.54,Medium,Normal,Medium,18.17,724.1
+11837,Electrician,6.85,8,0.77,Medium,Normal,Medium,118.8,755.94
+11838,Mechanic,2.76,3,4.06,Medium,Urgent,Medium,11.85,1782.84
+11839,Painter,2.87,14,1.25,Medium,Normal,Low,287.78,1005.17
+11840,Painter,13.05,7,0.79,Medium,Urgent,Medium,82.25,907.25
+11841,Electrician,2.31,11,0.53,Medium,Emergency,Low,67.1,758.53
+11842,Mechanic,2.36,13,1.05,Medium,Normal,High,24.91,981.92
+11843,Electrician,3.51,9,0.64,High,Normal,Low,150.56,836.13
+11844,AC Technician,5.2,2,1.07,Low,Normal,Medium,69.9,958.8
+11845,Electrician,2.81,14,2.49,Medium,Normal,Low,35.3,886.96
+11846,Carpenter,1.24,11,1.24,High,Urgent,Low,85.61,1016.24
+11847,Plumber,2.07,14,1.96,Medium,Normal,Medium,13.03,767.55
+11848,Carpenter,9.7,10,1.0,High,Emergency,Medium,13.66,1159.08
+11849,Plumber,4.07,14,1.63,Medium,Normal,Low,22.87,670.02
+11850,Painter,5.34,14,5.16,Medium,Normal,Low,99.44,1317.9
+11851,Plumber,3.2,4,1.26,Medium,Normal,Low,69.88,734.1
+11852,AC Technician,2.4,3,1.99,Low,Normal,Medium,200.13,1259.48
+11853,Mechanic,12.91,3,0.59,High,Normal,High,27.94,1063.38
+11854,Painter,3.37,12,4.02,Low,Normal,Medium,124.55,1091.14
+11855,Painter,2.8,4,1.17,High,Normal,Medium,62.56,861.0
+11856,AC Technician,8.49,7,3.01,Medium,Normal,Medium,27.3,1556.62
+11857,Plumber,2.29,12,1.45,High,Emergency,Medium,103.06,1242.15
+11858,Plumber,2.51,7,2.29,High,Normal,High,65.63,1125.64
+11859,Plumber,3.89,1,2.38,Medium,Normal,Low,37.37,838.57
+11860,Plumber,3.86,6,1.18,High,Urgent,High,73.11,1272.31
+11861,Mechanic,4.65,2,3.09,Medium,Urgent,Medium,61.59,1643.7
+11862,AC Technician,17.39,6,0.98,Medium,Urgent,Medium,60.12,1329.88
+11863,AC Technician,4.91,12,2.54,Medium,Emergency,High,46.4,1787.96
+11864,Mechanic,0.7,8,1.23,Low,Normal,Medium,19.01,758.98
+11865,Carpenter,4.88,11,1.95,Low,Normal,High,75.55,1018.28
+11866,AC Technician,3.96,2,1.18,Low,Urgent,High,31.42,1133.95
+11867,AC Technician,3.98,12,1.62,Medium,Normal,Low,25.27,1072.73
+11868,Electrician,4.6,7,0.81,Low,Urgent,Medium,55.11,689.35
+11869,Mechanic,3.78,5,1.83,Medium,Normal,High,146.06,1258.83
+11870,Painter,3.71,10,1.61,Medium,Urgent,Low,84.4,843.05
+11871,Plumber,6.0,3,1.12,Medium,Urgent,Medium,41.22,822.04
+11872,Mechanic,2.61,8,1.52,High,Normal,Low,39.59,1116.94
+11873,AC Technician,1.95,7,1.7,High,Normal,Low,132.4,1282.42
+11874,AC Technician,34.03,3,1.07,High,Emergency,Medium,6.38,1700.41
+11875,AC Technician,2.3,15,1.45,Medium,Urgent,Medium,155.61,1241.06
+11876,Painter,4.15,6,0.84,Low,Urgent,Medium,10.76,579.03
+11877,Plumber,1.31,1,6.72,High,Urgent,Medium,17.02,2000.99
+11878,Plumber,4.19,7,3.02,Low,Normal,Low,41.92,857.32
+11879,Mechanic,1.97,15,1.86,Low,Normal,Medium,614.08,1589.95
+11880,Mechanic,2.81,11,3.24,Medium,Normal,Low,375.19,1666.14
+11881,Mechanic,8.19,10,0.5,Medium,Normal,Low,142.09,835.74
+11882,Carpenter,5.42,14,0.5,Medium,Normal,Medium,100.14,752.23
+11883,Plumber,5.81,2,1.22,Low,Normal,Medium,10.89,679.81
+11884,Painter,1.08,9,0.67,Medium,Emergency,Low,82.0,827.64
+11885,Plumber,14.48,5,1.35,Low,Normal,Low,40.48,763.09
+11886,Plumber,1.64,11,1.78,Low,Urgent,Medium,30.98,732.88
+11887,Electrician,11.59,13,2.78,Medium,Normal,Low,81.84,1150.06
+11888,Electrician,8.05,2,0.77,Medium,Normal,High,43.77,970.05
+11889,AC Technician,5.85,3,2.01,Medium,Normal,Medium,167.22,1326.1
+11890,Mechanic,2.08,15,1.58,Low,Urgent,Low,10.12,912.45
+11891,Plumber,4.3,8,1.95,Low,Urgent,High,75.57,860.16
+11892,Painter,2.75,5,1.14,Low,Normal,Medium,29.1,639.06
+11893,Mechanic,3.94,3,3.7,Medium,Normal,High,46.54,1639.97
+11894,Electrician,3.22,6,1.47,High,Normal,Medium,95.07,1155.65
+11895,Plumber,0.89,1,4.71,Medium,Normal,Medium,22.94,1251.42
+11896,Electrician,8.65,4,0.96,Medium,Normal,Medium,82.62,960.19
+11897,Carpenter,3.64,3,2.49,High,Normal,Medium,56.69,1311.78
+11898,Plumber,2.72,2,1.51,Low,Urgent,Medium,36.21,839.04
+11899,Electrician,2.58,15,1.28,Low,Urgent,Low,43.79,690.83
+11900,Electrician,4.99,12,2.32,Medium,Normal,Medium,60.07,942.0
+11901,Mechanic,2.03,15,1.3,Low,Urgent,Low,32.53,764.47
+11902,Electrician,0.76,4,0.5,Medium,Normal,High,70.6,712.41
+11903,Painter,5.17,5,0.5,Medium,Emergency,Medium,53.08,823.83
+11904,Electrician,5.61,5,3.45,Medium,Normal,High,38.04,1431.3
+11905,Carpenter,3.34,9,3.36,Medium,Normal,Low,343.73,1299.06
+11906,Mechanic,1.69,3,5.05,Medium,Urgent,Medium,106.19,1980.53
+11907,Mechanic,4.11,4,1.55,Low,Normal,Medium,47.81,964.67
+11908,Electrician,1.34,15,0.7,High,Urgent,Medium,81.11,1014.11
+11909,Painter,1.84,6,1.21,Medium,Emergency,High,25.11,994.21
+11910,AC Technician,2.25,12,1.58,Low,Urgent,Medium,45.3,1132.52
+11911,Electrician,7.08,4,0.84,Low,Normal,Medium,50.9,662.24
+11912,Electrician,2.97,14,4.36,Low,Normal,Medium,20.15,1197.22
+11913,AC Technician,2.79,11,6.29,Low,Normal,Low,103.27,2067.85
+11914,Mechanic,15.76,13,2.11,Low,Normal,Medium,42.28,1256.78
+11915,Electrician,4.97,8,1.56,Low,Urgent,Medium,49.13,1001.0
+11916,Electrician,4.92,14,0.7,High,Normal,Low,39.7,741.97
+11917,Carpenter,2.96,6,4.09,High,Normal,Medium,1351.66,2631.38
+11918,Carpenter,2.51,8,1.64,Medium,Normal,Medium,36.14,882.07
+11919,Carpenter,0.8,1,1.31,Medium,Emergency,Low,8.86,1097.33
+11920,AC Technician,7.75,3,2.11,Medium,Emergency,Medium,14.16,1666.26
+11921,Mechanic,5.33,12,1.09,Medium,Normal,Medium,149.8,1077.18
+11922,Plumber,3.39,5,1.72,High,Normal,Medium,266.79,1340.18
+11923,Mechanic,3.49,2,0.64,Medium,Urgent,Medium,35.45,1118.01
+11924,Plumber,6.55,5,3.08,Medium,Normal,Medium,251.88,1411.59
+11925,Plumber,1.26,6,1.47,High,Emergency,Medium,147.17,1322.29
+11926,Electrician,2.52,11,3.22,Medium,Urgent,Low,58.0,1114.54
+11927,Plumber,1.7,2,1.38,Low,Urgent,Low,54.03,773.09
+11928,Carpenter,13.81,1,1.44,Low,Normal,Low,84.0,956.64
+11929,Electrician,7.25,11,0.74,Medium,Urgent,Low,168.59,921.8
+11930,Mechanic,0.79,3,2.51,Low,Emergency,Low,104.3,1345.08
+11931,Carpenter,1.3,7,0.91,Low,Normal,Medium,35.63,685.4
+11932,Carpenter,3.51,11,1.16,Low,Urgent,Medium,58.9,751.05
+11933,Painter,2.75,8,1.57,Medium,Normal,Low,508.4,1173.64
+11934,Painter,1.49,2,1.69,High,Emergency,Medium,90.13,1313.16
+11935,Carpenter,15.65,11,0.54,Medium,Normal,Low,167.22,857.38
+11936,Electrician,4.83,1,1.36,Low,Normal,Medium,120.29,807.73
+11937,Mechanic,5.43,4,2.57,Medium,Normal,High,92.14,1312.97
+11938,Carpenter,2.34,2,1.24,Medium,Normal,Medium,78.16,948.28
+11939,Plumber,6.49,8,1.36,Medium,Normal,Low,171.98,851.33
+11940,Electrician,2.93,11,1.73,Medium,Urgent,Medium,143.83,1027.57
+11941,Plumber,3.15,10,1.45,Low,Normal,Medium,91.28,560.43
+11942,Mechanic,5.99,3,0.83,Medium,Emergency,Low,35.03,1129.62
+11943,Plumber,1.19,6,1.53,Low,Normal,High,103.09,748.26
+11944,Electrician,12.18,3,2.9,Medium,Normal,Medium,65.56,1221.69
+11945,Painter,4.4,6,0.82,High,Emergency,Low,51.51,950.25
+11946,AC Technician,9.7,4,1.24,High,Normal,Medium,1021.24,2279.13
+11947,Electrician,1.78,12,0.67,Low,Urgent,Medium,15.04,656.11
+11948,AC Technician,1.98,12,2.81,Medium,Emergency,Medium,182.82,1728.49
+11949,Electrician,1.67,13,1.48,Medium,Normal,High,29.59,787.12
+11950,AC Technician,4.62,4,0.93,High,Urgent,High,79.93,1404.03
+11951,AC Technician,4.05,1,1.66,Low,Normal,Low,914.69,1972.75
+11952,Electrician,2.76,1,0.74,Medium,Normal,Low,26.78,706.24
+11953,Painter,1.86,13,0.83,Low,Normal,Medium,33.99,475.68
+11954,AC Technician,1.55,14,0.63,Low,Urgent,Medium,68.89,835.62
+11955,AC Technician,3.73,4,0.81,Medium,Normal,Medium,30.05,878.84
+11956,AC Technician,2.76,14,3.64,Medium,Normal,Low,169.7,1576.95
+11957,Mechanic,2.35,8,1.0,Low,Emergency,High,41.08,960.96
+11958,Electrician,11.75,3,2.09,High,Normal,Medium,134.83,1442.31
+11959,Painter,3.64,5,0.93,Medium,Emergency,High,18.56,1019.78
+11960,Carpenter,9.63,4,2.51,High,Normal,High,11.51,1378.39
+11961,Carpenter,2.63,12,0.83,Medium,Normal,Low,55.76,687.89
+11962,Plumber,4.6,3,1.61,High,Normal,Low,14.61,958.68
+11963,Mechanic,3.71,3,1.62,Medium,Normal,Low,319.98,1230.57
+11964,Electrician,1.14,11,6.64,Low,Urgent,High,15.18,1750.2
+11965,Painter,10.79,5,2.32,Low,Urgent,Medium,24.84,929.88
+11966,Electrician,3.5,4,1.09,High,Urgent,High,106.02,1404.46
+11967,Carpenter,6.6,13,2.4,Low,Normal,Medium,39.0,980.71
+11968,Painter,2.24,14,5.9,Medium,Normal,Medium,15.36,1298.63
+11969,Mechanic,3.43,9,0.57,Medium,Normal,High,539.13,1446.34
+11970,Mechanic,2.07,13,0.93,Low,Normal,Medium,25.75,784.91
+11971,Plumber,9.39,13,1.35,Low,Normal,Medium,57.61,630.34
+11972,AC Technician,4.83,9,1.21,Medium,Normal,Medium,56.87,1015.4
+11973,Painter,5.02,13,1.28,Medium,Urgent,Low,142.64,866.06
+11974,Plumber,10.26,1,0.7,Medium,Emergency,Low,111.31,1131.7
+11975,Electrician,8.87,1,3.75,Low,Urgent,Low,30.67,1320.29
+11976,Electrician,6.69,14,0.65,Medium,Normal,Medium,50.61,719.87
+11977,Mechanic,1.39,3,1.39,Low,Normal,Medium,55.87,841.14
+11978,AC Technician,2.34,11,3.0,Medium,Normal,Medium,148.26,1584.2
+11979,Painter,1.87,7,1.54,Low,Normal,Low,21.79,404.75
+11980,Electrician,6.51,12,0.85,Low,Normal,Medium,527.48,1088.84
+11981,AC Technician,4.36,10,0.68,High,Emergency,High,32.81,1262.21
+11982,Plumber,1.42,2,1.36,Low,Normal,Medium,69.49,655.04
+11983,AC Technician,3.37,6,0.98,Medium,Normal,High,21.98,1019.98
+11984,Plumber,1.32,11,1.78,Low,Normal,Low,19.14,599.27
+11985,Carpenter,3.71,14,0.66,Low,Emergency,Low,29.24,738.02
+11986,AC Technician,1.17,13,2.6,Low,Normal,Medium,26.56,1235.0
+11987,Plumber,5.64,14,1.68,High,Urgent,Low,46.33,1157.1
+11988,Carpenter,5.06,15,1.76,Medium,Normal,Medium,26.34,886.88
+11989,AC Technician,15.24,14,3.83,Low,Normal,High,140.55,1864.39
+11990,Electrician,7.1,9,1.2,Medium,Urgent,Low,32.04,843.02
+11991,Electrician,2.84,6,1.0,Medium,Normal,High,28.68,834.19
+11992,Carpenter,6.95,8,1.12,Medium,Urgent,Low,47.32,812.41
+11993,Plumber,1.41,12,1.39,High,Normal,Medium,189.21,1163.08
+11994,Electrician,1.93,7,1.48,Medium,Normal,Medium,86.91,919.43
+11995,Mechanic,4.9,13,0.94,Medium,Normal,Medium,63.45,825.92
+11996,Painter,0.82,11,0.5,Medium,Urgent,Low,16.73,521.92
+11997,Plumber,3.76,4,1.11,High,Urgent,High,22.36,1139.98
+11998,Plumber,1.85,14,1.96,Medium,Urgent,High,19.52,972.03
+11999,Painter,4.15,13,1.71,Low,Normal,Medium,259.01,886.91
+12000,Mechanic,1.78,9,3.3,High,Normal,Medium,119.17,1591.73
+12001,Painter,5.24,3,5.27,High,Normal,Medium,29.62,1579.89
+12002,Mechanic,3.91,4,2.51,Medium,Normal,Medium,39.87,1257.35
+12003,AC Technician,10.57,13,3.7,Medium,Normal,Medium,30.71,1839.03
+12004,Carpenter,3.88,1,2.52,Medium,Emergency,Medium,28.91,1395.8
+12005,Electrician,2.22,8,4.53,High,Normal,High,111.09,1594.86
+12006,AC Technician,3.23,10,4.94,Medium,Normal,Medium,52.59,2034.03
+12007,Mechanic,1.47,4,2.83,Medium,Urgent,Low,561.81,1946.4
+12008,Electrician,5.17,13,2.43,Medium,Normal,High,244.78,1324.27
+12009,Electrician,5.9,8,1.38,Medium,Urgent,Low,259.69,1157.72
+12010,Carpenter,22.82,1,1.53,Low,Normal,Low,137.19,1054.48
+12011,Electrician,2.47,5,1.27,Medium,Normal,High,45.94,781.84
+12012,Plumber,3.18,6,2.31,Low,Normal,Low,127.46,793.87
+12013,Electrician,2.55,4,1.0,Medium,Normal,Low,49.46,804.78
+12014,Mechanic,4.49,15,1.39,High,Urgent,Medium,357.91,1617.29
+12015,Plumber,5.08,6,0.5,Medium,Normal,High,105.03,882.25
+12016,Mechanic,3.71,8,4.56,Low,Normal,Low,91.14,1617.16
+12017,Plumber,8.43,9,1.37,High,Normal,Medium,79.6,1033.16
+12018,Electrician,2.47,4,2.08,Low,Normal,Low,399.52,1215.44
+12019,Carpenter,7.85,9,3.87,High,Normal,Medium,16.71,1558.48
+12020,Plumber,5.68,6,1.89,Low,Urgent,Medium,440.67,1252.38
+12021,Carpenter,3.82,1,3.84,Medium,Normal,Low,58.2,1285.58
+12022,Electrician,3.07,7,0.73,Medium,Normal,High,17.18,745.69
+12023,Electrician,22.14,9,6.93,Medium,Normal,Medium,33.04,1898.63
+12024,Plumber,2.14,2,3.08,Medium,Normal,High,13.45,1169.44
+12025,Mechanic,4.78,12,1.79,Low,Normal,High,134.78,1167.33
+12026,Plumber,2.25,10,3.79,Medium,Urgent,High,24.82,1307.11
+12027,Painter,13.95,5,0.76,Low,Urgent,Medium,82.99,867.09
+12028,Plumber,7.3,9,1.31,Medium,Normal,Medium,217.94,961.91
+12029,Mechanic,2.37,5,3.84,Medium,Normal,High,35.8,1473.97
+12030,Carpenter,5.58,10,0.5,Medium,Normal,Medium,53.62,819.81
+12031,Electrician,4.64,3,2.22,Low,Urgent,Low,19.04,909.69
+12032,Mechanic,2.66,10,2.18,Medium,Normal,Medium,47.54,1089.22
+12033,Plumber,6.66,1,5.32,Medium,Normal,Medium,919.68,2487.39
+12034,Mechanic,5.11,1,0.59,Low,Emergency,Medium,152.62,1212.58
+12035,Electrician,4.51,4,4.25,Medium,Normal,High,53.8,1489.69
+12036,Painter,3.74,3,1.11,Low,Urgent,Medium,38.03,755.8
+12037,AC Technician,5.26,8,1.19,Low,Normal,Low,67.18,786.35
+12038,Electrician,4.55,3,0.74,Medium,Normal,Low,79.84,721.48
+12039,Carpenter,4.03,4,0.8,Low,Normal,High,46.11,822.69
+12040,Painter,2.43,2,2.01,Low,Normal,Medium,119.11,785.52
+12041,Plumber,13.06,14,0.79,Medium,Normal,Medium,27.02,706.37
+12042,Painter,1.81,12,2.48,Medium,Urgent,Medium,26.89,939.54
+12043,Carpenter,5.25,4,1.04,Low,Urgent,High,101.51,978.44
+12044,AC Technician,3.06,2,0.74,Low,Normal,Medium,21.79,879.32
+12045,AC Technician,13.69,13,1.13,Medium,Normal,Medium,145.33,1133.61
+12046,Electrician,2.01,11,1.93,Medium,Normal,Low,69.11,683.94
+12047,Mechanic,2.27,14,1.32,Medium,Normal,High,11.27,1038.33
+12048,Mechanic,1.92,3,1.6,Medium,Urgent,Medium,78.22,1116.71
+12049,Electrician,4.87,6,2.41,Medium,Normal,Medium,13.0,940.33
+12050,Plumber,1.44,2,3.07,High,Emergency,Low,140.24,1414.69
+12051,AC Technician,2.73,7,1.29,Medium,Normal,Medium,54.67,1083.98
+12052,Electrician,0.82,3,0.82,Low,Normal,Medium,446.34,1018.19
+12053,Mechanic,4.59,1,1.64,Low,Urgent,Medium,204.65,1314.87
+12054,Painter,2.69,8,2.1,Low,Normal,Medium,24.27,670.65
+12055,Plumber,1.32,15,0.63,Medium,Normal,High,9.29,509.66
+12056,Mechanic,8.43,10,0.9,High,Normal,Medium,32.95,1029.93
+12057,AC Technician,1.5,12,1.0,Medium,Urgent,High,20.67,1067.31
+12058,Mechanic,6.85,13,1.38,Low,Normal,Low,435.17,1171.0
+12059,Electrician,2.33,15,0.98,Medium,Normal,Medium,69.39,725.76
+12060,Electrician,12.22,2,2.43,High,Normal,Low,178.29,1487.77
+12061,AC Technician,6.62,4,0.58,Low,Normal,Low,52.72,830.02
+12062,Plumber,1.87,10,0.59,Medium,Emergency,High,58.58,847.95
+12063,Mechanic,1.99,13,1.28,High,Normal,Low,67.85,1061.74
+12064,Electrician,5.97,12,1.41,Medium,Normal,High,211.99,1140.62
+12065,Mechanic,3.19,11,0.64,Medium,Normal,Medium,95.74,786.13
+12066,AC Technician,3.41,5,1.08,Medium,Normal,Medium,24.35,978.76
+12067,Mechanic,9.64,6,1.22,Low,Emergency,Low,355.14,1423.83
+12068,AC Technician,2.25,2,1.23,Medium,Normal,Medium,52.31,1094.74
+12069,Plumber,4.12,5,1.72,Low,Urgent,High,44.46,981.16
+12070,Mechanic,7.67,3,1.04,Medium,Normal,Medium,4.14,956.48
+12071,AC Technician,6.91,15,3.92,High,Normal,Medium,132.21,1944.48
+12072,Mechanic,3.44,2,2.12,Medium,Normal,High,77.56,1260.89
+12073,Plumber,3.13,6,0.95,Medium,Normal,Medium,77.47,724.36
+12074,AC Technician,1.1,14,1.66,Low,Normal,Low,46.86,902.16
+12075,Plumber,1.8,15,1.69,Low,Normal,Medium,39.44,585.51
+12076,Mechanic,4.85,6,3.33,Medium,Emergency,Medium,48.44,1701.77
+12077,AC Technician,3.49,7,1.08,Low,Urgent,Medium,111.4,1116.88
+12078,Electrician,4.07,8,2.52,Medium,Normal,Medium,132.84,1065.51
+12079,Plumber,8.15,13,1.61,Low,Normal,Medium,55.64,695.04
+12080,Electrician,1.64,12,3.95,High,Urgent,High,181.08,1710.37
+12081,Plumber,3.25,8,3.49,Medium,Normal,Medium,64.78,994.57
+12082,Electrician,4.42,6,1.77,Medium,Normal,Medium,42.34,1018.11
+12083,Carpenter,2.32,6,1.33,Medium,Urgent,High,85.49,1009.89
+12084,Electrician,10.81,10,2.15,Medium,Normal,Low,18.0,905.54
+12085,Carpenter,7.42,13,1.4,Low,Normal,Medium,88.47,732.11
+12086,Plumber,4.75,2,4.45,High,Normal,Medium,15.0,1483.28
+12087,Plumber,14.04,12,1.65,Medium,Normal,Medium,25.09,875.46
+12088,Plumber,1.31,8,1.22,Low,Urgent,High,9.31,831.32
+12089,Carpenter,3.84,3,1.18,Medium,Urgent,Medium,58.84,892.03
+12090,Mechanic,5.02,2,0.74,Medium,Emergency,Medium,350.6,1398.68
+12091,Plumber,2.0,6,2.21,Medium,Normal,Medium,62.36,914.83
+12092,AC Technician,4.79,4,0.94,High,Urgent,Low,133.43,1319.12
+12093,Mechanic,1.74,2,3.1,Medium,Emergency,High,736.8,2423.67
+12094,Electrician,6.34,5,0.7,Low,Normal,Low,105.01,686.15
+12095,AC Technician,8.26,13,1.7,Low,Emergency,Medium,32.62,1310.15
+12096,Plumber,4.69,11,3.2,Low,Emergency,Medium,37.43,1177.05
+12097,Electrician,1.02,4,0.5,Medium,Urgent,Low,70.15,653.06
+12098,Mechanic,1.92,11,5.48,Low,Emergency,Low,37.23,1796.28
+12099,Electrician,5.79,7,1.2,Medium,Normal,Medium,40.12,756.65
+12100,Plumber,3.92,12,1.71,Medium,Normal,Low,187.78,820.78
+12101,Painter,0.55,4,2.24,Medium,Urgent,High,195.62,1194.42
+12102,Electrician,9.44,1,2.46,Low,Urgent,High,13.51,1116.55
+12103,Painter,4.26,5,1.86,Low,Normal,Low,30.93,601.9
+12104,AC Technician,2.14,15,2.91,High,Normal,High,44.08,1636.19
+12105,Carpenter,7.9,9,2.16,Medium,Normal,Medium,127.62,1097.84
+12106,Carpenter,2.37,1,4.67,Medium,Urgent,Low,219.88,1727.89
+12107,Carpenter,2.35,15,2.17,Medium,Normal,Medium,1045.2,1920.77
+12108,AC Technician,4.99,13,5.3,High,Normal,High,44.01,2217.48
+12109,Plumber,13.91,9,2.74,Low,Normal,Medium,46.26,1075.29
+12110,Electrician,12.42,12,0.51,High,Normal,Low,126.29,956.17
+12111,Mechanic,5.0,3,7.92,Low,Emergency,Medium,35.44,2680.08
+12112,Mechanic,5.38,9,1.1,High,Normal,Medium,60.89,1102.08
+12113,Electrician,6.82,14,3.96,Low,Normal,Medium,46.29,1198.51
+12114,Carpenter,1.56,7,1.59,Low,Normal,Medium,5.1,663.22
+12115,Electrician,6.13,1,3.03,Low,Urgent,High,79.3,1370.55
+12116,AC Technician,2.27,12,1.02,High,Normal,Medium,58.42,1102.71
+12117,Plumber,4.85,11,2.31,High,Normal,Low,249.94,1248.69
+12118,Electrician,3.27,12,1.34,Low,Normal,High,70.49,881.97
+12119,Electrician,5.53,10,4.17,Medium,Urgent,Medium,19.99,1501.19
+12120,Plumber,4.2,3,2.06,Low,Urgent,Medium,54.16,991.18
+12121,Plumber,0.5,2,2.8,Low,Urgent,Medium,8.66,911.43
+12122,Electrician,4.39,12,0.5,Medium,Normal,Medium,20.89,560.64
+12123,Plumber,6.12,13,1.49,Low,Emergency,Low,132.36,975.59
+12124,Electrician,5.32,2,2.02,High,Urgent,Medium,54.74,1407.92
+12125,Plumber,3.58,9,1.8,High,Normal,High,176.36,1175.74
+12126,Plumber,12.58,8,2.85,Low,Emergency,High,9.81,1241.59
+12127,Plumber,4.83,6,1.25,Medium,Urgent,Medium,55.01,968.23
+12128,Plumber,5.29,10,1.62,High,Urgent,Low,43.58,1096.42
+12129,Electrician,8.18,14,3.26,High,Urgent,Medium,182.34,1717.43
+12130,Electrician,5.01,13,0.5,Medium,Normal,Medium,137.38,733.83
+12131,Electrician,2.02,3,2.26,Low,Normal,Medium,133.25,924.53
+12132,Painter,0.67,7,1.28,Low,Normal,Medium,327.47,872.73
+12133,AC Technician,2.74,15,0.89,Medium,Normal,Medium,48.52,898.4
+12134,AC Technician,6.67,4,1.93,Medium,Normal,Low,266.42,1383.29
+12135,Mechanic,2.99,13,3.36,Medium,Normal,Medium,24.68,1311.38
+12136,Mechanic,6.87,8,2.99,Medium,Emergency,Medium,23.79,1559.54
+12137,Plumber,4.29,8,1.44,Medium,Normal,Medium,148.82,931.16
+12138,Painter,9.75,4,2.7,Low,Urgent,Low,15.57,831.94
+12139,Painter,3.12,14,2.69,Medium,Normal,High,124.31,1080.48
+12140,Painter,5.4,8,1.49,High,Normal,Medium,77.58,910.75
+12141,AC Technician,5.55,9,1.02,Medium,Normal,Medium,204.76,1128.59
+12142,Mechanic,11.37,7,1.06,Low,Normal,Medium,66.06,893.93
+12143,Painter,1.13,2,2.64,High,Normal,Medium,74.15,1140.22
+12144,Painter,2.77,12,1.53,Medium,Normal,Medium,116.66,765.98
+12145,Plumber,7.11,5,0.82,Medium,Normal,Medium,36.14,718.0
+12146,AC Technician,11.74,4,0.55,High,Normal,Medium,34.6,1133.82
+12147,Electrician,4.59,12,2.63,Medium,Normal,Medium,112.67,1201.12
+12148,AC Technician,3.12,3,1.12,High,Normal,Low,68.08,1162.19
+12149,Painter,6.65,11,1.92,High,Normal,High,46.65,1075.36
+12150,Electrician,7.21,8,3.38,Low,Normal,Medium,64.54,1076.98
+12151,Carpenter,2.98,12,0.7,Medium,Normal,Low,345.35,914.55
+12152,Electrician,4.89,1,1.53,Low,Urgent,Medium,45.01,912.19
+12153,Painter,9.02,12,1.41,Medium,Urgent,Low,43.73,892.16
+12154,Painter,15.05,4,1.98,Medium,Urgent,High,12.71,1111.63
+12155,Carpenter,6.58,14,3.38,Medium,Urgent,Medium,67.2,1202.91
+12156,AC Technician,3.98,6,0.69,High,Normal,Low,135.22,1095.33
+12157,Electrician,3.71,1,2.23,Medium,Normal,Low,161.77,1101.95
+12158,Plumber,5.76,8,2.97,Medium,Normal,Low,78.12,970.88
+12159,Plumber,3.55,1,1.4,Medium,Normal,Low,182.33,990.28
+12160,Electrician,4.42,5,1.44,Medium,Normal,Low,145.65,739.05
+12161,Mechanic,1.8,11,2.03,Low,Normal,Medium,213.35,1232.61
+12162,Plumber,9.81,9,1.94,Medium,Emergency,Medium,187.6,1388.89
+12163,Plumber,1.7,11,2.25,Medium,Normal,Medium,336.96,1114.94
+12164,Mechanic,2.83,14,2.22,Low,Normal,Low,59.16,942.88
+12165,AC Technician,4.14,8,0.85,Medium,Emergency,Low,18.6,1118.35
+12166,Plumber,16.18,9,2.9,Medium,Normal,Low,136.14,1236.19
+12167,AC Technician,2.85,1,3.23,Medium,Normal,Low,153.02,1581.92
+12168,Mechanic,2.39,5,1.76,High,Normal,Medium,336.97,1442.54
+12169,Plumber,2.59,11,0.62,Medium,Normal,Low,252.47,900.32
+12170,Mechanic,12.74,1,1.46,Medium,Emergency,Medium,490.52,1967.23
+12171,Plumber,0.51,6,1.77,Medium,Urgent,High,130.3,1065.84
+12172,Plumber,1.87,3,0.77,Low,Normal,Low,88.13,548.94
+12173,Mechanic,27.56,13,1.25,Medium,Normal,Low,17.55,1223.78
+12174,Electrician,5.9,9,0.65,Low,Normal,Medium,95.4,688.17
+12175,Plumber,1.74,10,2.29,Low,Normal,Medium,40.35,610.5
+12176,Mechanic,3.74,11,1.74,Medium,Normal,Low,86.62,1003.97
+12177,Plumber,4.05,4,0.57,Low,Normal,High,74.03,632.37
+12178,Painter,7.09,1,1.95,High,Urgent,Medium,112.36,1289.13
+12179,Plumber,14.5,6,1.51,Medium,Urgent,High,63.6,1193.3
+12180,AC Technician,5.1,3,2.16,Low,Urgent,High,178.58,1392.02
+12181,Painter,2.62,5,1.23,High,Urgent,Medium,4.6,885.79
+12182,AC Technician,6.8,5,0.95,Medium,Normal,Medium,84.77,1023.66
+12183,Painter,2.33,12,0.97,Medium,Urgent,Medium,233.34,946.79
+12184,Electrician,1.83,5,1.12,Medium,Urgent,High,454.89,1446.2
+12185,Mechanic,1.09,3,1.59,High,Normal,Medium,145.76,1406.86
+12186,Electrician,1.25,15,1.72,Low,Normal,Medium,378.0,1031.49
+12187,Painter,2.02,1,1.39,Low,Normal,Low,83.01,694.87
+12188,Mechanic,1.65,4,1.21,High,Emergency,Medium,70.31,1445.77
+12189,Plumber,4.83,6,1.26,Low,Urgent,Medium,119.03,858.46
+12190,AC Technician,1.63,1,7.42,Medium,Urgent,High,69.88,2786.92
+12191,Electrician,0.5,14,0.97,Medium,Normal,Low,32.06,592.69
+12192,Mechanic,1.82,6,1.11,Medium,Emergency,High,41.88,1137.31
+12193,Carpenter,2.75,12,12.09,Medium,Normal,Low,23.05,2478.3
+12194,Electrician,2.49,3,2.04,High,Normal,Medium,118.91,1233.53
+12195,Carpenter,11.52,8,0.67,Low,Normal,Medium,70.91,717.55
+12196,Painter,2.48,2,2.64,Medium,Urgent,Medium,48.9,1061.21
+12197,Electrician,7.27,4,0.89,Medium,Urgent,Medium,39.78,974.97
+12198,Mechanic,3.81,7,2.76,Medium,Normal,Low,116.17,1268.68
+12199,Plumber,3.74,13,1.38,High,Normal,Low,153.0,921.8
+12200,Carpenter,2.11,5,1.19,Medium,Normal,High,22.63,857.15
+12201,Electrician,3.7,12,4.25,Low,Normal,Low,19.34,1174.48
+12202,AC Technician,2.22,2,2.23,High,Urgent,Medium,182.09,1696.84
+12203,AC Technician,4.36,4,2.87,High,Normal,Medium,17.72,1621.16
+12204,Electrician,3.25,10,2.05,Low,Normal,Low,121.21,817.11
+12205,Plumber,1.95,8,1.19,Medium,Normal,High,353.16,1036.41
+12206,Mechanic,7.88,8,2.29,Low,Urgent,High,353.98,1594.03
+12207,Carpenter,5.25,11,3.32,Low,Urgent,High,146.62,1257.36
+12208,Mechanic,2.79,2,1.7,Low,Normal,High,142.42,1187.61
+12209,Electrician,4.28,11,4.79,High,Normal,Medium,666.41,2144.82
+12210,Electrician,3.63,13,2.66,Low,Emergency,High,6.79,1281.12
+12211,AC Technician,2.07,12,1.79,Low,Normal,Low,44.06,931.66
+12212,Mechanic,4.06,5,1.83,Medium,Normal,Low,163.77,1136.04
+12213,AC Technician,2.47,6,1.71,Medium,Normal,Medium,50.03,1185.45
+12214,Mechanic,1.95,15,0.72,Low,Emergency,Low,242.2,995.83
+12215,AC Technician,1.2,12,1.48,Low,Urgent,Medium,67.4,1005.8
+12216,Electrician,2.98,14,1.8,Medium,Normal,Medium,79.98,791.8
+12217,Electrician,5.8,14,1.21,Medium,Normal,Medium,53.27,902.39
+12218,AC Technician,2.34,7,1.93,Medium,Normal,High,41.57,1354.27
+12219,AC Technician,23.69,2,1.59,Low,Normal,Low,40.56,1180.04
+12220,Plumber,7.3,4,2.53,Medium,Normal,Low,91.94,965.91
+12221,Plumber,9.87,5,2.37,Medium,Normal,Medium,32.31,1034.23
+12222,Mechanic,6.84,13,1.74,Low,Normal,High,181.85,1151.89
+12223,Plumber,14.64,5,0.67,Low,Normal,High,134.72,884.84
+12224,Electrician,2.19,6,4.76,Medium,Normal,Low,210.49,1495.31
+12225,AC Technician,0.61,13,1.44,Medium,Normal,High,22.67,1098.3
+12226,Plumber,2.8,3,1.49,Low,Urgent,Medium,12.81,707.95
+12227,Carpenter,5.77,10,1.27,High,Normal,High,69.81,1134.01
+12228,Electrician,4.3,9,1.16,Medium,Urgent,Low,1272.58,1994.03
+12229,Electrician,4.7,15,4.08,Medium,Urgent,Medium,248.69,1607.12
+12230,Carpenter,9.98,8,3.7,Low,Emergency,Medium,40.27,1321.1
+12231,Plumber,5.08,8,2.07,Medium,Normal,Medium,107.18,918.2
+12232,Carpenter,6.86,13,1.47,Medium,Normal,Low,145.12,888.83
+12233,Electrician,1.96,15,2.3,High,Normal,Medium,17.84,1165.61
+12234,AC Technician,1.75,11,1.64,Medium,Normal,Medium,275.79,1305.04
+12235,Painter,12.33,11,1.39,Medium,Normal,Medium,59.3,849.48
+12236,AC Technician,4.15,14,1.93,Medium,Normal,Medium,64.03,1198.87
+12237,Electrician,2.46,15,1.19,Medium,Normal,Low,71.79,587.04
+12238,Plumber,2.47,12,1.83,High,Urgent,High,220.2,1232.78
+12239,Plumber,2.42,5,1.78,Medium,Normal,Medium,32.94,810.91
+12240,Mechanic,2.32,10,2.28,Medium,Emergency,Medium,12.72,1379.91
+12241,Plumber,1.53,4,1.07,High,Urgent,High,96.83,1134.18
+12242,Electrician,1.31,8,2.44,High,Normal,Medium,9.08,1055.46
+12243,Plumber,3.35,7,0.89,Low,Normal,Low,51.88,480.56
+12244,Plumber,2.52,15,1.1,Low,Normal,Medium,229.72,734.74
+12245,Plumber,8.56,9,1.13,Medium,Urgent,High,125.1,1111.38
+12246,Electrician,4.76,15,0.81,High,Urgent,Low,198.81,1163.25
+12247,Plumber,4.67,13,2.94,Medium,Urgent,Medium,130.37,1185.18
+12248,Carpenter,2.26,13,0.86,Medium,Urgent,Low,780.81,1510.4
+12249,Plumber,3.54,3,1.02,Medium,Normal,High,38.93,829.64
+12250,Plumber,5.0,12,3.42,Low,Emergency,Medium,104.39,1314.19
+12251,Mechanic,6.46,4,1.1,Low,Urgent,High,45.24,1175.1
+12252,Painter,3.61,9,1.4,Low,Urgent,Medium,182.51,842.22
+12253,Plumber,8.39,8,0.84,Low,Normal,Low,65.92,648.75
+12254,Mechanic,3.88,4,2.63,Medium,Normal,Medium,391.05,1558.56
+12255,AC Technician,6.83,15,2.65,Medium,Normal,High,41.23,1426.4
+12256,Mechanic,2.71,14,2.48,Low,Normal,Low,286.32,1116.03
+12257,AC Technician,1.05,9,2.19,Medium,Normal,Low,126.87,1232.0
+12258,Painter,4.68,1,1.64,Medium,Urgent,Medium,67.87,1040.08
+12259,Electrician,6.5,3,1.13,Medium,Emergency,Medium,120.6,1008.9
+12260,Mechanic,5.84,4,0.95,Medium,Normal,Low,91.04,944.04
+12261,Carpenter,5.23,15,3.49,Low,Normal,Low,100.08,1120.87
+12262,AC Technician,3.0,7,2.52,Medium,Normal,Medium,57.0,1354.37
+12263,Mechanic,2.16,1,1.02,Low,Emergency,Medium,34.76,1006.67
+12264,Electrician,5.74,9,1.61,Low,Urgent,Medium,50.15,935.56
+12265,Mechanic,5.24,15,1.3,Low,Normal,Medium,13.02,817.98
+12266,Electrician,2.58,9,0.78,Medium,Normal,High,162.71,922.65
+12267,Painter,8.57,7,1.75,Low,Normal,Low,20.39,612.19
+12268,Mechanic,2.04,3,1.21,Medium,Normal,Medium,56.39,985.92
+12269,Carpenter,2.53,14,0.87,Low,Normal,Medium,134.03,764.45
+12270,AC Technician,12.53,2,0.63,Low,Normal,Medium,162.29,1070.65
+12271,Carpenter,7.21,15,0.59,High,Normal,Medium,11.89,906.6
+12272,Carpenter,2.98,4,1.25,Medium,Normal,Medium,63.95,939.4
+12273,Painter,4.74,3,1.49,Low,Normal,High,111.02,797.32
+12274,Painter,4.31,6,0.91,Medium,Urgent,Low,73.85,663.44
+12275,AC Technician,0.53,1,2.35,Low,Normal,Low,268.83,1419.19
+12276,Electrician,2.01,1,1.51,Medium,Normal,Medium,30.82,989.03
+12277,Mechanic,3.72,3,2.24,Low,Emergency,Medium,9.03,1377.68
+12278,Electrician,2.98,11,1.4,Medium,Normal,Low,157.64,902.83
+12279,AC Technician,4.61,13,0.96,High,Normal,High,40.97,1058.54
+12280,Carpenter,8.7,4,1.68,Low,Normal,High,12.08,878.15
+12281,Mechanic,3.06,10,0.72,Low,Urgent,Medium,59.83,788.07
+12282,Electrician,1.8,6,2.19,Medium,Normal,Medium,239.98,1127.3
+12283,Plumber,4.87,7,0.88,High,Normal,Low,19.82,893.54
+12284,Carpenter,3.05,6,2.77,Medium,Normal,Medium,724.87,1663.23
+12285,Electrician,3.45,14,1.27,Medium,Urgent,Medium,30.33,1037.97
+12286,Electrician,3.13,8,3.03,Low,Normal,High,76.48,1065.85
+12287,AC Technician,19.38,8,0.78,Medium,Normal,Medium,20.72,1044.39
+12288,Painter,0.77,13,1.03,Low,Normal,Low,73.08,518.0
+12289,Electrician,2.92,10,1.99,Medium,Normal,Low,61.33,925.49
+12290,Plumber,3.85,3,3.24,Low,Normal,Low,15.81,930.36
+12291,AC Technician,2.2,3,4.41,Medium,Normal,High,1183.02,2962.21
+12292,Carpenter,7.37,6,1.61,Low,Normal,High,42.72,907.23
+12293,Carpenter,6.93,2,4.9,Medium,Normal,High,42.76,1580.6
+12294,Plumber,3.73,11,1.31,Medium,Urgent,High,184.76,1029.76
+12295,Plumber,3.17,8,3.1,High,Normal,Low,430.2,1519.41
+12296,Electrician,3.56,1,0.87,High,Normal,Medium,216.25,1114.39
+12297,Carpenter,3.58,7,2.04,Medium,Emergency,Medium,21.09,1231.44
+12298,Electrician,3.65,13,0.5,Medium,Urgent,Low,86.83,715.35
+12299,Electrician,3.37,14,0.78,Low,Normal,Medium,10.68,528.93
+12300,Carpenter,4.63,15,2.09,High,Urgent,Medium,172.73,1330.64
+12301,AC Technician,6.63,14,0.7,Medium,Normal,High,13.66,1036.92
+12302,Painter,1.59,10,2.04,Medium,Urgent,Low,31.4,770.96
+12303,Mechanic,1.81,14,2.75,Medium,Normal,High,69.88,1419.45
+12304,Mechanic,1.1,15,1.15,Medium,Normal,High,109.4,1092.26
+12305,Mechanic,7.2,10,0.86,High,Emergency,High,54.0,1390.01
+12306,Plumber,4.62,7,1.17,High,Normal,Low,320.24,1129.05
+12307,Mechanic,5.55,15,0.86,Medium,Urgent,Low,144.49,1005.6
+12308,Mechanic,1.38,7,1.47,Medium,Normal,Medium,133.58,1076.77
+12309,Carpenter,13.95,3,1.67,High,Normal,Medium,20.5,1207.06
+12310,AC Technician,2.49,2,1.3,Medium,Emergency,Low,383.51,1608.23
+12311,AC Technician,4.35,9,4.43,Medium,Normal,Medium,31.4,1773.5
+12312,Electrician,7.14,1,1.0,Medium,Urgent,Low,398.43,1200.55
+12313,Plumber,1.9,2,3.72,Medium,Urgent,Medium,529.64,1801.51
+12314,Electrician,2.6,4,0.82,Medium,Normal,High,117.06,933.28
+12315,Plumber,4.39,8,1.64,Medium,Normal,Medium,196.77,964.6
+12316,Plumber,30.19,8,3.27,High,Normal,High,3.21,1705.93
+12317,Electrician,4.79,8,3.16,High,Normal,Medium,57.69,1314.03
+12318,Painter,12.26,8,1.21,Medium,Normal,Medium,211.06,937.25
+12319,Mechanic,9.19,15,2.21,Low,Normal,Low,176.71,1103.94
+12320,AC Technician,5.03,4,2.04,Medium,Urgent,Medium,20.7,1334.35
+12321,Electrician,1.89,8,1.12,Medium,Normal,Medium,52.26,873.1
+12322,Electrician,8.27,10,2.3,Medium,Urgent,High,5.55,1218.24
+12323,Plumber,1.31,5,4.98,High,Normal,High,105.95,1623.03
+12324,Electrician,12.21,3,2.1,Low,Normal,Low,10.66,824.2
+12325,Plumber,4.45,1,2.23,Low,Normal,Low,217.13,887.33
+12326,AC Technician,0.57,5,2.38,High,Normal,Medium,228.77,1593.97
+12327,Electrician,3.02,4,0.63,High,Normal,Medium,43.63,938.66
+12328,Electrician,6.18,3,2.09,Medium,Normal,Low,118.07,1003.03
+12329,Mechanic,3.25,5,0.83,Low,Urgent,Low,56.42,772.24
+12330,Mechanic,6.45,11,1.09,Medium,Urgent,Low,89.29,989.26
+12331,Mechanic,2.09,13,5.99,Medium,Normal,Medium,22.26,1976.54
+12332,Plumber,1.51,8,1.34,Medium,Urgent,Low,130.65,855.91
+12333,Painter,3.66,1,0.99,Low,Emergency,Medium,13.58,807.65
+12334,Electrician,3.95,12,3.2,Medium,Normal,Medium,11.25,1087.5
+12335,Mechanic,3.0,3,0.87,Medium,Emergency,Medium,62.06,1298.84
+12336,Carpenter,9.33,1,1.19,Medium,Normal,Medium,56.76,1063.96
+12337,AC Technician,2.09,9,3.4,Medium,Normal,Low,92.05,1587.77
+12338,Plumber,4.83,7,1.61,Medium,Normal,High,36.62,762.95
+12339,Mechanic,4.05,5,0.6,Medium,Urgent,Medium,462.06,1370.94
+12340,Electrician,1.26,15,2.2,Medium,Urgent,High,82.32,1119.05
+12341,Electrician,1.49,2,1.23,High,Emergency,Medium,88.49,1361.1
+12342,Electrician,3.89,1,4.07,Medium,Emergency,Medium,85.39,1756.34
+12343,Carpenter,16.06,9,1.08,Medium,Normal,Low,191.12,1055.78
+12344,Plumber,5.85,7,3.01,Medium,Normal,Medium,124.71,1066.5
+12345,Carpenter,1.11,13,4.72,High,Normal,Medium,109.07,1559.04
+12346,Electrician,0.5,1,0.93,Medium,Normal,Medium,146.35,926.09
+12347,AC Technician,6.54,7,1.39,Medium,Normal,Low,11.31,1038.27
+12348,Painter,3.6,3,2.0,High,Emergency,Low,11.74,1181.3
+12349,Electrician,8.77,1,0.92,Low,Urgent,Low,64.97,866.79
+12350,Electrician,2.05,7,1.85,Medium,Normal,Medium,57.53,887.49
+12351,Electrician,4.96,12,1.36,Medium,Emergency,Medium,125.19,1171.92
+12352,AC Technician,7.09,3,1.35,High,Urgent,High,71.52,1581.32
+12353,Plumber,2.79,13,1.62,Medium,Normal,Low,125.44,839.66
+12354,Mechanic,2.84,8,1.64,Low,Normal,Low,20.17,807.26
+12355,Mechanic,3.93,8,1.74,High,Urgent,Low,69.36,1308.99
+12356,Painter,5.7,14,1.08,Medium,Normal,Low,18.34,598.67
+12357,Mechanic,3.82,5,1.11,Medium,Normal,Medium,103.22,960.18
+12358,Mechanic,7.78,4,1.46,Low,Normal,Low,10.72,819.29
+12359,AC Technician,2.77,12,1.53,Low,Normal,High,99.32,1115.66
+12360,Electrician,1.48,2,1.19,Medium,Normal,High,16.14,849.72
+12361,Painter,16.01,14,1.92,Medium,Normal,Medium,47.77,1008.62
+12362,Electrician,2.5,13,0.51,High,Normal,High,171.56,1020.02
+12363,Mechanic,2.56,15,1.0,Low,Normal,Medium,88.0,842.11
+12364,AC Technician,3.68,7,1.32,Medium,Normal,High,13.52,1118.24
+12365,Carpenter,4.05,10,0.92,Low,Normal,Low,35.79,618.68
+12366,Carpenter,2.92,14,4.31,Medium,Normal,High,15.62,1333.24
+12367,Plumber,3.81,2,1.59,Low,Normal,Low,12.87,702.19
+12368,Plumber,3.75,5,1.75,Medium,Emergency,Medium,78.86,1189.32
+12369,Plumber,4.37,8,1.16,Low,Normal,High,122.77,663.71
+12370,Mechanic,0.71,10,1.55,Medium,Normal,Medium,108.92,1135.47
+12371,Mechanic,14.94,11,0.74,Medium,Normal,Low,128.08,1152.33
+12372,Plumber,3.47,14,1.41,Medium,Urgent,Low,69.28,900.03
+12373,Plumber,5.86,8,0.88,Low,Normal,Low,53.34,583.56
+12374,Plumber,1.43,3,1.32,Medium,Normal,Medium,23.97,773.46
+12375,Plumber,2.75,3,0.5,Medium,Urgent,Medium,45.15,742.63
+12376,Electrician,2.38,13,0.78,Low,Urgent,Medium,18.7,650.26
+12377,AC Technician,11.11,7,3.89,Low,Normal,High,30.11,1756.94
+12378,Carpenter,2.53,10,2.62,Medium,Normal,Low,76.63,929.19
+12379,Electrician,6.66,9,3.55,Medium,Emergency,High,62.31,1520.6
+12380,Carpenter,2.41,13,3.71,High,Emergency,Medium,1502.26,3065.87
+12381,Painter,2.78,4,2.38,Low,Urgent,Medium,18.25,893.03
+12382,Plumber,3.23,3,1.18,Medium,Urgent,Medium,61.86,839.59
+12383,Electrician,9.72,12,0.82,Medium,Urgent,High,16.88,950.91
+12384,Electrician,0.99,7,3.19,Medium,Emergency,Low,47.57,1283.7
+12385,Electrician,1.5,13,1.63,Medium,Normal,Medium,49.55,763.18
+12386,Painter,0.95,2,7.36,High,Emergency,High,163.18,2073.3
+12387,AC Technician,1.76,5,1.25,Medium,Urgent,Medium,44.72,1082.64
+12388,Electrician,2.15,15,5.33,High,Normal,Low,57.9,1649.36
+12389,Painter,1.21,13,1.42,Low,Normal,Medium,45.59,587.93
+12390,Electrician,2.27,1,3.59,High,Normal,High,17.27,1552.38
+12391,Carpenter,0.9,13,4.49,High,Urgent,Low,36.52,1587.04
+12392,Painter,1.85,1,0.83,High,Normal,Medium,47.85,844.23
+12393,Plumber,9.16,2,1.16,Medium,Normal,High,75.48,949.68
+12394,Electrician,5.16,14,0.83,High,Normal,Medium,122.6,1013.62
+12395,Carpenter,4.41,2,0.73,Low,Normal,Low,55.45,642.53
+12396,AC Technician,1.87,5,2.37,Medium,Normal,Medium,54.48,1368.42
+12397,Plumber,1.28,3,1.39,Medium,Normal,Medium,12.54,757.65
+12398,Electrician,1.7,9,1.62,Medium,Normal,Medium,120.27,984.12
+12399,Electrician,3.74,1,2.21,Medium,Normal,Medium,34.96,1019.86
+12400,Mechanic,7.21,5,0.5,Low,Normal,Medium,147.99,918.32
+12401,Carpenter,7.39,5,3.48,Low,Normal,High,261.5,1588.81
+12402,Painter,6.07,10,1.26,Low,Normal,High,58.1,697.97
+12403,Painter,2.27,8,2.18,Medium,Emergency,High,25.2,1139.63
+12404,AC Technician,3.93,3,2.3,High,Urgent,Medium,68.94,1575.48
+12405,Painter,3.06,7,3.67,Medium,Urgent,Low,99.36,1189.11
+12406,Plumber,3.34,7,1.47,Medium,Normal,Medium,51.14,841.49
+12407,Mechanic,16.72,6,0.5,High,Normal,Low,39.88,1036.82
+12408,Plumber,1.08,9,1.62,Medium,Urgent,Medium,123.17,990.59
+12409,Plumber,3.26,5,1.78,Medium,Normal,Low,115.3,883.97
+12410,AC Technician,9.23,6,0.83,Medium,Normal,Medium,49.59,1018.41
+12411,Carpenter,1.34,12,1.72,Low,Normal,Medium,13.41,752.35
+12412,AC Technician,2.43,4,1.25,Medium,Normal,Medium,110.65,1138.4
+12413,Plumber,2.64,5,0.68,Medium,Normal,Medium,32.55,649.28
+12414,Mechanic,3.28,3,2.38,Medium,Normal,Low,86.86,1260.54
+12415,Mechanic,1.22,11,1.11,Medium,Normal,Medium,81.55,980.1
+12416,Electrician,5.92,11,1.22,Low,Normal,Medium,10.6,622.06
+12417,Plumber,6.23,11,1.18,Medium,Normal,High,76.03,866.93
+12418,Mechanic,5.56,3,3.37,Low,Urgent,High,117.28,1511.55
+12419,Electrician,2.06,7,1.53,High,Emergency,High,132.58,1449.75
+12420,AC Technician,4.11,5,1.65,Low,Normal,Low,78.84,1091.88
+12421,Electrician,2.02,12,1.19,Medium,Normal,Low,9.71,640.47
+12422,Electrician,3.04,6,2.09,Medium,Normal,Medium,251.41,1143.84
+12423,Painter,18.18,7,3.62,Low,Normal,Medium,105.74,1147.75
+12424,Electrician,4.13,7,2.34,Medium,Urgent,Medium,21.05,1060.12
+12425,AC Technician,1.64,12,2.4,Low,Urgent,High,31.89,1340.94
+12426,Carpenter,4.39,11,2.28,Medium,Normal,Medium,88.34,981.42
+12427,Electrician,1.46,13,0.67,High,Urgent,Medium,138.35,1029.1
+12428,Carpenter,1.63,7,0.91,Medium,Normal,High,43.04,736.76
+12429,Carpenter,1.82,13,1.38,Medium,Normal,Low,160.06,893.43
+12430,Painter,2.8,14,1.0,High,Urgent,High,11.67,1001.42
+12431,Painter,7.57,8,0.81,Medium,Normal,Medium,24.72,631.07
+12432,Carpenter,5.85,11,0.5,High,Normal,Low,8.9,793.21
+12433,Mechanic,5.62,14,0.68,Medium,Urgent,High,28.58,1007.51
+12434,Plumber,1.75,13,1.34,Medium,Normal,High,316.74,1144.99
+12435,Carpenter,2.61,5,1.5,Low,Normal,Medium,548.84,1231.71
+12436,AC Technician,4.69,11,0.96,Low,Normal,Low,88.64,860.98
+12437,Mechanic,2.45,7,1.65,Medium,Normal,Low,37.02,893.48
+12438,Carpenter,3.16,3,1.2,High,Normal,Medium,56.17,1077.34
+12439,Mechanic,5.3,6,3.08,Low,Normal,Low,112.54,1316.76
+12440,Painter,3.0,15,1.42,High,Normal,Low,14.69,860.98
+12441,AC Technician,4.54,15,2.42,Medium,Normal,Medium,39.55,1394.53
+12442,Electrician,12.14,12,1.78,Medium,Normal,Low,294.39,1208.76
+12443,Electrician,3.41,15,0.66,High,Urgent,Medium,24.64,1036.65
+12444,Mechanic,9.02,9,1.48,High,Normal,Medium,33.15,1335.6
+12445,Mechanic,5.77,12,0.73,Medium,Normal,Low,71.04,744.49
+12446,Mechanic,1.34,3,1.47,Low,Urgent,Medium,93.05,1006.0
+12447,Electrician,1.74,5,0.99,Low,Normal,Low,37.52,472.86
+12448,Plumber,2.12,3,1.99,Low,Normal,Low,75.71,792.76
+12449,Mechanic,2.08,15,0.68,Medium,Normal,Medium,128.76,774.43
+12450,Mechanic,3.61,10,1.58,Medium,Normal,Medium,498.42,1345.87
+12451,Carpenter,6.0,14,2.24,Medium,Emergency,Medium,61.79,1200.26
+12452,Carpenter,9.52,7,2.75,Low,Normal,Medium,67.27,930.06
+12453,Carpenter,4.82,7,0.98,Medium,Urgent,Medium,322.94,1189.71
+12454,Painter,2.8,11,1.59,Medium,Normal,Medium,40.48,646.78
+12455,Carpenter,0.86,9,1.76,Medium,Normal,Medium,18.65,715.02
+12456,Mechanic,4.06,6,4.09,Medium,Normal,Medium,90.04,1608.96
+12457,Carpenter,3.93,5,0.63,High,Normal,Medium,205.65,1088.88
+12458,Electrician,4.4,8,0.89,High,Normal,Low,100.59,785.85
+12459,Plumber,17.58,2,8.92,Medium,Normal,Medium,63.62,2225.55
+12460,Mechanic,9.42,3,1.32,Low,Normal,High,16.47,1003.9
+12461,AC Technician,6.79,1,0.5,High,Urgent,Low,66.13,1213.0
+12462,Carpenter,1.93,3,1.09,High,Urgent,Medium,240.6,1271.5
+12463,Electrician,2.67,3,0.5,High,Normal,High,20.41,994.44
+12464,Carpenter,3.6,2,1.82,Medium,Emergency,Low,54.89,1339.22
+12465,Plumber,2.21,1,2.59,Low,Normal,High,47.58,967.56
+12466,Painter,5.53,13,0.89,Medium,Normal,Medium,34.89,565.99
+12467,Painter,4.99,3,1.17,Medium,Normal,Medium,89.83,768.24
+12468,Carpenter,1.76,9,2.78,Medium,Normal,High,109.21,1194.08
+12469,Carpenter,9.13,2,0.53,Medium,Normal,High,108.08,997.54
+12470,Plumber,4.15,15,0.69,Medium,Normal,Medium,26.4,669.59
+12471,Mechanic,1.11,4,1.36,Medium,Urgent,Medium,13.52,1202.03
+12472,AC Technician,3.72,12,0.98,Medium,Normal,Low,91.14,822.07
+12473,Carpenter,4.72,10,1.31,Medium,Urgent,Low,42.27,853.09
+12474,Mechanic,7.77,12,0.72,Medium,Normal,High,440.68,1453.03
+12475,Plumber,3.03,10,1.79,Low,Normal,Medium,461.51,1071.4
+12476,Electrician,7.0,8,1.43,High,Normal,High,513.21,1644.93
+12477,Electrician,4.41,12,2.2,Medium,Normal,Low,27.38,931.13
+12478,Electrician,1.5,13,1.78,Medium,Normal,Low,123.89,950.69
+12479,Plumber,1.39,6,1.78,Medium,Urgent,Low,167.49,1091.12
+12480,AC Technician,8.66,15,0.64,Medium,Normal,Medium,149.66,1061.15
+12481,Mechanic,9.13,15,2.13,Medium,Normal,Low,49.19,1037.13
+12482,Plumber,4.87,11,1.28,Low,Urgent,Medium,251.93,914.38
+12483,Electrician,11.32,14,1.41,High,Normal,High,70.14,1349.51
+12484,Plumber,8.25,2,3.0,Low,Emergency,High,79.69,1328.27
+12485,Painter,6.31,9,1.0,High,Normal,Medium,15.06,870.69
+12486,Plumber,2.0,10,3.62,Medium,Normal,Low,133.59,952.35
+12487,Painter,13.42,14,3.84,Low,Normal,Medium,54.03,986.68
+12488,Painter,5.68,2,2.5,Medium,Urgent,Medium,111.58,1233.75
+12489,Electrician,2.92,13,0.85,Medium,Normal,Low,88.69,689.91
+12490,Carpenter,2.38,2,0.5,High,Normal,Medium,84.01,952.86
+12491,AC Technician,4.64,6,3.06,Medium,Emergency,High,66.97,1758.4
+12492,Plumber,1.16,11,1.68,Medium,Urgent,Low,153.95,804.21
+12493,Electrician,6.38,5,0.99,Medium,Normal,High,57.46,960.05
+12494,AC Technician,1.94,13,3.25,High,Normal,Low,16.36,1540.12
+12495,AC Technician,5.04,14,0.92,Medium,Urgent,Low,123.84,991.28
+12496,Mechanic,2.65,3,1.21,Medium,Normal,Low,31.22,886.48
+12497,Mechanic,3.19,4,2.17,Medium,Normal,High,18.65,1268.49
+12498,Electrician,2.24,2,0.79,Medium,Normal,Medium,25.22,750.74
+12499,Painter,3.43,11,1.47,Medium,Normal,Medium,93.07,769.43
+12500,Mechanic,15.03,14,3.08,Medium,Normal,Medium,63.66,1519.16
